@@ -534,10 +534,12 @@ class DiscoveryAgent:
             detail_fr += " À suivre : " + ", ".join(t["source_id"] for t in france_trials[:6]) + "."
         else:
             detail_fr += " Aucun essai localisé en France dans le corpus : piste de partenariat hospitalier."
+        scope = str(getattr(ctx, "scope", config.DEFAULT_SCOPE) or config.DEFAULT_SCOPE)
+        scope_label = "tous sujets migraine" if scope == "migraine" else "migraine liée aux règles"
         discoveries.append({
             "key": "france_trials",
             "title": f"Essais du corpus avec un site en France : {len(france_trials)} sur {n_t}",
-            "detail": f"Parmi les essais du corpus (migraine liée aux règles) : {detail_fr}",
+            "detail": f"Parmi les essais du corpus ({scope_label}) : {detail_fr}",
             "score": round(9.0 * (1.0 - ratio_fr), 1) if n_t else 0.0,
             "evidence": [t["source_id"] for t in france_trials[:10]],
         })
@@ -1043,24 +1045,24 @@ class SynthesizerAgent:
             followup_signals=followup_check.get("signaux"),
         )
         review_counts = ctx.store.review_counts() if hasattr(ctx.store, "review_counts") else {}
-        review_items = ctx.store.list_review_items(limit=30) if hasattr(ctx.store, "list_review_items") else []
+        review_items = ctx.store.list_review_items(limit=None) if hasattr(ctx.store, "list_review_items") else []
         prisma_counts = build_prisma_counts(ctx.store, publications=pubs, generated_at=now_iso)
         review_line = format_review_summary(review_counts)
-        pistes_items = ctx.store.list_pistes(limit=40) if hasattr(ctx.store, "list_pistes") else []
+        pistes_items = ctx.store.list_pistes(limit=None) if hasattr(ctx.store, "list_pistes") else []
         pistes_line = format_pistes_summary(pistes_counts)
         identity_line = format_identity_summary(identity_counts)
         fiches_line = format_fiches_summary(fiches_counts)
         alert_line = format_alert_summary(alert_counts)
         merge_candidates = (
-            ctx.store.list_merge_candidates(limit=30)
+            ctx.store.list_merge_candidates(limit=None)
             if hasattr(ctx.store, "list_merge_candidates") else []
         )
         fiche_items = (
-            ctx.store.list_reading_sheets(limit=30)
+            ctx.store.list_reading_sheets(limit=None)
             if hasattr(ctx.store, "list_reading_sheets") else []
         )
         alert_items = (
-            ctx.store.list_alerts(limit=30)
+            ctx.store.list_alerts(limit=None)
             if hasattr(ctx.store, "list_alerts") else []
         )
         dashboard_payload = build_dashboard(

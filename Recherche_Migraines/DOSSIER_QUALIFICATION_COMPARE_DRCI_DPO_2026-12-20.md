@@ -34,7 +34,7 @@
 - Il **n'envoie aucun message** et ne contient aucune lettre prête à envoyer. Toute demande doit être rédigée et envoyée par le porteur ou le promoteur désigné, après décision explicite du COPIL (D2 pour la recherche du promoteur, D3 pour le choix du scénario A, et décision distincte autorisant le contact).
 - Il ne remplace ni l'avis de la DRCI, ni celui du DPO/RSSI, ni celui du CPP ou de la CNIL, ni une convention avec ComPaRe, ni un engagement de financement.
 - Il ne crée aucun compte, n'ouvre aucun accès et ne lance aucun recrutement, aucune collecte et aucun test sur données réelles.
-- Il ne modifie ni le protocole de revue systématique vivante v1.1, ni son manifeste, ni les fichiers protégés de `G:/Recherche_Migraines/`.
+- Il ne modifie ni le protocole de revue systématique vivante v1.1, ni son manifeste, ni les fichiers protégés du répertoire de référence du projet.
 
 ---
 

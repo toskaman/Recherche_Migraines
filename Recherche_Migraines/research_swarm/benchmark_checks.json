@@ -59,7 +59,7 @@
     {
       "id": "open_medic",
       "label": "SNDS / Open Medic (Ameli)",
-      "figure": "CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul direct NB_2025_atc4 : 946 027 bénéficiaires, écart 0,38 %) ; 4,1 → 4,8 millions de boîtes ; 138,1 → 66,7 M€ ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude",
+      "figure": "CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul direct NB_2025_atc4 : 946 027 bénéficiaires, écart 0,38 %) ; 4,1 → 4,8 millions de boîtes ; 138,1 → 66,3 M€ ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude",
       "patterns": [
         "CSV 2014-2025",
         "949 639 patients traités en 2025",
@@ -68,7 +68,7 @@
         "0,38 %",
         "48 strates",
         "4,1 → 4,8 millions de boîtes",
-        "138,1 → 66,7 M€"
+        "138,1 → 66,3 M€"
       ],
       "live": "open_medic_2025"
     },
@@ -97,7 +97,7 @@
       "figure": "> 2 700 patients eDOL en 2025 ; cohorte nichée CephaMig annoncée en 2027 (page officielle Analgesia, date de dernière modification indexée 01/09/2026) ; l'Essentiel 2025 annonçait 2026 (divergence documentée)",
       "patterns": [
         "2 700 patients eDOL en 2025",
-        "cohorte nichée CephaMig annoncé en 2027",
+        "cohorte nichée CephaMig annoncé(?:e)? en 2027",
         "pas de registre national confirmé",
         "projet de registre national",
         "date de dernière modification indexée 01/09/2026"

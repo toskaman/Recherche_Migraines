@@ -65,28 +65,32 @@ def build_since_last_visit(
         reviews = store.list_review_items(limit=None)
     # Comparaison stricte : un élément créé ou relu dans la même seconde que le
     # marqueur de visite ne doit pas réapparaître comme nouveau.
-    nouvelles_relectures = [
+    nouvelles_relectures_all = [
         item for item in reviews
         if str(item.get("created_at") or "") > since_iso
-    ][:cap]
-    decisions_recentes = [
+    ]
+    nouvelles_relectures = nouvelles_relectures_all[:cap]
+    decisions_all = [
         item for item in reviews
         if str(item.get("reviewed_at") or "") > since_iso
         and (
             str(item.get("status") or "a_verifier") != "a_verifier"
             or str(item.get("note") or "").strip()
         )
-    ][:cap]
+    ]
+    decisions_recentes = decisions_all[:cap]
 
     pistes = store.list_pistes(limit=None) if hasattr(store, "list_pistes") else []
-    pistes_nouvelles = [
+    pistes_nouvelles_all = [
         item for item in pistes if str(item.get("created_at") or "") > since_iso
-    ][:cap]
-    pistes_maj = [
+    ]
+    pistes_nouvelles = pistes_nouvelles_all[:cap]
+    pistes_maj_all = [
         item for item in pistes
         if str(item.get("updated_at") or "") > since_iso
         and str(item.get("created_at") or "") <= since_iso
-    ][:cap]
+    ]
+    pistes_maj = pistes_maj_all[:cap]
 
     action_events = []
     if hasattr(store, "list_actions"):
@@ -102,6 +106,7 @@ def build_since_last_visit(
                     "created_at": str(event.get("created_at") or ""),
                 })
     action_events.sort(key=lambda item: item.get("created_at") or "", reverse=True)
+    action_events_total = len(action_events)
     action_events = action_events[:cap]
 
     echeances_proches = []
@@ -146,11 +151,16 @@ def build_since_last_visit(
         "premiere_visite": premiere_visite,
         "marqueur_enregistre": marker_raw or "",
         "nouvelles_relectures": nouvelles_relectures,
+        "nouvelles_relectures_total": len(nouvelles_relectures_all),
         "decisions_recentes": decisions_recentes,
+        "decisions_recentes_total": len(decisions_all),
         "relecture_en_attente": int((counts or {}).get("a_verifier") or 0),
         "pistes_nouvelles": pistes_nouvelles,
+        "pistes_nouvelles_total": len(pistes_nouvelles_all),
         "pistes_maj": pistes_maj,
+        "pistes_maj_total": len(pistes_maj_all),
         "actions_evenements": action_events,
+        "actions_evenements_total": action_events_total,
         "echeances_proches": echeances_proches,
         "alertes_sante": alertes_sante,
         "derniere_sauvegarde": derniere_sauvegarde,
@@ -172,17 +182,21 @@ def format_since_text(payload: dict) -> str:
     lines = [title, ""]
     reviews_new = payload.get("nouvelles_relectures") or []
     decisions = payload.get("decisions_recentes") or []
+    reviews_new_count = int(payload.get("nouvelles_relectures_total", len(reviews_new)))
+    decisions_count = int(payload.get("decisions_recentes_total", len(decisions)))
     pending = int(payload.get("relecture_en_attente") or 0)
-    if reviews_new or decisions or pending:
+    if reviews_new or decisions or pending or reviews_new_count or decisions_count:
         lines.append(
-            f"- **Relecture** : {len(reviews_new)} nouvel(s) élément(s), "
-            f"{len(decisions)} décision(s) récente(s), {pending} en attente (annexe §12)."
+            f"- **Relecture** : {reviews_new_count} nouvel(s) élément(s), "
+            f"{decisions_count} décision(s) récente(s), {pending} en attente (annexe §12)."
         )
     pistes_new = payload.get("pistes_nouvelles") or []
     pistes_maj = payload.get("pistes_maj") or []
-    if pistes_new or pistes_maj:
+    pistes_new_count = int(payload.get("pistes_nouvelles_total", len(pistes_new)))
+    pistes_maj_count = int(payload.get("pistes_maj_total", len(pistes_maj)))
+    if pistes_new or pistes_maj or pistes_new_count or pistes_maj_count:
         lines.append(
-            f"- **Pistes** : {len(pistes_new)} nouvelle(s), {len(pistes_maj)} mise(s) à jour (annexe §13)."
+            f"- **Pistes** : {pistes_new_count} nouvelle(s), {pistes_maj_count} mise(s) à jour (annexe §13)."
         )
     events = payload.get("actions_evenements") or []
     if events:
@@ -190,7 +204,8 @@ def format_since_text(payload: dict) -> str:
             f"{_short(item.get('title'), 60)} ({item.get('event') or 'mise à jour'})"
             for item in events[:3]
         ]
-        lines.append(f"- **Actions** : {len(events)} événement(s) — " + " ; ".join(snippets) + ".")
+        events_count = int(payload.get("actions_evenements_total", len(events)))
+        lines.append(f"- **Actions** : {events_count} événement(s) — " + " ; ".join(snippets) + ".")
     deadlines = payload.get("echeances_proches") or []
     if deadlines:
         snippets = []

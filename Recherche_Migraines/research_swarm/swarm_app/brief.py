@@ -450,7 +450,7 @@ def summarize_checks(neon_answer, verifications, deadline_warnings, neon_result)
     verifications = verifications or []
     claims = [v for v in verifications if v.get("kind") == "claim" and v.get("status") != "confirme"]
     if claims:
-        targets = ", ".join(str(c.get("target") or "?") for c in claims[:3])
+        targets = ", ".join(str(c.get("target") or "?") for c in claims)
         checks.append(f"Affirmations chiffrées non confirmées : {targets} (annexe §6).")
     benchmark_checks = [v for v in verifications if v.get("kind") == "benchmark"]
     benchmark_ecarts = [v for v in benchmark_checks if v.get("status") == "ecart"]

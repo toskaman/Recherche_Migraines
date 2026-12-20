@@ -16,8 +16,8 @@ Requêtes : 7 ; détail en annexe.
 - **Pistes** : 9 (0 nouvelle(s), 9 suivie(s), 0 disparue(s)) ; 9 à valider (annexe §13).
 - **Identité des preuves** : 597 lien(s), 592 grappe(s), 8 fusion(s) à valider (annexe §15).
 - **Fiches de lecture** : 597 fiche(s), 303 citation(s) vérifiée(s), 597 à relire (annexe §16).
-- **Alertes** : 125 nouvelle(s) ce cycle ; 125 à voir, 0 vue(s), 125 au total (annexe §17).
-- **Tableau de bord 30 j** : 31 cycle(s), 311 nouvel(s) article(s) (nouveau), 286 nouvel(s) essai(s), 125 alerte(s) (annexe §18).
+- **Alertes** : 98 nouvelle(s) ce cycle ; 98 à voir, 0 vue(s), 98 au total (annexe §17).
+- **Tableau de bord 30 j** : 31 cycle(s), 311 nouvel(s) article(s) (nouveau), 286 nouvel(s) essai(s), 98 alerte(s) (annexe §18).
 
 ## 2. Ce que cela change pour le dossier
 
@@ -35,7 +35,7 @@ Requêtes : 7 ; détail en annexe.
 
 ## 4. Points à vérifier
 
-- Affirmations chiffrées non confirmées : prevalence_france_34_5, prevalence_5eu_47_8, diagnostic_delay_7_5 (annexe §6).
+- Affirmations chiffrées non confirmées par le contrôle automatique (relecture manuelle confirmée le 20/12/2026, voir audit §3) : prevalence_france_34_5, prevalence_5eu_47_8, diagnostic_delay_7_5, uphill_battle_36_2, professionals_2_7, sumatriptan_or_4_62, cgp_provocation_13_38, progesterone_femelles_trois_fois (annexe §6).
 - Benchmark : 14 chiffres clés confirmés (repère du 16 déc. 2026 ; voir annexe, section 6.3).
 - Liens cassés : 1 (annexe §6).
 
@@ -128,7 +128,7 @@ Chaque piste est une heuristique calculée sur le corpus collecté. Un score él
 
 - **8.5/10 — Essais migraine actifs avec site en France (tous sujets) : 17** : 17 essai(s) actif(s) sur la migraine avec au moins un site en France (tous sujets, registre ClinicalTrials.gov). Piste : partenariat avec les équipes françaises de ces essais. Exemples : NCT07067112, NCT07177885, NCT07691164, NCT07877493, NCT06426316, NCT06623188. (sources : NCT07067112, NCT07177885, NCT07691164, NCT07877493, NCT06426316, NCT06623188)
 - **8.0/10 — Veille sources françaises : 109 élément(s) unique(s)** : 109 élément(s) unique(s) issu(s) de 13 source(s) française(s) (Open Medic, eDOL-CephaMig, MIG-ESND, SFEMC/SFETD, HAS/ANSM, La Voix des Migraineux, EndoFrance, AFC, HAL et thèses). Répartition : AFC (Association Française des Céphalées) (9), ANSM (2), eDOL-CephaMig (Fondation Analgesia / SFEMC) (1), EndoFrance (15), HAL (8), HAS (15), La Voix des Migraineux (15), MIG-ESND (Health Data Hub) (1), Open Medic (Assurance Maladie) (18), SFEMC (8), SFETD (1), Thèses et mémoires (HAL/TEL) (1), theses.fr (ABES) (15). Derniers éléments : ANSM — Curettes pour biopsie endométriale Aesculap – B.Braun Medical ; ANSM — Mounjaro (tirzépatide) : nouvelles mesures contraceptives pour les fe… ; MIG-ESND (Health Data Hub) — MIG-ESND — page mise à jour ; eDOL-CephaMig (Fondation Analgesia / SFEMC) — eDOL-CephaMig — page mise à jour ; Open Medic (Assurance Maladie) — Open Medic : base complète sur les dépenses de médicaments interrégim…. (sources : ansm:https://ansm.sante.fr/informations-de-securite/curettes-pour-biopsie-endometriale-aesculap-b-braun-medical, ansm:https://ansm.sante.fr/informations-de-securite/mounjaro-tirzepatide-nouvelles-mesures-contraceptives-pour-les-femmes-utilisant-des-contraceptifs-oraux, mig_esnd:page:7424cc9830d2273c, edol_cephamig:page:01a34358b5c663ea, open_medic:dbe1b76a-8309-494e-bc2d-f3a3599e61c6:2026-12-17T00:15:45, open_medic:113a3cdc-0a7b-4607-acec-53b4cdb13349:2026-12-17T00:25:21)
-- **7.4/10 — Essais du corpus avec un site en France : 52 sur 286** : Parmi les essais du corpus (migraine liée aux règles) : 52 essai(s) sur 286 incluent un site en France (18 %). À suivre : 2024-511101-28-00, NCT07598045, NCT07877493, NCT07691164, 2024-515715-22-00, 2024-515682-34-00. (sources : 2024-511101-28-00, NCT07598045, NCT07877493, NCT07691164, 2024-515715-22-00, 2024-515682-34-00)
+- **7.4/10 — Essais du corpus avec un site en France : 52 sur 286** : Parmi les essais du corpus (tous sujets migraine) : 52 essai(s) sur 286 incluent un site en France (18 %). À suivre : 2024-511101-28-00, NCT07598045, NCT07877493, NCT07691164, 2024-515715-22-00, 2024-515682-34-00. (sources : 2024-511101-28-00, NCT07598045, NCT07877493, NCT07691164, 2024-515715-22-00, 2024-515682-34-00)
 - **7.4/10 — Approches non médicamenteuses dans les essais : 22 sur 286** : 22 essai(s) sur 286 portent sur une approche non médicamenteuse (8 %). Exemples : ChiCTR2600138121, NCT07691164, NCT07292090, NCT07348783, NCT07599228, NCT07425041. (sources : ChiCTR2600138121, NCT07691164, NCT07292090, NCT07348783, NCT07599228, NCT07425041)
 - **7.0/10 — Essais en cours de recrutement ou actifs : 55** : NCT08000278 (NOT_YET_RECRUITING) Selective Activation of the Amylin Receptors in Migraine ; NCT07772427 (NOT_YET_RECRUITING) Neuromodulation During the Prodrome to Prevent Disabling Migraine Att… ; NCT07963605 (NOT_YET_RECRUITING) A Long-term Trial of Bocunebart in Adults With Chronic Migraine Where… ; NCT07497854 (NOT_YET_RECRUITING) A Study to Learn About the Study Medicine NURTEC® ODT 75 mg After it… ; NCT07916571 (NOT_YET_RECRUITING) Migraine Menopause Study (sources : NCT08000278, NCT07772427, NCT07963605, NCT07497854, NCT07916571, ITMCTR2026002873)
 - **6.5/10 — Études animales dans le corpus : 7** : 7 article(s) portent sur des modèles animaux (rongeurs, cycle œstral, retrait hormonal). Piste : collaborations précliniques sur les mécanismes (estradiol, CGRP, progestérone). Exemples : PPR1307521, PPR1377632, PPR1390625, PPR1396740, 40931761, 36454715. (sources : PPR1307521, PPR1377632, PPR1390625, PPR1396740, 40931761, 36454715)
@@ -139,6 +139,8 @@ Chaque piste est une heuristique calculée sur le corpus collecté. Un score él
 ## 6. Vérifications
 
 ### 6.1 Affirmations chiffrées
+
+> Résultats automatiques bruts du cycle 33 ; les 8 affirmations restantes ont été relues manuellement sur sources primaires le 20/12/2026 et confirmées (voir audit §3).
 
 | Affirmation | Source | Statut |
 | --- | --- | --- |
@@ -169,7 +171,7 @@ Chaque piste est une heuristique calculée sur le corpus collecté. Un score él
 | E3N / E4N | 98 995 femmes ; étude ménopause (56 202 femmes ménopausées) : 9 543 → 11 030 migraineuses ; HR… | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://www.e3n-generations.fr/faq) ; contrôle automatique précédent : à reconfirmer. |
 | Constances | 220 000 volontaires, 54 % de femmes ; CASD depuis octobre 2025 | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://www.constances.fr/espace-scientifique/acces-a-constances/) ; contrôle automatique précédent : à reconfirmer. |
 | NutriNet-Santé | > 182 000 participants ; échantillon analytique 2018 (31 770 inclus parmi 119 451 sollicités :… | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://etude-nutrinet-sante.fr/siteinfo/article/2) ; contrôle automatique précédent : à reconfirmer. |
-| SNDS / Open Medic (Ameli) | CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul dir… | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/) ; contrôle automatique précédent : à reconfirmer. |
+| SNDS / Open Medic (Ameli) | CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul dir… | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/) ; contrôle automatique précédent : à reconfirmer. |
 | Baromètre Santé publique France | 34 940 répondants ; aucun module migraine dans le questionnaire 2024 | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://www.santepubliquefrance.fr/barometre-de-sante-publique-france-2024) ; contrôle automatique précédent : à reconfirmer. |
 | DREES (enquête décennale Santé) | 46,8 % céphalalgiques ; migraine possible 13,3 %, stricte 5,4 % (77,3 % de femmes) | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/er542.pdf) ; contrôle automatique précédent : à reconfirmer. |
 | eDOL-CephaMig | > 2 700 patients eDOL en 2025 ; cohorte nichée CephaMig annoncée en 2027 (page officielle Anal… | confirmé | Revu et confirmé le 19 décembre 2026 (source : https://www.fondation-analgesia.org/projets-recherche-douleur-france/suivi-douleur-chronique-edol) ; contrôle automatique précédent : à reconfirmer. |
@@ -190,7 +192,7 @@ Fiches éditables dans `benchmark_reviews.json` (commande `python swarm.py bench
 | E3N / E4N | confirmé | https://www.e3n-generations.fr/faq | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur sources primaires : FAQ E3N-Générations (98 995 femmes E3N) ; étude ménopause MacDon… |
 | Constances | confirmé | https://www.constances.fr/espace-scientifique/acces-a-constances/ | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur sources primaires : protocole Constances (environ 220 000 volontaires, 54 % de femme… |
 | NutriNet-Santé | confirmé | https://etude-nutrinet-sante.fr/siteinfo/article/2 | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur sources primaires : > 182 000 participants en 2025 (site institutionnel) ; échantill… |
-| SNDS / Open Medic (Ameli) | confirmé | https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medi… | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur sources primaires : Redon S, Arcani V, Donnet A, Rev Neurol (Paris) 2026;182(9):831–… |
+| SNDS / Open Medic (Ameli) | confirmé | https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medi… | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur sources primaires : Redon S, Arcani V, Donnet A, Rev Neurol (Paris) 2026;182(9):831–… |
 | Baromètre Santé publique France | confirmé | https://www.santepubliquefrance.fr/barometre-de-sante-publique-france-2024 | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur sources primaires : page Baromètre de Santé publique France 2024 (mise à jour le 11/… |
 | DREES (enquête décennale Santé) | confirmé | https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/er542.pdf | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur source primaire (ER542, décembre 2006) : 10 861 céphalalgiques (46,8 %) ; migraine p… |
 | eDOL-CephaMig | confirmé | https://www.fondation-analgesia.org/projets-recherche-douleur-france/suivi-douleur-chroni… | 19/12/2026 | 15/01/2027 | Revu et confirmé le 19/12/2026 sur sources primaires : page officielle Analgesia (date de dernière modification indexée… |
@@ -471,7 +473,7 @@ Chaque nouveauté utile reçoit un identifiant stable et un statut humain ; la s
 | 421 | Essai | Headache in the Emergency Department (ED) - A Multi-Center Research Network to Optimize t… | à vérifier | lien avec le cycle hormonal à vérifier | à vérifier | — |
 | 420 | Essai | An Observational Study Evaluating the Safety of Topiramate for the Prevention of Migraine | à vérifier | lien avec le cycle hormonal à vérifier | à vérifier | — |
 
-- … 5 autre(s) élément(s) dans la file.
+- … 419 autre(s) élément(s) dans la file.
 
 ### Comptage PRISMA (tri humain)
 
@@ -554,9 +556,9 @@ Changements enregistrés depuis la dernière visite marquée. `python swarm.py d
 
 ### Depuis le 13/12/2026 15:51 UTC (première visite : fenêtre de 7 jours)
 
-- **Relecture** : 5 nouvel(s) élément(s), 0 décision(s) récente(s), 444 en attente (annexe §12).
-- **Pistes** : 5 nouvelle(s), 0 mise(s) à jour (annexe §13).
-- **Actions** : 5 événement(s) — Rédiger la note d'intention de 2 pages pour la Fondation AP… (revue) ; Contacter La Voix des Migraineux, EndoFrance et les référen… (revue) ; Verrouiller le cahier des charges 1 page de « Ma fiche Migr… (revue).
+- **Relecture** : 444 nouvel(s) élément(s), 0 décision(s) récente(s), 444 en attente (annexe §12).
+- **Pistes** : 9 nouvelle(s), 0 mise(s) à jour (annexe §13).
+- **Actions** : 115 événement(s) — Rédiger la note d'intention de 2 pages pour la Fondation AP… (revue) ; Contacter La Voix des Migraineux, EndoFrance et les référen… (revue) ; Verrouiller le cahier des charges 1 page de « Ma fiche Migr… (revue).
 - **Alertes de santé** : Cycle partiel : verify, test, neon. ; Analyse Neon indisponible : Réponse Gemini Neon inexploitable : sections manquantes (1, 2, 3, 4, 5, 6) ; 53 caractères reçus ; extrait : « Je ne sui. ; Marge du prompt faible : 3568 caractères (seuil 5000)..
 - **Dernière sauvegarde** : sauvegarde_20261220-154352.zip (il y a 0.0 j).
 
@@ -606,7 +608,7 @@ Chaque fiche extrait type d'étude, population, lien hormonal, intervention, com
 | 579 | Craniosacral Therapy in Migraine: A Feasibility Study | essai clinique | à vérifier | à vérifier | Craniosacral therapy, Low s… | à vérifier | à vérifier | à relire |
 | 578 | A Study Using Botulinum Toxin Type A as Headache Prophylaxi… | essai clinique | adultes migraineux | à vérifier | Botulinum Toxin Type A, pla… | à vérifier | à vérifier | à relire |
 
-- … 10 autre(s) fiche(s) dans la base.
+- … 577 autre(s) fiche(s) dans la base.
 
 ## 17. Alertes d'événements
 
@@ -625,29 +627,29 @@ Alertes locales dédoublonnées : essai avec site en France, changement de statu
 
 Aucune date précise publiée pour ces sujets ; une année ou un mois seul ne déclenche pas d'alerte.
 
-- **Compteurs** : 125 alerte(s) — 125 nouvelle(s), 0 vue(s), 125 créée(s) ce cycle.
+- **Compteurs** : 98 alerte(s) — 98 nouvelle(s), 0 vue(s), 98 créée(s) ce cycle.
 
-- **Rétractation / retrait** — Estrogen-withdrawal migraine. II. Attempted prophylaxis by continuous estradiol administration. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Estrogen-withdrawal migraine. I. Duration of exposure required and attempted prophylaxis by premenstrual estrogen administration. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — "Menstrual" migraine: towards a definition. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstruation, sex hormones, and migraine. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual migraine. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Sex hormones and headache 1999 (menstrual migraine). : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual migraine: a review of prophylactic therapies. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual migraine. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Extended-cycle oral contraception: a new option for routine use. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Prevention of menstrual attacks of migraine: a double-blind placebo-controlled crossover study. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual migraine: pathophysiology, diagnosis, and impact. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual migraine. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Estrogen replacement and migraine. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Contraception and headache. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Migraine Management During Menstruation and Menopause. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Treating migraine with contraceptives. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Migraine, menopause and hormone replacement therapy. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual and perimenopausal migraine: A narrative review. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual migraine: a distinct disorder needing greater recognition. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- **Rétractation / retrait** — Menstrual Migraines: Diagnosis, Evidence, and Treatment. : Rétractation ou retrait signalé dans le titre ou le résumé. (statut nouvelle)
-- … 10 autre(s) alerte(s) dans la base.
+- **Essai avec site en France** — Eletriptan Provides Consistent Migraine Relief: Results Of A Within-Patient Multiple-Dose Study : Statut : COMPLETED — pays : Belgium Czechia Denmark France Germany Greece Hungary Italy Netherlands Norway Portugal Spain Sweden Turkey (Türkiye). (statut nouvelle)
+- **Essai avec site en France** — The Prolonged Use of Topiramate for Preventing Migraine Headaches : Statut : COMPLETED — pays : Austria Belgium Bulgaria Czechia Denmark France Germany Greece Hungary Ireland Norway Poland Portugal Russia Saudi Arabia Slovenia Spain Switzerland Turkey (Türkiye) United Kingdom. (statut nouvelle)
+- **Essai avec site en France** — Use Of GW274150 In The Prophylactic Treatment Of Migraine : Statut : COMPLETED — pays : Belgium Denmark Finland France Germany Italy Netherlands Norway Spain. (statut nouvelle)
+- **Essai avec site en France** — PFx Closure System in Subjects With Cryptogenic Stroke,Transient Ischemic Attack,Migraine or Decompression Illness(PFO) : Statut : SUSPENDED — pays : Belgium France Germany. (statut nouvelle)
+- **Essai avec site en France** — Patent Foramen Ovale Closure or Anticoagulants Versus Antiplatelet Therapy to Prevent Stroke Recurrence : Statut : COMPLETED — pays : France. (statut nouvelle)
+- **Essai avec site en France** — BI 44370 TA in Acute Migraine Attack : Statut : COMPLETED — pays : Belgium El Salvador France Germany Italy Netherlands Spain Sweden United Kingdom. (statut nouvelle)
+- **Essai avec site en France** — Orbitofrontal Cortex (OFC) Influence on Addictive Medication Overuse Headache (MOH) Deriving From Migraine : Statut : COMPLETED — pays : France. (statut nouvelle)
+- **Essai avec site en France** — Dose-ranging Study of Oral COL-144 in Acute Migraine Treatment : Statut : COMPLETED — pays : Belgium Finland France Germany Spain. (statut nouvelle)
+- **Essai avec site en France** — French Database of Occipital Nerves Stimulation in the Treatment of Refractory Chronic Headache Disorders : Statut : ACTIVE_NOT_RECRUITING — pays : France. (statut nouvelle)
+- **Essai avec site en France** — Protocol to Ease Acute Cephalalgia in Emergency-department : Statut : COMPLETED — pays : France. (statut nouvelle)
+- **Essai avec site en France** — TRiptan Use and Serious Vascular Events in Elderly Over 65 Years : Statut : UNKNOWN — pays : France. (statut nouvelle)
+- **Essai avec site en France** — Interest of Auriculotherapy in Prophylaxis of Migraine and Headache in Patients With Migraines : Statut : COMPLETED — pays : France. (statut nouvelle)
+- **Essai avec site en France** — Primary Headache and Psychological Factors, Mental Functioning and Attachment Modalities. : Statut : UNKNOWN — pays : France. (statut nouvelle)
+- **Essai avec site en France** — Infants Colics : Towards a Migrainous Origin ? : Statut : UNKNOWN — pays : France. (statut nouvelle)
+- **Essai avec site en France** — Study of Sustained Benefit of AMG334 in Adult Episodic Migraine Patients : Statut : COMPLETED — pays : United States Argentina Austria Belgium Czechia Finland France Germany Greece Ireland Israel Italy Netherlands Poland Portugal Slovakia Spain United Kingdom. (statut nouvelle)
+- **Essai avec site en France** — A Study of Lasmiditan (LY573144) Over Four Migraine Attacks : Statut : COMPLETED — pays : United States Austria Belgium China Czechia Denmark France Germany Hungary India Italy Mexico Netherlands Russia Spain Switzerland United Kingdom. (statut nouvelle)
+- **Essai avec site en France** — A Study to Evaluate the Efficacy and Safety of Erenumab in Adults With Medication Overuse Headache : Statut : COMPLETED — pays : United States Australia Austria Czechia Finland France Hungary Italy Poland Portugal Spain United Kingdom. (statut nouvelle)
+- **Essai avec site en France** — Brain Perfusion Assessment in the Acute Phase of Migraine Aura : Statut : TERMINATED — pays : France. (statut nouvelle)
+- **Essai avec site en France** — A 12-Month Study of Lasmiditan (LY573144) Treatment in Children Aged 6 to 17 With Migraine : Statut : TERMINATED — pays : United States Belgium Canada France Germany India Italy Japan Mexico Netherlands Puerto Rico Romania Russia Spain United Kingdom. (statut nouvelle)
+- **Essai avec site en France** — A Study of Lasmiditan (LY573144) Treatment in Children Aged 6 to 17 With Migraine : Statut : TERMINATED — pays : United States Belgium Canada France Germany India Italy Japan Mexico Netherlands Puerto Rico Romania Russia Spain United Kingdom. (statut nouvelle)
+- … 78 autre(s) alerte(s) dans la base.
 
 ## 18. Tableau de bord longitudinal
 
@@ -661,7 +663,7 @@ Aucune date précise publiée pour ces sujets ; une année ou un mois seul ne d�
 | Nouveaux éléments de veille française | 135 | 0 | nouveau |
 | Nouveaux éléments de relecture | 444 | 0 | nouveau |
 | Nouvelles pistes | 9 | 0 | nouveau |
-| Nouvelles alertes | 125 | 0 | nouveau |
+| Nouvelles alertes | 98 | 0 | nouveau |
 | Événements d'actions | 115 | 0 | nouveau |
 
 Lecture : les compteurs portent sur l'activité enregistrée dans la base ; les variations négatives signalent une baisse d'activité, pas une perte de données.

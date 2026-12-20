@@ -43,7 +43,7 @@ _EDOL_LAUNCH_2027 = re.compile(
     re.IGNORECASE,
 )
 _EDOL_BENCHMARK_ALIGNED_2027 = re.compile(
-    r"cohorte nichée CephaMig annoncé en 2027",
+    r"cohorte nichée CephaMig annoncé(?:e)? en 2027",
     re.IGNORECASE,
 )
 

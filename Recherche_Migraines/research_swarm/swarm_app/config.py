@@ -261,7 +261,13 @@ SUPERVISION_BACKUP_MAX_AGE_DAYS = 7.0
 
 # Fiches de lecture, alertes d'événements et tableau de bord.
 ALERT_DEADLINE_DAYS = 7
-ALERT_RETRACTION_RE = r"retract|rétract|withdraw|retiré|retire"
+ALERT_RETRACTION_RE = (
+    r"\bretract(?:ed|ion|ions|s)?\b|\brétract(?:ation|ations|é|ée|és|ées|er)?\b"
+    r"|\bwithdrawn\s+by\s+(?:the\s+)?(?:authors?|publishers?|journal|editors?)\b"
+    r"|\bnotice\s+of\s+withdrawal\b|\bwithdrawal\s+notice\b"
+    r"|\b(?:article|paper|study|publication|manuscript)\s+(?:has\s+been\s+|was\s+|is\s+)?withdrawn\b"
+    r"|\b(?:article|publication|étude|etude)\s+retir[ée]e?\b"
+)
 DASHBOARD_DAYS_DEFAULT = 30
 
 # Rétractations structurées : OpenAlex (include_pulled=true) + Crossref (updated-by).

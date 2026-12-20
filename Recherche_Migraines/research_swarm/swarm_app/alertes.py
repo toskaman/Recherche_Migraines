@@ -490,6 +490,22 @@ def sync_alerts(
         previous_statuses=previous_statuses, retraction_signals=retraction_signals,
         followup_signals=followup_signals,
     )
+    if (
+        hasattr(store, "delete_alert")
+        and hasattr(store, "list_alerts")
+        and (pubs is not None or french_items is not None)
+    ):
+        current_retract_keys = {
+            str(alert.get("event_key") or "")
+            for alert in alerts
+            if alert.get("kind") == "retractation"
+        }
+        for old_alert in store.list_alerts(kind="retractation"):
+            event_key = str(old_alert.get("event_key") or "")
+            if event_key.startswith("retractation:doi:"):
+                continue
+            if event_key and event_key not in current_retract_keys:
+                store.delete_alert(old_alert.get("id"))
     new_count = 0
     for alert in alerts:
         result = store.save_alert(alert, now=now)

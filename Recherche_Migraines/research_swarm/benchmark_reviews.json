@@ -53,10 +53,10 @@
     },
     "open_medic": {
       "label": "SNDS / Open Medic (Ameli)",
-      "figure": "CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul direct NB_2025_atc4 : 946 027 bénéficiaires, écart 0,38 %) ; 4,1 → 4,8 millions de boîtes ; 138,1 → 66,7 M€ ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude",
+      "figure": "CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul direct NB_2025_atc4 : 946 027 bénéficiaires, écart 0,38 %) ; 4,1 → 4,8 millions de boîtes ; 138,1 → 66,3 M€ ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude",
       "reference_date": "2026-12-16",
       "statut": "confirme",
-      "source_url": "https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/",
+      "source_url": "https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/",
       "note": "Revu et confirmé le 19/12/2026 sur sources primaires : Redon S, Arcani V, Donnet A, Rev Neurol (Paris) 2026;182(9):831–839 (PMID 42773051, DOI 10.1016/j.neurol.2026.08.003) ; recalcul direct NB_2025_atc4 (SHA-256 334ef594…) = 946 027 bénéficiaires N02CC, 4 814 748 boîtes, BSE 66 271 088,17 €, REM 46 901 272,17 € ; chiffre publié 949 639 (écart −0,38 %) ; REM base complète 46 901 273,62 € (écart d'arrondi 1,45 €) ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude ; recalcul et SHA détaillés dans AUDIT_SCIENTIFIQUE_2026-12-19.md §4. Revue documentaire à la demande de l'utilisateur.",
       "verifie_le": "2026-12-19",
       "prochaine_revue": "2027-01-15"

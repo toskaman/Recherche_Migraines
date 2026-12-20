@@ -2164,6 +2164,11 @@ class Store:
             )
             return {"id": int(row["id"]), "nouvelle": False}
 
+    def delete_alert(self, alert_id) -> bool:
+        with self._conn() as conn:
+            cur = conn.execute("DELETE FROM event_alerts WHERE id=?", (int(alert_id),))
+        return cur.rowcount > 0
+
     def get_alert(self, alert_id) -> dict | None:
         with self._conn() as conn:
             row = conn.execute(
