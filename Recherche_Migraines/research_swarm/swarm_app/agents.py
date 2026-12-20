@@ -171,13 +171,13 @@ class ScoutAgent:
         errors: list[dict] = []
         searched_at = _now()
 
-        def _observation(source, query, scope, raw, kept, error="", details=None):
+        def _observation(source, query, log_scope, raw, kept, error="", details=None):
             raw_items = list(raw or []) if not error else []
             kept_items = list(kept or []) if not error else []
             return {
                 "source": source,
                 "query": str(query or ""),
-                "scope": scope,
+                "scope": log_scope,
                 "results_count": len(raw_items),
                 "filtered_count": max(0, len(raw_items) - len(kept_items)),
                 "kept": kept_items,
@@ -186,7 +186,7 @@ class ScoutAgent:
                 "details": dict(details or {}),
             }
 
-        def _query_job(source, scope, queries, search_fn, relevance_fn, details=None):
+        def _query_job(source, log_scope, queries, search_fn, relevance_fn, details=None):
             items = []
             observed = []
             for query in queries:
@@ -194,11 +194,11 @@ class ScoutAgent:
                     raw = list(search_fn(query) or [])
                     kept = [item for item in raw if relevance_fn(item)]
                     items.extend(raw)
-                    observed.append(_observation(source, query, scope, raw, kept, details=details))
+                    observed.append(_observation(source, query, log_scope, raw, kept, details=details))
                 except Exception as exc:  # noqa: BLE001
                     errors.append({"source": source, "query": query, "error": str(exc)})
                     observed.append(
-                        _observation(source, query, scope, [], [], str(exc), details=details)
+                        _observation(source, query, log_scope, [], [], str(exc), details=details)
                     )
             return {"items": items, "observations": observed}
 

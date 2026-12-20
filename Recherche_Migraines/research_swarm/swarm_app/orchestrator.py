@@ -420,6 +420,15 @@ class Orchestrator:
                 f"périmètre de recherche inconnu : {scope} "
                 f"(attendu : {', '.join(config.SEARCH_SCOPES)})"
             )
+        if scope != config.DEFAULT_SCOPE:
+            # Le méga prompt et les requêtes Neon sont propres au périmètre par défaut.
+            if run_neon:
+                self.log(
+                    "Analyse Gemini Neon ignorée : le méga prompt est propre au périmètre "
+                    f"'{config.DEFAULT_SCOPE}'."
+                )
+            run_neon = False
+            use_neon_queries = False
         base_queries = list(queries) if queries else config.queries_for_scope(scope)
         topic = str(topic or config.scope_topic(scope))
         run_id = self.store.start_run(topic)

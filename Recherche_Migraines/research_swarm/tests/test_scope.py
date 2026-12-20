@@ -8,6 +8,7 @@ from contextlib import ExitStack
 from pathlib import Path
 from unittest.mock import patch
 
+import swarm
 from swarm_app import config
 from swarm_app.agents import ScoutAgent, is_relevant_publication, is_relevant_trial
 from swarm_app.orchestrator import Orchestrator
@@ -19,6 +20,44 @@ PUBMED_GENERAL_XML = """<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>
 <ArticleTitle>Migraine treatment in adults: a review</ArticleTitle>
 <Abstract><AbstractText>General review of migraine treatment.</AbstractText></Abstract>
 <Journal><Title>Headache</Title></Journal></Article></MedlineCitation></PubmedArticle></PubmedArticleSet>"""
+
+_AGENT_CLASSES = [
+    ("ScoutAgent", "scout"),
+    ("ReaderAgent", "reader"),
+    ("DiscoveryAgent", "discover"),
+    ("VerifierAgent", "verify"),
+    ("TesterAgent", "test"),
+    ("NeonAgent", "neon"),
+    ("SynthesizerAgent", "synthesize"),
+    ("CriticAgent", "critic"),
+]
+
+
+class DummyAgent:
+    def __init__(self, name, seen=None):
+        self.name = name
+        self.seen = seen
+
+    def run(self, ctx):
+        if self.seen is not None and self.name == "scout":
+            self.seen.update({
+                "scope": ctx.scope,
+                "queries": list(ctx.queries),
+                "topic": ctx.topic,
+                "run_neon": ctx.run_neon,
+                "neon_queries": list(ctx.neon_queries),
+            })
+        return {"ok": True, "summary": {"agent": self.name}}
+
+
+def _patch_agents(stack, seen):
+    for cls_name, agent_name in _AGENT_CLASSES:
+        stack.enter_context(
+            patch(
+                f"swarm_app.orchestrator.{cls_name}",
+                side_effect=lambda n=agent_name: DummyAgent(n, seen),
+            )
+        )
 
 
 class SearchScopeConfigTests(unittest.TestCase):
@@ -55,38 +94,10 @@ class SearchScopeConfigTests(unittest.TestCase):
 class OrchestratorScopeTests(unittest.TestCase):
     def test_run_passes_scope_to_agents(self):
         seen = {}
-
-        class DummyAgent:
-            def __init__(self, name):
-                self.name = name
-
-            def run(self, ctx):
-                if self.name == "scout":
-                    seen["scope"] = ctx.scope
-                    seen["queries"] = list(ctx.queries)
-                    seen["topic"] = ctx.topic
-                return {"ok": True, "summary": {"agent": self.name}}
-
-        classes = [
-            ("ScoutAgent", "scout"),
-            ("ReaderAgent", "reader"),
-            ("DiscoveryAgent", "discover"),
-            ("VerifierAgent", "verify"),
-            ("TesterAgent", "test"),
-            ("NeonAgent", "neon"),
-            ("SynthesizerAgent", "synthesize"),
-            ("CriticAgent", "critic"),
-        ]
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp) / "s.sqlite")
             with ExitStack() as stack:
-                for cls_name, agent_name in classes:
-                    stack.enter_context(
-                        patch(
-                            f"swarm_app.orchestrator.{cls_name}",
-                            side_effect=lambda n=agent_name: DummyAgent(n),
-                        )
-                    )
+                _patch_agents(stack, seen)
                 orch = Orchestrator(store=store, client=FakeClient(), log=lambda *_: None)
                 result = orch.run(
                     scope="migraine", run_tests=False, link_check=False,
@@ -104,6 +115,80 @@ class OrchestratorScopeTests(unittest.TestCase):
             )
             with self.assertRaises(ValueError):
                 orch.run(scope="inconnu", run_tests=False, link_check=False, run_neon=False)
+
+    def test_migraine_scope_skips_neon_and_keeps_pending_queries(self):
+        seen = {}
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Store(Path(tmp) / "s.sqlite")
+            r1 = store.start_run("cycle 1")
+            nid = store.save_neon_run({"run_id": r1, "status": "ok", "answer": "x"})
+            store.save_neon_queries(nid, r1, ["menstrual migraine education"])
+            with ExitStack() as stack:
+                _patch_agents(stack, seen)
+                orch = Orchestrator(store=store, client=FakeClient(), log=lambda *_: None)
+                result = orch.run(
+                    scope="migraine", run_tests=False, link_check=False,
+                    run_neon=True, use_neon_queries=True,
+                )
+            self.assertEqual(result["status"], "ok")
+            self.assertEqual(
+                [p["query"] for p in store.pending_neon_queries()],
+                ["menstrual migraine education"],
+            )
+        self.assertFalse(seen["run_neon"])
+        self.assertEqual(seen["neon_queries"], [])
+        self.assertEqual(seen["queries"], config.queries_for_scope("migraine"))
+
+    def test_resume_context_keeps_scope(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            orch = Orchestrator(
+                store=Store(Path(tmp) / "s.sqlite"), client=FakeClient(), log=lambda *_: None
+            )
+            state = {
+                "scope": "migraine",
+                "topic": config.scope_topic("migraine"),
+                "queries": config.queries_for_scope("migraine"),
+                "neon_queries": [],
+                "results": {},
+            }
+            ctx, results = orch._context_from_checkpoint(7, state)
+        self.assertEqual(ctx.scope, "migraine")
+        self.assertEqual(ctx.topic, config.scope_topic("migraine"))
+        self.assertEqual(ctx.queries, config.queries_for_scope("migraine"))
+        self.assertEqual(results, {})
+
+
+class WatchScopeTests(unittest.TestCase):
+    def test_watch_passes_scope_to_orchestrator(self):
+        captured = {}
+
+        class DummyStore:
+            def prune_cycle_checkpoints(self):
+                return 0
+
+            def latest_resumable_checkpoint(self):
+                return None
+
+        class DummyOrchestrator:
+            def __init__(self, **kwargs):
+                self.store = DummyStore()
+
+            def run(self, **kwargs):
+                captured.update(kwargs)
+                return {"status": "ok", "report_path": "x", "results": {}}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch("swarm.Orchestrator", DummyOrchestrator), \
+                    patch("swarm.acquire_watch_lock", return_value=(True, "test")), \
+                    patch("swarm.release_watch_lock", return_value=None), \
+                    patch("swarm.make_logger", return_value=lambda *_: None):
+                code = swarm.main([
+                    "watch", "--perimetre", "migraine", "--max-cycles", "1",
+                    "--interval-minutes", "0", "--out", str(Path(tmp) / "RAPPORT.md"),
+                    "--no-links", "--skip-tests", "--no-neon",
+                ])
+        self.assertEqual(code, 0)
+        self.assertEqual(captured["scope"], "migraine")
 
 
 class ScoutScopeTests(unittest.TestCase):
