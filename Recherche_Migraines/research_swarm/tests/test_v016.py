@@ -836,7 +836,7 @@ class CoverageTests(unittest.TestCase):
         )
         client = RouterClient({
             "sfetd-douleur.org/feed/": "",
-            "sfetd-douleur.org/actualites/": page,
+            "www.sfetd-douleur.org/": page,
             "news.google.com": "<rss></rss>",
         })
         items, errors = fetch_sfetd(client)
@@ -849,7 +849,7 @@ class CoverageTests(unittest.TestCase):
         empty_rss = "<rss><channel><title>Vide</title></channel></rss>"
         broken_page_client = RouterClient({
             "sfetd-douleur.org/feed/": empty_rss,
-            "sfetd-douleur.org/actualites/": "",
+            "www.sfetd-douleur.org/": "",
             "ansm.sante.fr/rss/": empty_rss,
             "ansm.sante.fr/actualites/": "",
             "ansm.sante.fr/informations-de-securite/": "",

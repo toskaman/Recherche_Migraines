@@ -37,7 +37,7 @@ Requêtes : 7 ; détail en annexe.
 
 - Affirmations chiffrées non confirmées par le contrôle automatique (relecture manuelle confirmée le 20/12/2026, voir audit §3) : prevalence_france_34_5, prevalence_5eu_47_8, diagnostic_delay_7_5, uphill_battle_36_2, professionals_2_7, sumatriptan_or_4_62, cgp_provocation_13_38, progesterone_femelles_trois_fois (annexe §6).
 - Benchmark : 14 chiffres clés confirmés (repère du 16 déc. 2026 ; voir annexe, section 6.3).
-- Liens cassés : 1 (annexe §6).
+- Liens cassés : 1 (annexe §6 ; constat du cycle précédent, lien corrigé depuis).
 
 ---
 
@@ -157,8 +157,8 @@ Chaque piste est une heuristique calculée sur le corpus collecté. Un score él
 ### 6.2 Liens des documents
 
 - Total : 218 ; ok : 162 ; protégés (blocage anti-robot) : 44 ; cassés : 1 ; autres : 11.
-- Liens cassés :
-  - https://www.chu-lille.fr/services/centre-devaluation-et-de-traitement-de-la-douleur-chronique (HTTP 404, dans KIT_DEMARRAGE_MIGRAINE.md)
+- Liens cassés (constat du cycle précédent, lien corrigé depuis) :
+  - Ancien lien du CHU Lille dans KIT_DEMARRAGE_MIGRAINE.md (HTTP 404), remplacé par https://sfemc.fr/qui-sommes-nous.
 
 ### 6.3 Chiffres clés du benchmark
 

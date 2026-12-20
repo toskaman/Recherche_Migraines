@@ -116,7 +116,7 @@ HAS_PAGES = [
     "https://www.has-sante.fr/jcms/fc_2875171/fr/recherche?q=migraine",
 ]
 SFETD_PAGES = [
-    "https://sfetd-douleur.org/actualites/",
+    "https://www.sfetd-douleur.org/",
 ]
 # Registres d'essais complémentaires (CTIS : essais européens ; ICTRP : portail OMS).
 CTIS_SEARCH_URL = "https://euclinicaltrials.eu/ctis-public-api/search"
