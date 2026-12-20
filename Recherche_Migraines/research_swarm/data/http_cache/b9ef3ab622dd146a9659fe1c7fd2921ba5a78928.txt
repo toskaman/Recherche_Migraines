@@ -1,0 +1,2687 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>SFETD &#8211; Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</title>
+	<atom:link href="https://www.sfetd-douleur.org/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.sfetd-douleur.org/</link>
+	<description></description>
+	<lastBuildDate>Tue, 08 Dec 2026 14:15:20 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.sfetd-douleur.org/wp-content/uploads/2019/06/cropped-iconesite-32x32.jpg</url>
+	<title>SFETD &#8211; Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</title>
+	<link>https://www.sfetd-douleur.org/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>JOURNEE THEMATIQUELa radiofréquence en médecine de la douleur : Pour qui, pourquoi et comment ?</title>
+		<link>https://www.sfetd-douleur.org/journee-thematiquela-radiofrequence-en-medecine-de-la-douleur-pour-qui-pourquoi-et-comment-briune-journee-pour-comprendre-les-techniques-identifier-les-indications-et-organiser-la-prise/</link>
+		
+		<dc:creator><![CDATA[Anastasiia KMETSYNSKA]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 16:09:59 +0000</pubDate>
+				<category><![CDATA[Journées Thématiques]]></category>
+		<category><![CDATA[2026]]></category>
+		<category><![CDATA[Action de sensibilisation]]></category>
+		<category><![CDATA[Format présentiel]]></category>
+		<category><![CDATA[Tout professionnel de santé]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=24725</guid>
+
+					<description><![CDATA[<p><b>12 février 2027 – Action de sensibilisation – Format présentiel – Public PDS<br />
+<br />
+Inscription possible jusqu'au 11 février 2027<br />
+<br />
+Inscription gratuite mais obligatoire</b><br /></p>
+<p>L’article <a href="https://www.sfetd-douleur.org/journee-thematiquela-radiofrequence-en-medecine-de-la-douleur-pour-qui-pourquoi-et-comment-briune-journee-pour-comprendre-les-techniques-identifier-les-indications-et-organiser-la-prise/">JOURNEE THEMATIQUE&lt;br&gt;La radiofréquence en médecine de la douleur : Pour qui, pourquoi et comment ?</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="24725" class="elementor elementor-24725" data-elementor-post-type="post">
+				<div class="elementor-element elementor-element-df14d42 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="df14d42" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-2c8729e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2c8729e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0610f1e elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="0610f1e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">JOURNEE THEMATIQUE<br>
+La radiofréquence en médecine de la douleur
+</h1>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2b42633 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="2b42633" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-408eaf5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="408eaf5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f6663b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="f6663b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div>Pour qui ?</div><div>Pourquoi ?</div><div>Comment ?</div><div><i>Une journée pour comprendre les techniques, identifier les indications et organiser la prise en charge.</i></div>								</div>
+				</div>
+		<div class="elementor-element elementor-element-17c2dc0 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="17c2dc0" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-04cc27f elementor-widget elementor-widget-heading" data-id="04cc27f" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Programme
+</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-556dddd wpr-data-table-type-custom wpr-table-align-items-left elementor-widget elementor-widget-wpr-data-table" data-id="556dddd" data-element_type="widget" data-e-type="widget" data-widget_type="wpr-data-table.default">
+				<div class="elementor-widget-container">
+					
+				
+		<div class="wpr-table-container">
+		<div class="wpr-table-inner-container " data-table-sorting="no" data-custom-pagination="no" data-row-pagination="" data-entry-info="no" data-rows-per-page="">
+
+		
+						<table class="wpr-data-table">
+								
+				<thead>
+					<tr class="wpr-table-head-row wpr-table-row">
+					
+						<th class="wpr-table-th elementor-repeater-item-9b9ac27" colspan="1">
+							<div class="">
+																
+																	<span class="wpr-table-text">HORAIRES</span>
+																																															</div>
+						</th>
+						
+						<th class="wpr-table-th elementor-repeater-item-9d2e7c1" colspan="1">
+							<div class="">
+																
+																	<span class="wpr-table-text">SÉQUENCE</span>
+																																															</div>
+						</th>
+						
+						<th class="wpr-table-th elementor-repeater-item-ca65930" colspan="1">
+							<div class="">
+																
+																	<span class="wpr-table-text">OBJECTIF / FORMAT</span>
+																																															</div>
+						</th>
+						
+						<th class="wpr-table-th elementor-repeater-item-7443090" colspan="1">
+							<div class="">
+																
+																	<span class="wpr-table-text">ORATEURS PRESSENTIS</span>
+																																															</div>
+						</th>
+											</tr>
+				</thead>
+
+				<tbody>
+									<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-1ac217d wpr-odd">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-673d6e3 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												9h00											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-261e937 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Accueil café											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-df86a00 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																											
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-be82b9f wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																											
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-92536fc wpr-even">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-6016da1 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												9 h 30											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-abc6357 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Ouverture											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-313495e wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Pourquoi parler de radiofréquence aujourd’hui ?											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-b145d4b wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Valeria Martinez · Marc Lévêque											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-ceca5b9 wpr-odd">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-7a5b9c0 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												9h40											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-81fe219 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												La radiofréquence : comment ça marche ?											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-c2b424d wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Conventionnelle, pulsée, refroidie et bipolaire
+											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-a98afa4 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Marc Lévêque
+											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-54b5319 wpr-even">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-e4dda96 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												10h10											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-ed95167 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Pour qui et pour quelles douleurs ? 											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-dd7d7b8 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Place dans l’arsenal thérapeutique, indications et limites
+											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-789aec7 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Valeria Martinez											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-cd547f3 wpr-odd">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-9f755ff wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												10h40											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-95ecc8f wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												RF pulsée et douleurs neuropathiques 											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-322371d wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Résultats des études, indications et niveau de preuve											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-b69c3c8 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Cyril Quemeneur
+											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-f187e80 wpr-even">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-6f75d8e wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												11h10											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-7dc31f0 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Pause café											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-92fca2d wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																											
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-7dbc229 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																											
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-703e13f wpr-odd">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-7e0c61b wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												11h30											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-96939ae wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												RF et douleurs arthrosiques 											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-9c141c3 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Genou, douleurs après prothèse, autres articulations											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-7c9d9c9 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Thomas Olivieri											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-6d633f1 wpr-even">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-1db7565 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												12h00											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-fb41864 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Technique et organisation du parcours											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-55cc47b wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Sélection, réalisation du geste et suivi											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-b3e46e8 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Cyril Quemeneur
+											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-09e5347 wpr-odd">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-5caa830 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												12h20											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-7f98adc wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Questions de la matinée ou quizz											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-4cc3c2a wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Discussion transversale											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-73e2b16 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Ensemble des intervenants											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-0c87ddd wpr-even">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-7dccc27 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												12h30											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-943d55b wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Déjeuner											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-d3d29b5 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																											
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-5ec475f wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																											
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-d4cd65e wpr-odd">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-c4d2f11 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												14h00											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-6a1ac3a wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Nomenclature : où en est-on ?											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-f4323e7 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Les enjeux de la nomenclature et du codage des actes
+											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-7bc02d1 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Violaine d’Ans											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-8395b8c wpr-even">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-e034dd8 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												14h10											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-e293eac wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												RF rachidienne : quelles applications ?											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-9b856da wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Douleurs facettaires, sacro-iliaques et radiculaires											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-51744e3 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Sylvie Raoul											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-31dc5b5 wpr-odd">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-13564c6 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												14h40											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-18fbc1a wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Cas cliniques : décider ensemble
+											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-8fce2e3 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Trois cas de 15 min : articulaire, neuropathique et rachidien											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-f90f971 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												VDA / ML / TO											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        					<tr class="wpr-table-body-row wpr-table-row elementor-repeater-item-a247b84 wpr-even">
+													
+							<td colspan="" rowspan="" class="elementor-repeater-item-788101a wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												15h25											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-8edbdc3 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Questions et messages à retenir											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-425c4c1 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Discussion avec la salle et conclusion											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+															
+							<td colspan="" rowspan="" class="elementor-repeater-item-8ed60e9 wpr-table-td">
+
+								<div class="wpr-td-content-wrapper ">
+
+																													<span>
+									 
+											<span class="wpr-table-text">
+												Ensemble des intervenants											</span>
+																				</span>
+																												
+								</div>
+
+							</td>
+												</tr>
+			        				</tbody>
+			</table>
+		</div>
+		</div>
+    					</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-f33fc20 elementor-align-left elementor-widget elementor-widget-button" data-id="f33fc20" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/wp-content/uploads/2026/12/Journee-radiofrequence-—-programme-2.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Programme</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-fb80d3d elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="fb80d3d" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-9eb9359 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9eb9359" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-77415b1 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="77415b1" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d11f0fd e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="d11f0fd" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8528f14 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="8528f14" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div><div><div>Inscription gratuite mais OBLIGATOIRE</div></div></div>								</div>
+				</div>
+				<div class="elementor-element elementor-element-da13c59 elementor-align-left elementor-widget elementor-widget-button" data-id="da13c59" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://colloquium.idloom.events/Journ%C3%A9e_radiofr%C3%A9quence_2027" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">S'inscrire</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-8d22b67 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="8d22b67" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-cb0c04b e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cb0c04b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-190e565 elementor-widget elementor-widget-heading" data-id="190e565" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Informations et modalités de participation</h2>				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-3e42ae8 elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="3e42ae8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div><p><strong>Public :</strong> Tout professionnel de santé</p><p><strong>Prérequis :</strong></p><ul><li>Travailler dans la prise en charge de la douleur</li></ul><p><strong>Durée :</strong> 7h</p><p><strong>Format </strong>: en présentiel à l&rsquo;Hôpital St Joseph (Paris)</p></div><p><strong style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Modalités et délais d’accès :</strong><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);"> L’inscription en ligne est obligatoire et possible jusqu&rsquo;au 11 février 2027</span></p><div><p><strong>Méthodes mobilisées :</strong></p><p>• Présentations Powerpoint,<br />• Echanges</p><p><strong>Evaluation des acquis :</strong> Non</p><p><strong>Nombre de participants  :</strong> 80</p></div><p>N’hésitez pas à nous faire connaître vos besoins spécifiques en contactant notre organisme :</p><p><a href="mailto:maleva.sante@sfetd.org">maleva.sante@sfetd.org</a></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-7352428 elementor-widget elementor-widget-image" data-id="7352428" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-large size-large wp-image-16720" height="247" sizes="(max-width: 400px) 100vw, 400px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg 400w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-300x185.jpg 300w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-310x191.jpg 310w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-150x93.jpg 150w" width="400">															</div>
+				</div>
+				</div>
+				</div>
+				</div>
+		<p>L’article <a href="https://www.sfetd-douleur.org/journee-thematiquela-radiofrequence-en-medecine-de-la-douleur-pour-qui-pourquoi-et-comment-briune-journee-pour-comprendre-les-techniques-identifier-les-indications-et-organiser-la-prise/">JOURNEE THEMATIQUE&lt;br&gt;La radiofréquence en médecine de la douleur : Pour qui, pourquoi et comment ?</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PROCHAINS WEBINAIRES &#8211; VOLET 15 : Rééducation et Douleur</title>
+		<link>https://www.sfetd-douleur.org/webinaires/</link>
+					<comments>https://www.sfetd-douleur.org/webinaires/#respond</comments>
+		
+		<dc:creator><![CDATA[Nathan Grisolet]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 10:46:24 +0000</pubDate>
+				<category><![CDATA[actu]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=24660</guid>
+
+					<description><![CDATA[<p>Mardi 10 novembre 2026 La neuromodulation 12h30 – 13h30 Lien de connexion </p>
+<p>IRD en SDC 18h – 19h Lien de connexion Numéro de réunion : 313 959 322 982 423 5 Code secret : fE9is7HB</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/webinaires/">PROCHAINS WEBINAIRES &#8211; VOLET 15 : Rééducation et Douleur</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">
+<p class="wp-block-paragraph"><strong>Webinaire 1 </strong>– <strong>Mardi 8 décembre</strong> 2026 : « Douleur et polyhandicap » de 18h à 19h  –  <a href="https://teams.microsoft.com/meet/3314385360537041?p=Y90UOmx6UpIgOPAmkw" target="_blank" rel="noopener"><strong>Lien de connexion</strong></a></p>
+<p class="wp-block-paragraph"><strong>Webinaire 2</strong> – <strong>Mardi 12 janvier</strong> 2027 : « Douleur et handicap : la douleur du patient amputé » de 18h à 19h – <a href="https://teams.microsoft.com/meet/3494128135553705?p=wNsZ5YjwjVYhveSy8P" target="_blank" rel="noopener"><strong>Lien de connexion</strong></a></p>
+<p class="wp-block-paragraph">Replays dans l&rsquo;Espace membres</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/webinaires/">PROCHAINS WEBINAIRES &#8211; VOLET 15 : Rééducation et Douleur</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.sfetd-douleur.org/webinaires/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>FORMATION HYBRIDE</title>
+		<link>https://www.sfetd-douleur.org/formation-distancielle/</link>
+					<comments>https://www.sfetd-douleur.org/formation-distancielle/#respond</comments>
+		
+		<dc:creator><![CDATA[Nathan Grisolet]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 09:54:57 +0000</pubDate>
+				<category><![CDATA[actu]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=24652</guid>
+
+					<description><![CDATA[<p>Utilisation du Neurostimulateur externe (TENS)<br />
+sessions de 3 modules<br />
+2ème semestre 2026<br />
+Infos &#038; inscriptions</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/formation-distancielle/">FORMATION HYBRIDE</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques</strong><br><br>3 modules en visio sur teams et 1 journée d&rsquo;ateliers pratiques</p>
+
+
+
+<p class="wp-block-paragraph">1er semestre 2027 <br><br><a href="https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-1/"><strong>Infos &amp; inscriptions</strong></a><br></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>L’article <a href="https://www.sfetd-douleur.org/formation-distancielle/">FORMATION HYBRIDE</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.sfetd-douleur.org/formation-distancielle/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>JOURNÉE THÉMATIQUE</title>
+		<link>https://www.sfetd-douleur.org/journee-thematique-2/</link>
+					<comments>https://www.sfetd-douleur.org/journee-thematique-2/#respond</comments>
+		
+		<dc:creator><![CDATA[Anastasiia KMETSYNSKA]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 09:52:34 +0000</pubDate>
+				<category><![CDATA[actu]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=24791</guid>
+
+					<description><![CDATA[<p>Save the date ! <br />
+Radiofréquence<br />
+12 février 2027<br />
+St Joseph – Paris<br />
+Bientôt en ligne</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/journee-thematique-2/">JOURNÉE THÉMATIQUE</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><br>La radiofréquence en médecine de la douleur : Pour qui, pourquoi, comment ?<br><br>Format présentiel le 12 février 2027 &#8211; Hôpital St Jospeh (Paris)<br><br></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.sfetd-douleur.org/journee-thematiquela-radiofrequence-en-medecine-de-la-douleur-pour-qui-pourquoi-et-comment-briune-journee-pour-comprendre-les-techniques-identifier-les-indications-et-organiser-la-prise/" target="_blank" rel="noopener"><strong>Infos &amp; Inscription gratuite mais obligatoire</strong></a></p>
+<p>L’article <a href="https://www.sfetd-douleur.org/journee-thematique-2/">JOURNÉE THÉMATIQUE</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.sfetd-douleur.org/journee-thematique-2/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>16èmes UNIVERSITES INFIRMIERES &#8211; NOUVEAU FORMAT !</title>
+		<link>https://www.sfetd-douleur.org/16emes-universites-infirmieres-nouveau-format/</link>
+					<comments>https://www.sfetd-douleur.org/16emes-universites-infirmieres-nouveau-format/#respond</comments>
+		
+		<dc:creator><![CDATA[Anastasiia KMETSYNSKA]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 09:50:05 +0000</pubDate>
+				<category><![CDATA[actu]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=24797</guid>
+
+					<description><![CDATA[<p>Save the date ! <br />
+Radiofréquence<br />
+12 février 2027<br />
+St Joseph – Paris<br />
+Bientôt en ligne</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/16emes-universites-infirmieres-nouveau-format/">16èmes UNIVERSITES INFIRMIERES &#8211; NOUVEAU FORMAT !</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">La consultation de l&rsquo;Infirmière Ressource Douleur<br><br>Du 21 au 23 mars 2027</p>
+
+
+
+<p class="wp-block-paragraph">Format présentiel en immersion au Domaine Lyon St Jospeh (Ste Foy les Lyon)</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.sfetd-douleur.org/universites-infirmieres-la-consultation-de-linfirmiere-ressource-douleur-2/" target="_blank" rel="noopener"><strong>Infos &amp; candidature</strong></a><br></p>
+<p>L’article <a href="https://www.sfetd-douleur.org/16emes-universites-infirmieres-nouveau-format/">16èmes UNIVERSITES INFIRMIERES &#8211; NOUVEAU FORMAT !</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.sfetd-douleur.org/16emes-universites-infirmieres-nouveau-format/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>FORMATION HYBRIDE</title>
+		<link>https://www.sfetd-douleur.org/formation-hybride/</link>
+					<comments>https://www.sfetd-douleur.org/formation-hybride/#respond</comments>
+		
+		<dc:creator><![CDATA[Anastasiia KMETSYNSKA]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 09:12:50 +0000</pubDate>
+				<category><![CDATA[actu]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=24769</guid>
+
+					<description><![CDATA[<p>Utilisation du Neurostimulateur externe (TENS)<br />
+sessions de 3 modules<br />
+2ème semestre 2026<br />
+Infos &#038; inscriptions</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/formation-hybride/">FORMATION HYBRIDE</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques</strong><br><br>3 modules en visio sur teams et 1 journée d&rsquo;ateliers pratiques</p>
+
+
+
+<p class="wp-block-paragraph">2ème semestre 2027<br><br><a href="https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-2/"><strong>Infos &amp; inscriptions</strong></a><br></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>L’article <a href="https://www.sfetd-douleur.org/formation-hybride/">FORMATION HYBRIDE</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.sfetd-douleur.org/formation-hybride/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>FORMATION NOUVEAU FORMAT ! Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques</title>
+		<link>https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-2/</link>
+		
+		<dc:creator><![CDATA[Anastasiia KMETSYNSKA]]></dc:creator>
+		<pubDate>Thu, 03 Sep 2026 14:25:40 +0000</pubDate>
+				<category><![CDATA[TENS]]></category>
+		<category><![CDATA[2027]]></category>
+		<category><![CDATA[Action de formation]]></category>
+		<category><![CDATA[Format distanciel ZOOM]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=24067</guid>
+
+					<description><![CDATA[<p><b>2ème sem 2027 – Action de formation – Format distanciel et présentiel – Public PDS</b><br />
+<br />
+<b>Inscription possible jusqu’au 1er septembre 2027</b><br />
+<br />
+<b>Tarif membre SFETD :</b> 250 € TTC<br />
+<b>Tarif non-membre :</b> 300 € TTC</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-2/">FORMATION &lt;span style=&quot;color: #cb222b;&quot;&gt;NOUVEAU FORMAT ! &lt;/span&gt;&lt;br&gt;Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques&lt;br&gt;</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="24067" class="elementor elementor-24067" data-elementor-post-type="post">
+				<div class="elementor-element elementor-element-df14d42 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="df14d42" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-2c8729e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2c8729e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0610f1e elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="0610f1e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">Formation Distancielle et Présentielle<br>
+Utilisation du neurostimulateur externe (TENS)
+<br>pour les douloureux chroniques</h1>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2b42633 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="2b42633" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-408eaf5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="408eaf5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8358233 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="8358233" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>La mise en place de TENS nécessite une consultation longue avec un acte d’éducation thérapeutique pour être efficiente. La formation répond à l’objectif de former les professionnels à la mise en place et à la surveillance de la TENS pour un patient douloureux chronique qu’il soit adulte ou pédiatrique.<br />Cette 8ème session, élaborée par la Commission Professionnelle Infirmière et mise en œuvre par MALEVA SANTE, revêt un nouveau format en 4 modules obligatoires (3 modules en distanciel + 1 module en présentiel)<br />Chaque module répond à plusieurs objectifs pédagogiques évaluables :</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-f738d43 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="f738d43" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-11db9aa elementor-widget elementor-widget-heading" data-id="11db9aa" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formation théorique</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-f6663b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="f6663b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<ul>
+ 	<li>
+<p style="font-weight: 400;"><strong>Module 1 : Physiopathologie – indications – CI – législation
+</strong></p>
+</li>
+</ul>
+<p style="font-weight: 400; color: #cb222b;"><strong>Jeudi 16 septembre 2027 de 17h30 à 19h30</strong></p>
+
+<ul>
+ 	<li style="list-style-type: none;">
+<ul>
+ 	<li style="font-weight: 400;">Comprendre la physiopathologie de la douleur</li>
+ 	<li style="font-weight: 400;">Comprendre les effets physiologiques du TENS</li>
+ 	<li style="font-weight: 400;">Maitriser les indications et contre-indications</li>
+ 	<li style="font-weight: 400;">Connaitre la législation</li>
+</ul>
+</li>
+</ul>
+<ul>
+ 	<li>
+<p style="font-weight: 400;"><strong>Module 2 : La TENS en pratique</strong></p>
+</li>
+</ul>
+<p style="font-weight: 400; color: #cb222b;"><strong>Jeudi 14 octobre 2027 de 17h30 à 19h30</strong></p>
+
+<ul>
+ 	<li style="list-style-type: none;">
+<ul>
+ 	<li style="font-weight: 400;">Connaître les différents appareils</li>
+ 	<li style="font-weight: 400;">Maîtriser les modes d’action et d’utilisation proposés par les différents appareils en fonction de l’indication</li>
+ 	<li style="font-weight: 400;">Définir l’emplacement des électrodes</li>
+ 	<li style="font-weight: 400;">Maîtriser le contenu des éléments à transmettre au patient dans le cadre de l’ETP</li>
+</ul>
+</li>
+</ul>
+<ul>
+ 	<li style="font-weight: 400;"><strong>Module 3 : Mise en place du TENS auprès des populations vulnérables aidées par un tiers (enfants, adolescents, personnes âgées, personnes dyscommunicantes et/ ou porteur d’un déficit) </strong></li>
+</ul>
+<p style="font-weight: 400; color: #cb222b;"><strong>Jeudi 4 novembre 2027 de 17h30 à 19h30</strong></p>
+
+<ul>
+ 	<li style="list-style-type: none;">
+<ul>
+ 	<li>Donner les éléments nécessaires aux personnes soignées pour une utilisation autonome du TENS dans leurs activités quotidiennes</li>
+ 	<li>Adapter sa communication et les éléments d’information aux besoins des personnes vulnérables et leurs aidants</li>
+ 	<li>Accompagner les aidants pour trouver leur place dans la mise en œuvre du TENS</li>
+</ul>
+</li>
+</ul>								</div>
+				</div>
+				<div class="elementor-element elementor-element-bda0351 elementor-widget elementor-widget-heading" data-id="bda0351" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formation pratique</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-88eb6e7 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="88eb6e7" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<ul>
+ 	<li><strong>Module 4 : Journée thématique (cas cliniques et manipulation pratiques)</strong></li>
+</ul>
+<span style="font-weight: 400; color: #cb222b;"><strong>Vendredi 28 janvier 2028 de 10h à 17h</strong></span>
+&#8211; FIAP Jean Monnet (<a href="https://www.google.com/maps/search/30+rue+Cabanis+Paris+14%C3%A8me?entry=gmail&amp;source=g" data-saferedirecturl="https://www.google.com/url?q=https://www.google.com/maps/search/30%2Brue%2BCabanis%2BParis%2B14%25C3%25A8me?entry%3Dgmail%26source%3Dg&amp;source=gmail&amp;ust=1788356579540000&amp;usg=AOvVaw2iqKNw0fN9CMhXGpCUrSvg">30 rue Cabanis Paris 14ème</a>)								</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-6b17063 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="6b17063" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div>Inscription individuelle ou inscription au titre de la formation professionnelle continue dans le cadre d’une convention</div>								</div>
+				</div>
+				<div class="elementor-element elementor-element-0184638 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="0184638" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-79bdf63 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="79bdf63" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-6dad06f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="6dad06f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-b141aa7 elementor-widget elementor-widget-heading" data-id="b141aa7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Tarif membre</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-f9571df elementor-widget elementor-widget-heading" data-id="f9571df" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">250 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-fa1ca1c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="fa1ca1c" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-3704386 elementor-widget elementor-widget-heading" data-id="3704386" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Tarif non-membre</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-60bc675 elementor-widget elementor-widget-heading" data-id="60bc675" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">300 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-c7dfcfa e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="c7dfcfa" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-9e1794d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9e1794d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d5b4b81 elementor-widget__width-initial elementor-align-center elementor-tablet-align-center elementor-widget elementor-widget-button" data-id="d5b4b81" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://colloquium.idloom.events/Utilisation_du_neurostimulateur_externe_pour_les_douloureux_chroniquesS8" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">S'inscrire</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-f617dd8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="f617dd8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8d32345 elementor-widget__width-initial elementor-align-center elementor-widget elementor-widget-button" data-id="8d32345" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/wp-content/uploads/2024/04/2024-CGV.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Voir les conditions générales de vente</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-8d22b67 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="8d22b67" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-cb0c04b e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cb0c04b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-190e565 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="190e565" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Informations et modalités de participation</h2>				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-3e42ae8 elementor-widget elementor-widget-text-editor" data-id="3e42ae8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div>
+<p><strong>Public :</strong> Conformément à l’article L-165.1 de l’arrêté du 17/10/2025, la formation s’adresse à tout professionnel de santé<br />Médecin /infirmier / kinésithérapeute / aide-soignant / pharmacien<br /><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);"><br /><b>Prérequis :</b></span></p>
+<ul>
+<li><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Ayant idéalement validé un DU douleur ou</span></li>
+<li><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Envisageant de valider un DU douleur ou</span></li>
+<li><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Travaillant en lien avec un prescripteur</span></li>
+</ul>
+<p><strong>Durée :</strong> 2h par module distanciel + 1 journée en présentiel<br /><strong><br />Format </strong>: en distanciel sur TEAMS et en présentiel au FIAP Paris<br /><strong><br />Modalités et délais d&rsquo;accès :</strong> L’inscription en ligne est obligatoire à titre individuel ou dans le cadre de la formation continue et au plus tard le 1er février 2027</p>
+<p><strong>Méthodes mobilisées</strong> : <br /><span style="color: #202122; font-family: sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400;">•</span> Utilisation d’un Espace PADDLET,<br />• Présentations Powerpoint,<br />• Ateliers pratiques,<br />• Echanges<br /><strong><br />Evaluation des acquis</strong> : Pré et Post Tests<br /><strong><br />Nombre de participants</strong> par session : 20</p>
+</div>
+<p>N’hésitez pas à nous faire connaître vos besoins spécifiques en contactant notre organisme : <a href="mailto:maleva.sante@sfetd.org" target="_blank" rel="noopener">maleva.sante@sfetd.org</a></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-5ea1c2f elementor-widget elementor-widget-image" data-id="5ea1c2f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-large size-large wp-image-16720" height="247" sizes="(max-width: 400px) 100vw, 400px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg 400w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-300x185.jpg 300w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-310x191.jpg 310w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-150x93.jpg 150w" width="400">															</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-cbf28ed e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="cbf28ed" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5cb5a90 elementor-widget elementor-widget-heading" data-id="5cb5a90" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formateurs</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-00a32e0 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="00a32e0" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-ab7477d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="ab7477d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-cbfbfc6 elementor-widget elementor-widget-image" data-id="cbfbfc6" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-4747683 elementor-widget elementor-widget-heading" data-id="4747683" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Dr Caroline COLOMB</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-e3df1e6 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="e3df1e6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Médecin de la douleur<br />Vannes</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-4b7286c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="4b7286c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f4bbfbc elementor-widget elementor-widget-image" data-id="f4bbfbc" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-fee1488 elementor-widget elementor-widget-heading" data-id="fee1488" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Dr Sandrine SORIOT THOMAS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-92106b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="92106b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Médecin généraliste<br />Amiens</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-7646bc5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="7646bc5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-211139d elementor-widget elementor-widget-image" data-id="211139d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-b22d623 elementor-widget elementor-widget-heading" data-id="b22d623" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Caterina REGIS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-1939f4e elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="1939f4e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD en CETD<br />Montpellier</p>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e39b5bf e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="e39b5bf" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-2d5c742 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2d5c742" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2cc861e elementor-widget elementor-widget-image" data-id="2cc861e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-7cd33ce elementor-widget elementor-widget-heading" data-id="7cd33ce" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Charlotte BEVIS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-d0fa471 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="d0fa471" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Infirmière <br />Montpellier</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-1e16f2c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="1e16f2c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-aa7255d elementor-widget elementor-widget-image" data-id="aa7255d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-03082cf elementor-widget elementor-widget-heading" data-id="03082cf" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Aline LE CHEVALIER</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-6532534 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="6532534" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD<br />Avranches-Granville</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-bfa6882 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="bfa6882" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-100eed5 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-image" data-id="100eed5" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-3193e06 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-heading" data-id="3193e06" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Aline LE CHEVALIER</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-67a837d elementor-widget__width-initial elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-text-editor" data-id="67a837d" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD<br />Avranches-Granville</p>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7ab7472 e-con-full elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="7ab7472" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-02d7fa8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="02d7fa8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-01b7099 elementor-view-default elementor-widget elementor-widget-icon" data-id="01b7099" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<div class="elementor-icon">
+			<i aria-hidden="true" class="fas fa-newspaper"></i>			</div>
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-192b52f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="192b52f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-ce3e71c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="ce3e71c" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4bc347b elementor-widget elementor-widget-heading" data-id="4bc347b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Inscription à la newsletter</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-0b2178b elementor-widget elementor-widget-text-editor" data-id="0b2178b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Soyez informé des prochaines formations MALEVA SANTE.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-88d3c96 elementor-align-center elementor-widget elementor-widget-button" data-id="88d3c96" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/sabonner-a-la-newsletter/" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Je m'abonne à la newsletter</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				</div>
+		<p>L’article <a href="https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-2/">FORMATION &lt;span style=&quot;color: #cb222b;&quot;&gt;NOUVEAU FORMAT ! &lt;/span&gt;&lt;br&gt;Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques&lt;br&gt;</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>UNIVERSITES infirmières NOUVEAU FORMAT ! La consultation de l’Infirmière Ressource Douleur</title>
+		<link>https://www.sfetd-douleur.org/universites-infirmieres-la-consultation-de-linfirmiere-ressource-douleur-2/</link>
+		
+		<dc:creator><![CDATA[Anastasiia KMETSYNSKA]]></dc:creator>
+		<pubDate>Thu, 04 Jun 2026 13:01:13 +0000</pubDate>
+				<category><![CDATA[Journées Thématiques]]></category>
+		<category><![CDATA[2027]]></category>
+		<category><![CDATA[Action de formation]]></category>
+		<category><![CDATA[Format présentiel]]></category>
+		<category><![CDATA[Public infirmier]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=23391</guid>
+
+					<description><![CDATA[<p><b>du 21 au 23 mars 2027 - Action de formation – Format présentiel – Public infirmier</b><br />
+<br />
+<b>Candidature possible jusqu'au 15 janvier 2027</b><br />
+<br />
+<b>3 niveaux de participation au choix :</b><br />
+550 € TTC = Université seules<br />
+750 € TTC = Universités + inscription 3 jours congrès en présentiel du 18 au 20 novembre 2026 à Lille<br />
+700 € TTC = Universités + inscription 3 jours congrès en virtuel du 18 au 20 novembre 2026 à Lille<br /></p>
+<p>L’article <a href="https://www.sfetd-douleur.org/universites-infirmieres-la-consultation-de-linfirmiere-ressource-douleur-2/">UNIVERSITES infirmières &lt;span style=&quot;color: #cb222b;&quot;&gt;NOUVEAU FORMAT ! &lt;/span&gt;&lt;br&gt;La consultation de l’Infirmière Ressource Douleur</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="23391" class="elementor elementor-23391" data-elementor-post-type="post">
+				<div class="elementor-element elementor-element-df14d42 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="df14d42" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-2c8729e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2c8729e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0610f1e elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="0610f1e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">UNIVERSITES INFIRMIERES
+ <br>
+La consultation de l’Infirmière Ressource Douleur
+</h1>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2b42633 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="2b42633" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-408eaf5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="408eaf5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8358233 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="8358233" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Cette formation présentielle en immersion est élaborée et animée par la Commission Professionnelle Infirmière de la SFETD et mise en œuvre par MALEVA SANTE.<br />Elle est valorisable au titre de la Formation continue.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-f738d43 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="f738d43" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-f6663b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="f6663b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div><strong>Objectifs pédagogiques généraux</strong></div><div><div> </div><div>Ces Universités permettent à 36 Infirmier(e)s Ressource Douleur :</div></div>								</div>
+				</div>
+		<div class="elementor-element elementor-element-7bcc590 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="7bcc590" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-90c2de3 elementor-widget__width-initial elementor-mobile-position-inline-start elementor-widget-mobile__width-initial elementor-view-default elementor-position-block-start elementor-widget elementor-widget-icon-box" data-id="90c2de3" data-element_type="widget" data-e-type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-box-wrapper">
+
+						<div class="elementor-icon-box-icon">
+				<span  class="elementor-icon">
+				<i aria-hidden="true" class="fas fa-graduation-cap"></i>				</span>
+			</div>
+			
+						<div class="elementor-icon-box-content">
+
+				
+									<p class="elementor-icon-box-description">
+						D’actualiser leurs connaissances					</p>
+				
+			</div>
+			
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-27fffa0 elementor-widget__width-initial elementor-mobile-position-inline-start elementor-widget-mobile__width-initial elementor-view-default elementor-position-block-start elementor-widget elementor-widget-icon-box" data-id="27fffa0" data-element_type="widget" data-e-type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-box-wrapper">
+
+						<div class="elementor-icon-box-icon">
+				<span  class="elementor-icon">
+				<i aria-hidden="true" class="fas fa-puzzle-piece"></i>				</span>
+			</div>
+			
+						<div class="elementor-icon-box-content">
+
+				
+									<p class="elementor-icon-box-description">
+						De mobiliser leurs compétences spécifiques					</p>
+				
+			</div>
+			
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-3ddd671 elementor-widget__width-initial elementor-mobile-position-inline-start elementor-widget-mobile__width-initial elementor-view-default elementor-position-block-start elementor-widget elementor-widget-icon-box" data-id="3ddd671" data-element_type="widget" data-e-type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-box-wrapper">
+
+						<div class="elementor-icon-box-icon">
+				<span  class="elementor-icon">
+				<i aria-hidden="true" class="fas fa-clipboard-list"></i>				</span>
+			</div>
+			
+						<div class="elementor-icon-box-content">
+
+				
+									<p class="elementor-icon-box-description">
+						D’analyser et d’interroger leurs pratiques professionnelles					</p>
+				
+			</div>
+			
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-6b17063 elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="6b17063" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>L’inscription individuelle ou dans le cadre de la Formation est conditionnée par :<br />– la soumission préalable d’un dossier de candidature auprès de la Commission<br />– l’adhésion à la Société Française d’Etude et Traitement de la Douleur</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-0184638 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="0184638" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-23caf2e elementor-widget elementor-widget-heading" data-id="23caf2e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formule et tarif au choix
+</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-ec8deb1 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="ec8deb1" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-6dad06f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="6dad06f" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-b141aa7 elementor-widget elementor-widget-heading" data-id="b141aa7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Formule 1</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-86250a1 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="86250a1" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-5d85dee elementor-widget elementor-widget-heading" data-id="5d85dee" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Universités seules</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-f9571df elementor-widget elementor-widget-heading" data-id="f9571df" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">550  € TTC</h2>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-0717da1 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="0717da1" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-5e765e7 elementor-widget elementor-widget-heading" data-id="5e765e7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Formule 2</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-ac08fc5 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="ac08fc5" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-67869ff elementor-widget elementor-widget-heading" data-id="67869ff" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Universités + inscription 3 jours congrès en <b><u>présentiel</u></b> du 17 au 19 novembre 2027 à Marseille</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-2687495 elementor-widget elementor-widget-heading" data-id="2687495" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">750 € TTC</h2>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-cdc2bf2 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cdc2bf2" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-3063dc8 elementor-widget elementor-widget-heading" data-id="3063dc8" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Formule 3</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-3bfe6a1 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="3bfe6a1" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-6e0c32a elementor-widget elementor-widget-heading" data-id="6e0c32a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Universités + inscription 3 jours congrès en <b><u>virtuel</u></b> du 17 au 19 <br>novembre 2027 à Marseille
+
+</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-e9aa869 elementor-widget elementor-widget-heading" data-id="e9aa869" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">700 € TTC</h2>				</div>
+				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-2650f1c elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="2650f1c" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><em><strong>Formule 1 comprend</strong> : l&rsquo;inscripiton pédagogique, les frais de bouche et d&rsquo;hébergement aux Universités</em></p><p><em><strong>Formule 2 et 3 comprend</strong> : Formule 1 + inscription seule au congrès</em></p><p><em>Les frais de transport sont <strong>à la charge du participant</strong></em></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-751515d elementor-align-left elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="751515d" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-md" href="https://www.sfetd-douleur.org/wp-content/uploads/2026/07/2026-CGV.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Voir les conditions générales de vente</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+		<div class="elementor-element elementor-element-c7dfcfa e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="c7dfcfa" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-9e1794d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9e1794d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d5b4b81 elementor-align-center elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="d5b4b81" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/wp-content/uploads/2026/07/2027-03-21-23-UNIV-IDE-DOSSIER-CANDIDATURE-1.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+						<span class="elementor-button-icon">
+				<i aria-hidden="true" class="fas fa-file-alt"></i>			</span>
+									<span class="elementor-button-text">Dossier de candidature </span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-38949fe elementor-align-left elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="38949fe" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/wp-content/uploads/2026/07/Programme-Universites-2027.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+						<span class="elementor-button-icon">
+				<i aria-hidden="true" class="fas fa-book-open"></i>			</span>
+									<span class="elementor-button-text">Programme</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-8d22b67 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="8d22b67" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-cb0c04b e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cb0c04b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-190e565 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="190e565" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Informations et modalités de participation</h2>				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-3e42ae8 elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="3e42ae8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div><p><strong>Public :</strong></p><div>Infirmier(e)s Ressource Douleur</div><ul><li><div role="presentation">en poste transversal identifié</div></li><li><div role="presentation">exerçant en structure douleur</div></li><li><div role="presentation">en exercice libéral</div></li></ul><p><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);"><b>Prérequis : </b>Candidature validée par la CPI et adhésion à la SFETD</span></p><p><strong>Durée :</strong> 2 jours et ½  (14h)<br /><strong><br />Format :</strong> Présentiel en immersion</p><p><strong>Lieu :</strong> <a id="m_7440572483547654413OWAa90e9242-f888-2161-3e1e-4d53cc188b14" title="https://www.domaine-lyon-saint-joseph.fr/" href="https://www.domaine-lyon-saint-joseph.fr/" target="_blank" rel="noopener" data-saferedirecturl="https://www.google.com/url?q=https://www.domaine-lyon-saint-joseph.fr/&amp;source=gmail&amp;ust=1784799411328000&amp;usg=AOvVaw0gys2LLmNclCxHhRjx2HKE">Domaine Lyon St Joseph de Sainte-Foy-lès-Lyon (69)</a><br /><strong><br />Modalités et délais </strong><strong>d&rsquo;accès :</strong></p><div>Candidature possible jusqu’au 15 janvier 2027 à renvoyer obligatoirement à l’adresse suivante</div><div> </div><div><a href="mailto:commission.infirmiere@sfetd.org" target="_blank" rel="noopener">commission.infirmiere@sfetd.<wbr />org</a></div><div> </div><div>N’hésitez pas à nous faire connaître vos besoins spécifiques en contactant notre organisme :</div><div> </div><div><a href="mailto:maleva.sante@sfetd.org" target="_blank" rel="noopener">maleva.sante@sfetd.org</a><br /><strong><br /></strong></div></div>								</div>
+				</div>
+				<div class="elementor-element elementor-element-5ea1c2f elementor-widget elementor-widget-image" data-id="5ea1c2f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-large size-large wp-image-16720" height="247" sizes="(max-width: 400px) 100vw, 400px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg 400w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-300x185.jpg 300w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-310x191.jpg 310w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-150x93.jpg 150w" width="400">															</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-cbf28ed elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="cbf28ed" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5cb5a90 elementor-widget elementor-widget-heading" data-id="5cb5a90" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formateurs</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-00a32e0 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="00a32e0" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-ab7477d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="ab7477d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-cbfbfc6 elementor-widget elementor-widget-image" data-id="cbfbfc6" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-4747683 elementor-widget elementor-widget-heading" data-id="4747683" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Dr Géraldine DE MONTGAZON</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-e3df1e6 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="e3df1e6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Médecin de la douleur<br />La Rochelle</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-4b7286c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="4b7286c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f4bbfbc elementor-widget elementor-widget-image" data-id="f4bbfbc" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-fee1488 elementor-widget elementor-widget-heading" data-id="fee1488" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Dr Sandrine SORIOT THOMAS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-92106b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="92106b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Médecin généraliste<br />Amiens</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-7646bc5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="7646bc5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-211139d elementor-widget elementor-widget-image" data-id="211139d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-b22d623 elementor-widget elementor-widget-heading" data-id="b22d623" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Caterina REGIS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-1939f4e elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="1939f4e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD en CETD<br />Montpellier</p>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e39b5bf elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="e39b5bf" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-2d5c742 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2d5c742" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2cc861e elementor-widget elementor-widget-image" data-id="2cc861e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-7cd33ce elementor-widget elementor-widget-heading" data-id="7cd33ce" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Charlotte BEVIS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-d0fa471 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="d0fa471" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Infirmière <br />Montpellier</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-bfa6882 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="bfa6882" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-100eed5 elementor-widget elementor-widget-image" data-id="100eed5" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-3193e06 elementor-widget elementor-widget-heading" data-id="3193e06" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Aline LE CHEVALIER</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-67a837d elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="67a837d" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD<br />Avranches-Granville</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-96016f8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="96016f8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-80eb8b7 elementor-widget elementor-widget-image" data-id="80eb8b7" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-9ae4320 elementor-widget elementor-widget-heading" data-id="9ae4320" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Audrey SAELENS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-2159456 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="2159456" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IDR<br />Lille</p>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7ab7472 e-con-full elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="7ab7472" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-02d7fa8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="02d7fa8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-01b7099 elementor-view-default elementor-widget elementor-widget-icon" data-id="01b7099" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<div class="elementor-icon">
+			<i aria-hidden="true" class="fas fa-newspaper"></i>			</div>
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-192b52f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="192b52f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-ce3e71c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="ce3e71c" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4bc347b elementor-widget elementor-widget-heading" data-id="4bc347b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Inscription à la newsletter</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-0b2178b elementor-widget elementor-widget-text-editor" data-id="0b2178b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Soyez informé des prochaines formations MALEVA SANTE.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-88d3c96 elementor-align-center elementor-widget elementor-widget-button" data-id="88d3c96" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/sabonner-a-la-newsletter/" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Je m'abonne à la newsletter</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				</div>
+		<p>L’article <a href="https://www.sfetd-douleur.org/universites-infirmieres-la-consultation-de-linfirmiere-ressource-douleur-2/">UNIVERSITES infirmières &lt;span style=&quot;color: #cb222b;&quot;&gt;NOUVEAU FORMAT ! &lt;/span&gt;&lt;br&gt;La consultation de l’Infirmière Ressource Douleur</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>FORMATION NOUVEAU FORMAT ! Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques</title>
+		<link>https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-1/</link>
+		
+		<dc:creator><![CDATA[Nathan Grisolet]]></dc:creator>
+		<pubDate>Mon, 23 Feb 2026 10:35:42 +0000</pubDate>
+				<category><![CDATA[TENS]]></category>
+		<category><![CDATA[2027]]></category>
+		<category><![CDATA[Action de formation]]></category>
+		<category><![CDATA[Format distanciel ZOOM]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=21940</guid>
+
+					<description><![CDATA[<p><b>1er sem 2027 - Action de formation - Format distanciel et présentiel - Public PDS</b><br />
+<br />
+<b>Inscription possible jusqu’au 1er février 2027</b><br />
+<br />
+<b>Tarif membre SFETD :</b> 250 € TTC<br />
+<b>Tarif non-membre :</b> 300 € TTC</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-1/">FORMATION &lt;span style=&quot;color: #cb222b;&quot;&gt;NOUVEAU FORMAT ! &lt;/span&gt;&lt;br&gt;Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques&lt;br&gt;</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="21940" class="elementor elementor-21940" data-elementor-post-type="post">
+				<div class="elementor-element elementor-element-df14d42 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="df14d42" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-2c8729e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2c8729e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0610f1e elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="0610f1e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">Formation Distancielle et Présentielle<br>
+Utilisation du neurostimulateur externe (TENS)
+<br>pour les douloureux chroniques</h1>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2b42633 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="2b42633" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-408eaf5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="408eaf5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8358233 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="8358233" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>La mise en place de TENS nécessite une consultation longue avec un acte d’éducation thérapeutique pour être efficiente. La formation répond à l’objectif de former les professionnels à la mise en place et à la surveillance de la TENS pour un patient douloureux chronique qu’il soit adulte ou pédiatrique.<br />Cette 7ème session, élaborée par la Commission Professionnelle Infirmière et mise en œuvre par MALEVA SANTE, revêt un nouveau format en 4 modules obligatoires (3 modules en distanciel + 1 module en présentiel)<br />Chaque module répond à plusieurs objectifs pédagogiques évaluables :</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-f738d43 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="f738d43" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-11db9aa elementor-widget elementor-widget-heading" data-id="11db9aa" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formation théorique</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-f6663b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="f6663b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<ul>
+ 	<li>
+<p style="font-weight: 400;"><strong>Module 1 : Physiopathologie – indications – CI – législation
+</strong></p>
+</li>
+</ul>
+<p style="font-weight: 400; color: #cb222b;"><strong>Jeudi 25 février 2027 de 17h30 à 19h30</strong></p>
+
+<ul>
+ 	<li style="list-style-type: none;">
+<ul>
+ 	<li style="font-weight: 400;">Comprendre la physiopathologie de la douleur</li>
+ 	<li style="font-weight: 400;">Comprendre les effets physiologiques du TENS</li>
+ 	<li style="font-weight: 400;">Maitriser les indications et contre-indications</li>
+ 	<li style="font-weight: 400;">Connaitre la législation</li>
+</ul>
+</li>
+</ul>
+<ul>
+ 	<li>
+<p style="font-weight: 400;"><strong>Module 2 : La TENS en pratique</strong></p>
+</li>
+</ul>
+<p style="font-weight: 400; color: #cb222b;"><strong>Jeudi 18 mars 2027 de 17h30 à 19h30</strong></p>
+
+<ul>
+ 	<li style="list-style-type: none;">
+<ul>
+ 	<li style="font-weight: 400;">Connaître les différents appareils</li>
+ 	<li style="font-weight: 400;">Maîtriser les modes d’action et d’utilisation proposés par les différents appareils en fonction de l’indication</li>
+ 	<li style="font-weight: 400;">Définir l’emplacement des électrodes</li>
+ 	<li style="font-weight: 400;">Maîtriser le contenu des éléments à transmettre au patient dans le cadre de l’ETP</li>
+</ul>
+</li>
+</ul>
+<ul>
+ 	<li style="font-weight: 400;"><strong>Module 3 : Mise en place du TENS auprès des populations vulnérables aidées par un tiers (enfants, adolescents, personnes âgées, personnes dyscommunicantes et/ ou porteur d’un déficit) </strong></li>
+</ul>
+<p style="font-weight: 400; color: #cb222b;"><strong>Jeudi 22 avril 2027 de 17h30 à 19h30</strong></p>
+
+<ul>
+ 	<li style="list-style-type: none;">
+<ul>
+ 	<li>Donner les éléments nécessaires aux personnes soignées pour une utilisation autonome du TENS dans leurs activités quotidiennes</li>
+ 	<li>Adapter sa communication et les éléments d’information aux besoins des personnes vulnérables et leurs aidants</li>
+ 	<li>Accompagner les aidants pour trouver leur place dans la mise en œuvre du TENS</li>
+</ul>
+</li>
+</ul>								</div>
+				</div>
+				<div class="elementor-element elementor-element-bda0351 elementor-widget elementor-widget-heading" data-id="bda0351" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formation pratique</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-88eb6e7 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="88eb6e7" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<ul>
+ 	<li><strong>Module 4 : Journée thématique (cas cliniques et manipulation pratiques)</strong></li>
+</ul>
+<span style="font-weight: 400; color: #cb222b;"><strong>Vendredi 28 janvier 2028 de 10h à 17h </strong></span>
+&#8211; FIAP Jean Monnet (<a href="https://www.google.com/maps/search/30+rue+Cabanis+Paris+14%C3%A8me?entry=gmail&amp;source=g" data-saferedirecturl="https://www.google.com/url?q=https://www.google.com/maps/search/30%2Brue%2BCabanis%2BParis%2B14%25C3%25A8me?entry%3Dgmail%26source%3Dg&amp;source=gmail&amp;ust=1788356579540000&amp;usg=AOvVaw2iqKNw0fN9CMhXGpCUrSvg">30 rue Cabanis Paris 14ème</a>)								</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-6b17063 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="6b17063" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div>Inscription individuelle ou inscription au titre de la formation professionnelle continue dans le cadre d’une convention</div>								</div>
+				</div>
+				<div class="elementor-element elementor-element-0184638 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="0184638" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-79bdf63 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="79bdf63" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-6dad06f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="6dad06f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-b141aa7 elementor-widget elementor-widget-heading" data-id="b141aa7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Tarif membre</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-f9571df elementor-widget elementor-widget-heading" data-id="f9571df" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">250 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-fa1ca1c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="fa1ca1c" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-3704386 elementor-widget elementor-widget-heading" data-id="3704386" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Tarif non-membre</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-60bc675 elementor-widget elementor-widget-heading" data-id="60bc675" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">300 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-c7dfcfa e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="c7dfcfa" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-9e1794d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9e1794d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d5b4b81 elementor-widget__width-initial elementor-align-center elementor-tablet-align-center elementor-widget elementor-widget-button" data-id="d5b4b81" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://colloquium.idloom.events/Utilisation_du_neurostimulateur_externe_pour_les_douloureux_chroniquesS7" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">S'inscrire</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-f617dd8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="f617dd8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8d32345 elementor-widget__width-initial elementor-align-center elementor-widget elementor-widget-button" data-id="8d32345" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/wp-content/uploads/2024/04/2024-CGV.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Voir les conditions générales de vente</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-8d22b67 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="8d22b67" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-cb0c04b e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cb0c04b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-190e565 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="190e565" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Informations et modalités de participation</h2>				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-3e42ae8 elementor-widget elementor-widget-text-editor" data-id="3e42ae8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div>
+<p><strong>Public :</strong> Conformément à l’article L-165.1 de l’arrêté du 17/10/2025, la formation s’adresse à tout professionnel de santé<br />Médecin /infirmier / kinésithérapeute / aide-soignant / pharmacien<br /><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);"><br /><b>Prérequis :</b></span></p>
+<ul>
+<li><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Ayant idéalement validé un DU douleur ou</span></li>
+<li><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Envisageant de valider un DU douleur ou</span></li>
+<li><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Travaillant en lien avec un prescripteur</span></li>
+</ul>
+<p><strong>Durée :</strong> 2h par module distanciel + 1 journée en présentiel<br /><strong><br />Format </strong>: en distanciel sur TEAMS et en présentiel au FIAP Paris<br /><strong><br />Modalités et délais d&rsquo;accès :</strong> L’inscription en ligne est obligatoire à titre individuel ou dans le cadre de la formation continue et au plus tard le 1er février 2027</p>
+<p><strong>Méthodes mobilisées</strong> : <br /><span style="color: #202122; font-family: sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400;">•</span> Utilisation d’un Espace PADDLET,<br />• Présentations Powerpoint,<br />• Ateliers pratiques,<br />• Echanges<br /><strong><br />Evaluation des acquis</strong> : Pré et Post Tests<br /><strong><br />Nombre de participants</strong> par session : 20</p>
+</div>
+<p>N’hésitez pas à nous faire connaître vos besoins spécifiques en contactant notre organisme : <a href="mailto:maleva.sante@sfetd.org" target="_blank" rel="noopener">maleva.sante@sfetd.org</a></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-5ea1c2f elementor-widget elementor-widget-image" data-id="5ea1c2f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-large size-large wp-image-16720" height="247" sizes="(max-width: 400px) 100vw, 400px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg 400w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-300x185.jpg 300w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-310x191.jpg 310w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-150x93.jpg 150w" width="400">															</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-cbf28ed e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="cbf28ed" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5cb5a90 elementor-widget elementor-widget-heading" data-id="5cb5a90" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formateurs</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-00a32e0 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="00a32e0" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-ab7477d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="ab7477d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-cbfbfc6 elementor-widget elementor-widget-image" data-id="cbfbfc6" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-4747683 elementor-widget elementor-widget-heading" data-id="4747683" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Dr Caroline COLOMB</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-e3df1e6 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="e3df1e6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Médecin de la douleur<br />Vannes</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-4b7286c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="4b7286c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f4bbfbc elementor-widget elementor-widget-image" data-id="f4bbfbc" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-fee1488 elementor-widget elementor-widget-heading" data-id="fee1488" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Dr Sandrine SORIOT THOMAS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-92106b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="92106b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Médecin généraliste<br />Amiens</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-7646bc5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="7646bc5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-211139d elementor-widget elementor-widget-image" data-id="211139d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-b22d623 elementor-widget elementor-widget-heading" data-id="b22d623" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Caterina REGIS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-1939f4e elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="1939f4e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD en CETD<br />Montpellier</p>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e39b5bf e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="e39b5bf" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-2d5c742 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2d5c742" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2cc861e elementor-widget elementor-widget-image" data-id="2cc861e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-7cd33ce elementor-widget elementor-widget-heading" data-id="7cd33ce" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Charlotte BEVIS</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-d0fa471 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="d0fa471" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Infirmière <br />Montpellier</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-1e16f2c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="1e16f2c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-aa7255d elementor-widget elementor-widget-image" data-id="aa7255d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-03082cf elementor-widget elementor-widget-heading" data-id="03082cf" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Aline LE CHEVALIER</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-6532534 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="6532534" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD<br />Avranches-Granville</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-bfa6882 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="bfa6882" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-100eed5 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-image" data-id="100eed5" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-full size-full wp-image-14849" height="720" sizes="(max-width: 701px) 100vw, 701px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720.png 701w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-292x300.png 292w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-302x310.png 302w, https://www.sfetd-douleur.org/wp-content/uploads/2024/01/female-silhouette-36177_960_720-102x105.png 102w" width="701">															</div>
+				</div>
+				<div class="elementor-element elementor-element-3193e06 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-heading" data-id="3193e06" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Mme Aline LE CHEVALIER</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-67a837d elementor-widget__width-initial elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-text-editor" data-id="67a837d" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>IRD<br />Avranches-Granville</p>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7ab7472 e-con-full elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="7ab7472" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-02d7fa8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="02d7fa8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-01b7099 elementor-view-default elementor-widget elementor-widget-icon" data-id="01b7099" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<div class="elementor-icon">
+			<i aria-hidden="true" class="fas fa-newspaper"></i>			</div>
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-192b52f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="192b52f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-ce3e71c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="ce3e71c" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4bc347b elementor-widget elementor-widget-heading" data-id="4bc347b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Inscription à la newsletter</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-0b2178b elementor-widget elementor-widget-text-editor" data-id="0b2178b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Soyez informé des prochaines formations MALEVA SANTE.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-88d3c96 elementor-align-center elementor-widget elementor-widget-button" data-id="88d3c96" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/sabonner-a-la-newsletter/" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Je m'abonne à la newsletter</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				</div>
+		<p>L’article <a href="https://www.sfetd-douleur.org/formation-utilisation-du-neurostimulateur-externe-tens-pour-les-douloureux-chroniques-sem-1/">FORMATION &lt;span style=&quot;color: #cb222b;&quot;&gt;NOUVEAU FORMAT ! &lt;/span&gt;&lt;br&gt;Utilisation du neurostimulateur externe (TENS) pour les douloureux chroniques&lt;br&gt;</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>38ème JOURNEE du REDO Actualités thérapeutiques : comment faire quand tous nos médicaments sont à risque ?</title>
+		<link>https://www.sfetd-douleur.org/38eme-journee-du-redo-actualites-therapeutiques-comment-faire-quand-tous-nos-medicaments-sont-a-risque/</link>
+		
+		<dc:creator><![CDATA[Nathan Grisolet]]></dc:creator>
+		<pubDate>Tue, 21 Oct 2025 09:32:00 +0000</pubDate>
+				<category><![CDATA[Archives des formations MALEVA SANTE]]></category>
+		<category><![CDATA[2026]]></category>
+		<category><![CDATA[Action de formation]]></category>
+		<category><![CDATA[Format présentiel]]></category>
+		<category><![CDATA[Tout professionnel de santé]]></category>
+		<guid isPermaLink="false">https://www.sfetd-douleur.org/?p=22375</guid>
+
+					<description><![CDATA[<p><b>2026 – Action de formation– Format présentiel – Tout professionnel de santé</b><br />
+<br />
+22 mai 2026<br />
+Inscription possible jusqu’au 20 mai 2026 (50 places)<br />
+<br />
+ACT’OFFICE, Immeuble Le Trèfle, 34 place de la Gare, 53000 LAVAL<br />
+<br />
+Tarif membre REDO : le détail dans infos &#038; inscripitons<br />
+Tarif non membre REDO : le détail dans infos &#038; inscriptions</p>
+<p>L’article <a href="https://www.sfetd-douleur.org/38eme-journee-du-redo-actualites-therapeutiques-comment-faire-quand-tous-nos-medicaments-sont-a-risque/">38ème JOURNEE du REDO Actualités thérapeutiques : comment faire quand tous nos médicaments sont à risque ?</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="22375" class="elementor elementor-22375" data-elementor-post-type="post">
+				<div class="elementor-element elementor-element-df14d42 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="df14d42" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-2c8729e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2c8729e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0610f1e elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="0610f1e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">38ème JOURNEE du REDO<br>
+Actualités thérapeutiques : comment faire quand tous nos médicaments sont à risque ?</h1>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2b42633 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="2b42633" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-408eaf5 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="408eaf5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f6663b3 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="f6663b3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Le REseau Douleur De l’Ouest vous propose sa 38ème journée autour des actualités thérapeutiques.<br /><br />L’action envisagée entre dans l’une des catégories prévues à l’article L 6313-1 du code du travail : développement des compétences, acquisition, entretien et perfectionnement de connaissances dans le domaine de la prise en charge de patients douloureux.</p><p>Mise en œuvre par MALEVA SANTE, cette journée est valorisable au titre de la Formation continue.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-a8c984d e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="a8c984d" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-b8f2651 elementor-widget elementor-widget-text-editor" data-id="b8f2651" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="text-decoration: underline;"><strong>Objectifs pédagogiques généraux</strong></span></p><ul><li>Actualiser les connaissances sur les thérapeutiques médicamenteuses et non médicamenteuses de gestion de la douleur.</li><li>Sensibiliser aux risques de la prise en charge médicamenteuse.</li><li>Permettre le développement d’une réflexion collective sur la juste prescription et la déprescription.</li><li>Renforcer la capacité à identifier et prendre en charge les situations à risque.</li></ul>								</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-5878ae2 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="5878ae2" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-d9e6160 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="d9e6160" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-b9f19da e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="b9f19da" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-34d4485 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="34d4485" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-3e7d336 elementor-widget elementor-widget-heading" data-id="3e7d336" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Tarif membre REDO</h2>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-8715a86 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="8715a86" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-6dad06f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="6dad06f" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b141aa7 elementor-widget elementor-widget-heading" data-id="b141aa7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Tarif médecin</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-f9571df elementor-widget elementor-widget-heading" data-id="f9571df" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">20 € TTC</h2>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-a7c169d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="a7c169d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-88943e1 elementor-widget elementor-widget-heading" data-id="88943e1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Tarif autre professionnel de santé
+<div><span style="font-family: Roboto, sans-serif;font-size: 14px;font-weight: 600"></span></div></h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-4d9952c elementor-widget elementor-widget-heading" data-id="4d9952c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">35€ TTC</h2>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-5a89471 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="5a89471" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-15bf5a0 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="15bf5a0" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-4706ef7 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="4706ef7" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-f99728e e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="f99728e" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-c6642ef e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="c6642ef" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-448fbcf elementor-widget elementor-widget-heading" data-id="448fbcf" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Tarif non membre médecin</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-1b092f3 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="1b092f3" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0111c0b elementor-widget elementor-widget-heading" data-id="0111c0b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Tarif non-membre 
+autres PS
+</h2>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7daafac e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="7daafac" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-a44bb3b e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="a44bb3b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-37ad15d elementor-widget elementor-widget-heading" data-id="37ad15d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Inscription individuelle</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-8602ee2 elementor-widget elementor-widget-heading" data-id="8602ee2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">50 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-1260cf4 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="1260cf4" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0cd7893 elementor-widget elementor-widget-heading" data-id="0cd7893" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Inscription<br>prise en charge</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-c1197db elementor-widget elementor-widget-heading" data-id="c1197db" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">65 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-6168bd5 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="6168bd5" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0e4d6d5 elementor-widget elementor-widget-heading" data-id="0e4d6d5" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Inscription individuelle</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-b729fdb elementor-widget elementor-widget-heading" data-id="b729fdb" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">30 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-fd69c88 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="fd69c88" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-54af7e3 elementor-widget elementor-widget-heading" data-id="54af7e3" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Inscription<br>prise en charge</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-68bdf78 elementor-widget elementor-widget-heading" data-id="68bdf78" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">45 € TTC</h2>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-fb80d3d elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="fb80d3d" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-9eb9359 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9eb9359" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-77e6977 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="77e6977" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p style="font-weight: 400;">Outre l’accès aux conférences et aux ateliers, l’inscription donne droit à la valise pédagogique.<br />Est compris dans le tarif d’inscription le déjeuner du midi et les pauses café.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-77415b1 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="77415b1" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d11f0fd e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="d11f0fd" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-da13c59 elementor-widget__width-initial elementor-align-left elementor-widget elementor-widget-button" data-id="da13c59" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://colloquium.idloom.events/REDO-m%C3%A9dicaments-%C3%A0-risque" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">S'inscrire</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-cc14bde e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cc14bde" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-91f0888 elementor-widget__width-initial elementor-align-left elementor-widget elementor-widget-button" data-id="91f0888" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/wp-content/uploads/2024/04/2024-CGV.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Voir les conditions générales de vente</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-d5a961f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="d5a961f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-84988b5 elementor-widget__width-initial elementor-align-left elementor-widget elementor-widget-button" data-id="84988b5" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="https://www.sfetd-douleur.org/wp-content/uploads/2026/01/PROGRAMME-XXXVIIIe-journee-REDO.pdf" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Programme</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-bcebd24 elementor-widget__width-initial elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-alert-info elementor-widget elementor-widget-alert" data-id="bcebd24" data-element_type="widget" data-e-type="widget" data-widget_type="alert.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-alert" role="alert">
+
+						<span class="elementor-alert-title">Réception du lien de connexion pour accéder aux webinaires</span>
+			
+						<span class="elementor-alert-description">Pour toutes questions concernant le lien de connexion aux webinaires, merci de contacter Colloquium :<br>
+
+sitesweb@clq-group.com<br>
++33 (0)1 44 64 14 59</span>
+			
+						<button type="button" class="elementor-alert-dismiss" aria-label="Ignorer cette alerte.">
+				<i aria-hidden="true" class="fas fa-mail-bulk"></i>			</button>
+			
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-8d22b67 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="8d22b67" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-cb0c04b e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="cb0c04b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-190e565 elementor-widget elementor-widget-heading" data-id="190e565" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">38ème JOURNEE du REDO</h2>				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-3e42ae8 elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="3e42ae8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<div><p><strong>Public :</strong> Tout professionnel de santé</p><p><strong>Prérequis :</strong>Être à jour de cotisation 2026 au REDO pour bénéficier du tarif membre</p><p><b>Durée </b>: 1 jour (7h)</p><p><strong>Format </strong>: Présentiel</p><p><strong>Date :</strong> 22 mai 2026</p><p><strong>Lieu</strong> : ACT’OFFICE, Immeuble Le Trèfle, 34 place de la Gare, 53000 LAVAL</p><p><strong style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);">Modalités :</strong><span style="font-size: 16px; background-color: var( --e-global-color-4f2a9e9 ); text-align: var(--text-align);"> Inscription possible jusqu’au 20 mai 2026 (50 places)</span></p></div><p>N’hésitez pas à nous faire connaître vos besoins spécifiques en contactant notre organisme :</p><p><a href="mailto:maleva.sante@sfetd.org">maleva.sante@sfetd.org</a></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-7352428 elementor-widget elementor-widget-image" data-id="7352428" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" alt="" class="attachment-large size-large wp-image-16720" height="247" sizes="(max-width: 400px) 100vw, 400px" src="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg" srcset="https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap.jpg 400w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-300x185.jpg 300w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-310x191.jpg 310w, https://www.sfetd-douleur.org/wp-content/uploads/2024/02/Picto-handicap-150x93.jpg 150w" width="400">															</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-cbf28ed e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="cbf28ed" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-9260507 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9260507" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-037c022 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="037c022" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5cb5a90 elementor-widget elementor-widget-heading" data-id="5cb5a90" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Formateurs 
+<br><i>Titres et photos à venir</i></h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-a77e50f elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="a77e50f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-05949b1 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="05949b1" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0bed6ae elementor-widget elementor-widget-heading" data-id="0bed6ae" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Julie Wynants (Belgique)</h2>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-0f9e599 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="0f9e599" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-afb1e6e elementor-widget elementor-widget-heading" data-id="afb1e6e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">F Viseux (France)</h2>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-909a207 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="909a207" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-2ffad55 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2ffad55" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;background_motion_fx_motion_fx_mouse&quot;:&quot;yes&quot;}">
+				<div class="elementor-element elementor-element-f717b68 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="f717b68" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Découvrez le volet 4 : "Le cancer, l'os et ses métas" (3 webinaires)</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-9c47fd6 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="9c47fd6" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-839ca71 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="839ca71" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d335565 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="d335565" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-2c0981f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="2c0981f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-147751b e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="147751b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4a17a39 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="4a17a39" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p style="font-weight: 400;"><strong>Webinaire 1 : Pourquoi l&rsquo;os est douloureux ? Diagnostic clinique</strong><br />14 mai 2024 <br />de 13h30 à 14h15</p>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-bf134c3 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="bf134c3" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-deeed02 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="deeed02" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><strong>Webinaire 2 : Diagnostic radiologique traitement médicamenteux</strong><br />30 mai 2024 <br />de 13h30 à 14h15</p>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-c18619c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="c18619c" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-f384db1 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="f384db1" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p style="text-align: center;"><strong>Webinaire 3 : Traitement interventionnel</strong><br />13 juin 2024 <br />de 13h30 à 14h15</p>								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7ab7472 e-con-full elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-parent" data-id="7ab7472" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-02d7fa8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="02d7fa8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-01b7099 elementor-view-default elementor-widget elementor-widget-icon" data-id="01b7099" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<div class="elementor-icon">
+			<i aria-hidden="true" class="fas fa-newspaper"></i>			</div>
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-192b52f e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no wpr-column-slider-no wpr-equal-height-no e-con e-child" data-id="192b52f" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4bc347b elementor-widget elementor-widget-heading" data-id="4bc347b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Inscription à la newsletter</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-0b2178b elementor-widget elementor-widget-text-editor" data-id="0b2178b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Soyez informé des nouvelles formations MALEVA SANTE.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-88d3c96 elementor-align-center elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-button" data-id="88d3c96" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-size-sm elementor-animation-grow" role="button">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Je m'abonne à la newsletter</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				</div>
+		<p>L’article <a href="https://www.sfetd-douleur.org/38eme-journee-du-redo-actualites-therapeutiques-comment-faire-quand-tous-nos-medicaments-sont-a-risque/">38ème JOURNEE du REDO Actualités thérapeutiques : comment faire quand tous nos médicaments sont à risque ?</a> est apparu en premier sur <a href="https://www.sfetd-douleur.org">SFETD - Site web de la Société Française d&#039;Etude et du Traitement de la Douleur</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>
+
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
+
+
+Served from: www.sfetd-douleur.org @ 2026-12-17 14:14:03 by W3 Total Cache
+-->

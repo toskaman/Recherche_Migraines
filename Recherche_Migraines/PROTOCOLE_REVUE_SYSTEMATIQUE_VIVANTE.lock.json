@@ -1,0 +1,17 @@
+{
+  "protocol_file": "PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.md",
+  "protocol_version": "1.1",
+  "status": "verrouille",
+  "locked_at": "2026-12-18",
+  "sha256": "df571152d2948b6e9c5b630c8ad9e0e880595c8a9d4a8ad123e8a01275200f9b",
+  "bytes": 74594,
+  "encoding": "utf-8",
+  "line_endings": "LF",
+  "registration": {
+    "registry": "PROSPERO",
+    "status": "a_deposer_avant_selection",
+    "identifier": null
+  },
+  "notes": "Toute modification du protocole passe par un avenant daté et numéroté ; mettre à jour ce manifeste et l'empreinte SHA-256.",
+  "amendments_log": "PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.md#122-journal-des-avenants"
+}

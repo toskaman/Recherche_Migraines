@@ -1,0 +1,108 @@
+{
+  "version": 3,
+  "description": "Affirmations chiffrées du dossier de projet, revérifiées sur les textes intégraux ouverts (Europe PMC). Chaque motif est une expression régulière stricte : le nombre et son contexte doivent apparaître ensemble dans le texte source.",
+  "claims": [
+    {
+      "id": "prevalence_france_34_5",
+      "claim": "En France, 34,5 % des femmes préménopausées avec migraine diagnostiquée déclarent une migraine liée aux règles.",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC11753071"
+      },
+      "patterns": [
+        "France at 34\\.5\\s*%"
+      ]
+    },
+    {
+      "id": "prevalence_5eu_47_8",
+      "claim": "Dans les 5 pays européens, 47,8 % des femmes préménopausées avec migraine diagnostiquée rapportent une migraine liée aux règles.",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC11753071"
+      },
+      "patterns": [
+        "pre-?menopausal.{0,60}47\\.8\\s*%"
+      ]
+    },
+    {
+      "id": "diagnostic_delay_7_5",
+      "claim": "Enquête française (683 participants) : délai moyen de diagnostic de 7,5 ans.",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC11995651"
+      },
+      "patterns": [
+        "diagnosis delay \\(mean 7\\.5 years\\)",
+        "683 participants"
+      ]
+    },
+    {
+      "id": "uphill_battle_36_2",
+      "claim": "36,2 % des participants qualifient leur parcours de soins de parcours du combattant.",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC11995651"
+      },
+      "patterns": [
+        "36\\.2\\s*% described their care journey as an uphill"
+      ]
+    },
+    {
+      "id": "professionals_2_7",
+      "claim": "2,7 professionnels de santé consultés en moyenne avant le diagnostic.",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC11995651"
+      },
+      "patterns": [
+        "consulted 2\\.7.{0,50}healthcare professionals"
+      ]
+    },
+    {
+      "id": "sumatriptan_or_4_62",
+      "claim": "Méta-analyse 2024 : sumatriptan (50 ou 100 mg selon les essais), OR 4,62 à 2 h vs placebo (soulagement de la douleur).",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC11373287"
+      },
+      "patterns": [
+        "sumatriptan.{0,120}OR:? 4\\.62"
+      ]
+    },
+    {
+      "id": "cascade_consultation_48_5",
+      "claim": "France : 48,5 % des personnes ayant besoin de soins consultent (cascade de soins CaMEO-I).",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC11334511"
+      },
+      "patterns": [
+        "France \\(48\\.5\\s*%"
+      ]
+    },
+    {
+      "id": "cgp_provocation_13_38",
+      "claim": "Essai croisé randomisé de provocation (38 femmes, 19 par phase ; CGRP vs placebo) : le CGRP induit plus de crises de type migraine que le placebo (13/38 [34 %] contre 4/38 [11 %], p = 0,039) ; le critère principal sur la phase du cycle est négatif (8/19 contre 5/19, p = 0,50).",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC13846326"
+      },
+      "patterns": [
+        "CGRP induced more migraine-like attacks than placebo \\(13/38 \\[34%\\] versus 4/38 \\[11%\\], P = 0\\.039\\)",
+        "38 women with migraine without aura",
+        "8/19 participants \\(42%\\) during the perimenstrual phase versus 5/19 \\(26%\\) during the periovulatory phase \\(P = 0\\.50\\)"
+      ]
+    },
+    {
+      "id": "progesterone_femelles_trois_fois",
+      "claim": "Modèle murin : les femelles intactes sont trois fois plus susceptibles de développer une migraine chronique après injections répétées de nitroglycérine.",
+      "source": {
+        "type": "epmc",
+        "locator": "PMC12834335"
+      },
+      "patterns": [
+        "Gonadally intact female mice were three times more susceptible to developing transformed migraines"
+      ]
+    }
+  ]
+}

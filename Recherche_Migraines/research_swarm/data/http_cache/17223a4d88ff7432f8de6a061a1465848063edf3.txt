@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+ <channel>
+  <title>Actualités - Ansm.sante.fr</title>
+  <link>https://ansm.sante.fr/actualites/</link>
+  <description>Actualités du jour de l'ANSM</description>
+  <item>
+   <title>3ᵉ rapport de pharmacovigilance sur les aGLP-1 : persistance du mésusage associé à des complications graves et mise en évidence du risque d’interactions médicamenteuses</title>
+   <link>https://ansm.sante.fr/actualites/3-rapport-de-pharmacovigilance-sur-les-aglp-1-persistance-du-mesusage-associe-a-des-complications-graves-et-mise-en-evidence-du-risque-dinteractions-medicamenteuses</link>
+   <guid>https://ansm.sante.fr/actualites/3-rapport-de-pharmacovigilance-sur-les-aglp-1-persistance-du-mesusage-associe-a-des-complications-graves-et-mise-en-evidence-du-risque-dinteractions-medicamenteuses</guid>
+   <description>Publié le 07/10/2026 - Mis à jour le 17/12/2026</description>
+   <pubDate>Thu, 17 Dec 2026 11:33:05 +0100</pubDate>
+  </item>
+  <item>
+   <title>Tensions en furosémide : nouveau point sur la situation</title>
+   <link>https://ansm.sante.fr/actualites/tensions-en-furosemide-nouveau-point-sur-la-situation</link>
+   <guid>https://ansm.sante.fr/actualites/tensions-en-furosemide-nouveau-point-sur-la-situation</guid>
+   <description>Publié le 17/12/2026</description>
+   <pubDate>Thu, 17 Dec 2026 14:04:56 +0100</pubDate>
+  </item>
+ </channel>
+</rss>

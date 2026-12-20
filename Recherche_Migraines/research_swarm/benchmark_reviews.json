@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "reviews": {
+    "compare": {
+      "label": "ComPaRe (AP-HP)",
+      "figure": "> 60 000 participants ; 7 296 dans Douleurs chroniques (sept. 2025)",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://compare.aphp.fr/questce-que-compare",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : > 60 000 participants (compare.aphp.fr/questce-que-compare) ; 7 296 participants inscrits dans ComPaRe Douleurs chroniques (page « La communauté en quelques chiffres », instantané daté du 25/09/2025, https://compare.aphp.fr/la-communaute-en-quelques-chiffres-douleurs-chroniques). Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "framig": {
+      "label": "FRAMIG 3",
+      "figure": "10 532 adultes ; 11,2 % migraine stricte + 10,1 % probable ; 60 % ne se savaient pas migraineux",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16305603",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : Lantéri-Minet 2005 (PMID 16305603) = 10 532 adultes, 11,2 % migraine stricte et 10,1 % probable ; Lucas 2006 (PMID 16643573) = 60 % des migraineux ne se savaient pas migraineux. Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "e3n": {
+      "label": "E3N / E4N",
+      "figure": "98 995 femmes ; étude ménopause (56 202 femmes ménopausées) : 9 543 → 11 030 migraineuses ; HR hypertension 1,29 (IC 1,24–1,35)",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://www.e3n-generations.fr/faq",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : FAQ E3N-Générations (98 995 femmes E3N) ; étude ménopause MacDonald 2021 (page E3N « Migraine et hypertension chez les femmes ménopausées ») : 56 202 femmes ménopausées, 9 543 migraineuses en 1993 → 11 030 en 2005, HR hypertension 1,29 (IC 95 % 1,24–1,35). Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "constances": {
+      "label": "Constances",
+      "figure": "220 000 volontaires, 54 % de femmes ; CASD depuis octobre 2025",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://www.constances.fr/espace-scientifique/acces-a-constances/",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : protocole Constances (environ 220 000 volontaires, 54 % de femmes) ; Charte Constances 2026 : données des projets acceptés mises à disposition dans une bulle CASD à partir d'octobre 2025. Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "nutrinet": {
+      "label": "NutriNet-Santé",
+      "figure": "> 182 000 participants ; échantillon analytique 2018 (31 770 inclus parmi 119 451 sollicités : 8 042 hommes, 23 728 femmes) : migraine 9,2 % des hommes / 25,7 % des femmes",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://etude-nutrinet-sante.fr/siteinfo/article/2",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : > 182 000 participants en 2025 (site institutionnel) ; échantillon analytique 2018 (PMC6164759) : 31 770 inclus (8 042 hommes, 23 728 femmes) parmi 119 451 sollicités (37 125 répondants) ; migraine 9,2 % des hommes et 25,7 % des femmes. Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "open_medic": {
+      "label": "SNDS / Open Medic (Ameli)",
+      "figure": "CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul direct NB_2025_atc4 : 946 027 bénéficiaires, écart 0,38 %) ; 4,1 → 4,8 millions de boîtes ; 138,1 → 66,7 M€ ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : Redon S, Arcani V, Donnet A, Rev Neurol (Paris) 2026;182(9):831–839 (PMID 42773051, DOI 10.1016/j.neurol.2026.08.003) ; recalcul direct NB_2025_atc4 (SHA-256 334ef594…) = 946 027 bénéficiaires N02CC, 4 814 748 boîtes, BSE 66 271 088,17 €, REM 46 901 272,17 € ; chiffre publié 949 639 (écart −0,38 %) ; REM base complète 46 901 273,62 € (écart d'arrondi 1,45 €) ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude ; recalcul et SHA détaillés dans AUDIT_SCIENTIFIQUE_2026-12-19.md §4. Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "spf": {
+      "label": "Baromètre Santé publique France",
+      "figure": "34 940 répondants ; aucun module migraine dans le questionnaire 2024",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://www.santepubliquefrance.fr/barometre-de-sante-publique-france-2024",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : page Baromètre de Santé publique France 2024 (mise à jour le 11/12/2026) = 34 940 répondants ; questionnaire 2024 sans module migraine (vérifié au 19/12/2026). Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "drees": {
+      "label": "DREES (enquête décennale Santé)",
+      "figure": "46,8 % céphalalgiques ; migraine possible 13,3 %, stricte 5,4 % (77,3 % de femmes)",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/er542.pdf",
+      "note": "Revu et confirmé le 19/12/2026 sur source primaire (ER542, décembre 2006) : 10 861 céphalalgiques (46,8 %) ; migraine possible 13,3 %, migraine stricte 5,4 % (77,3 % de femmes) ; 6 femmes pour 4 hommes parmi l'ensemble des céphalalgiques. Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "edol": {
+      "label": "eDOL-CephaMig",
+      "figure": "> 2 700 patients eDOL en 2025 ; cohorte nichée CephaMig annoncée en 2027 (page officielle Analgesia, date de dernière modification indexée 01/09/2026) ; l'Essentiel 2025 annonçait 2026 (divergence documentée)",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://www.fondation-analgesia.org/projets-recherche-douleur-france/suivi-douleur-chronique-edol",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : page officielle Analgesia (date de dernière modification indexée 01/09/2026, non affichée en clair) = cohorte nichée CephaMig annoncée pour 2027 avec la SFEMC ; Essentiel 2025 = > 2 700 patients eDOL en 2025 et premières inclusions annoncées en 2026 (divergence documentée, non levée) ; aucune procédure publique d'accès ; date précise à confirmer par écrit (hors périmètre sans contact). Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "mig_esnd": {
+      "label": "MIG-ESND (Health Data Hub)",
+      "figure": "Cohorte rétrospective SNDS des patients migraineux traités par triptan (2016-2021)",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://health-data-hub.fr/projets/etude-mig-esnd-parcours-de-soin-des-patients-migraineux-en-france-0",
+      "note": "Revu et confirmé le 19/12/2026 sur source primaire (fiche HDH n° 35262507, métadonnée de page 01/02/2024) : cohorte rétrospective ESND 2016-2021 (échantillon SNDS 2 %), responsable ORION Pharma, mise en œuvre Qualees, début 01/02/2024, fin 04/09/2028 (durée 55 mois) ; étape 1 « Dépôt du projet » datée 10/11/2026, incohérente avec la date de début : probable artefact ou mise à jour de fiche, non résolu, ne pas citer cette date ; aucun résultat publié identifié. Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "lavoix": {
+      "label": "La Voix des Migraineux",
+      "figure": "1 095 répondants en 2025 (95 % de femmes) ; 683 participants en 2022 ; 92,4 % de femmes ; 96 % d'impact important à sévère au HIT-6 (92,5 % sévère ; 3,5 % important) ; 70,7 % MIDAS sévère",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995651",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : enquête 2022 (PMC11995651, J Headache Pain 2025) = 683 participants, 92,4 % de femmes, 96 % d'impact important à sévère au HIT-6 (92,5 % sévère ; 3,5 % important), 70,7 % MIDAS sévère ; enquête 2025 (page La Voix des Migraineux) = 1 095 questionnaires complets, 95 % de femmes (données associatives déclaratives). Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "mylife": {
+      "label": "My-LIFE (201 MG, dont 41 en France)",
+      "figure": "201 MG dans 5 pays européens (dont 41 en France) ; 85 % agenda au moins une fois ; 62 % carnet simple ; 36 % en 1re consultation ; 69 % au suivi ; ID-Migraine 63 % parmi les utilisateurs d'échelles validées",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7780632",
+      "note": "Revu et confirmé le 19/12/2026 sur source primaire (Ryvlin 2021, PMC7780632) : 201 médecins généralistes (MG) dans 5 pays européens, dont 41 en France ; 85 % demandent un agenda au moins une fois, 62 % un simple carnet, 36 % en 1re consultation, 69 % au suivi ; ID-Migraine utilisé par 63 % des 48 % de MG utilisant des échelles validées (environ 30 % de tous les MG). Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "verhagen": {
+      "label": "Verhagen 2022",
+      "figure": "Verhagen 2022 : κ = 0,28 = agenda ICHD-3 vs modèle statistique (sMM), pas auto-déclaration vs agenda ; 83 % vs 66 % ; Se 85 %, Sp 21 %, VPP 68 %, VPN 42 % ; forme pure 0,3 % vs 7 % ; ~8 % des femmes migraineuses souffrent de migraine menstruelle pure (Burch 2020, cité par SFEMC 2022)",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535967",
+      "note": "Revu et confirmé le 19/12/2026 sur source primaire (PMC9535967) : n = 607 ; 83 % vs 66 % ; Se 85 %, Sp 21 %, VPP 68 %, VPN 42 % ; forme pure 0,3 % (2/607) vs 7 % ; κ = 0,28 (IC 0,23–0,33) = agenda ICHD-3 vs modèle statistique sMM, pas auto-déclaration vs agenda ; ~8 % des femmes migraineuses souffrent de migraine menstruelle pure (Burch 2020, cité par SFEMC 2022) ; comptage texte/tableaux 403 vs 401 sur 607. Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    },
+    "echelles": {
+      "label": "Échelles ID-Migraine / MS-Q / MMAT",
+      "figure": "ID-Migraine 0,81/0,75 ; MS-Q 0,82/0,97 ; MMAT 0,94/0,74",
+      "reference_date": "2026-12-16",
+      "statut": "confirme",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12913201/",
+      "note": "Revu et confirmé le 19/12/2026 sur sources primaires : ID-Migraine 0,81/0,75 (Lipton 2003, PMID 12913201) ; MS-Q 0,82/0,97 (Láinez 2010 ; validation initiale 0,93/0,81) ; MMAT 0,94/0,74 en gynécologie (Tepper 2008). Revue documentaire à la demande de l'utilisateur.",
+      "verifie_le": "2026-12-19",
+      "prochaine_revue": "2027-01-15"
+    }
+  },
+  "updated_at": "2026-12-19"
+}

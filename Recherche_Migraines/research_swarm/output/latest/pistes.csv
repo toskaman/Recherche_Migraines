@@ -1,0 +1,10 @@
+﻿id;piste;score;evolution;decision;note;cycles_vus;premier_cycle;dernier_cycle;preuves
+1;Essais du corpus avec un site en France : 1 sur 45;8.8;nouvelle;a_valider;;1;32;32;1
+2;Essais migraine actifs avec site en France (tous sujets) : 17;8.5;nouvelle;a_valider;;1;32;32;10
+3;Parcours et diagnostic : 19 article(s) récent(s), 0 essai(s);8.5;nouvelle;a_valider;;1;32;32;10
+4;Veille sources françaises : 94 élément(s) unique(s);8.0;nouvelle;a_valider;;1;32;32;10
+5;Approches non médicamenteuses dans les essais : 2 sur 45;7.6;nouvelle;a_valider;;1;32;32;2
+6;Essais en cours de recrutement ou actifs : 6;7.0;nouvelle;a_valider;;1;32;32;6
+7;Études animales dans le corpus : 1;6.5;nouvelle;a_valider;;1;32;32;1
+8;Article le plus cité : The International Classification of Headache Disorders, 3rd edition (beta version);6.0;nouvelle;a_valider;;1;32;32;1
+9;Tendance des publications (8 dernières années du corpus);4.0;nouvelle;a_valider;;1;32;32;0

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "description": "Suivi des échéances et des appels affiché dans le rapport de veille. Modifier ici le statut, le responsable, la date ou la source ; le rapport est régénéré à chaque cycle. Les rappels J−30, J−7 et J−1 sont calculés et affichés dans le rapport : aucun e-mail n'est envoyé et aucune tâche planifiée n'est créée. Dates, sources et modalités restent à reconfirmer avant chaque dépôt.",
+  "appels": [
+    {
+      "id": "fondation-avenir-li-2027",
+      "appel": "Fondation de l'Avenir — Recherche médicale appliquée 2027",
+      "jalon": "Lettre d'intention",
+      "date": "2027-01-05",
+      "heure": "17:30",
+      "source": "https://www.fondationdelavenir.org/appel-projet/appel-a-projets-recherche-medicale-appliquee-2",
+      "statut": "à faire",
+      "responsable": "À attribuer",
+      "note": "GO seulement si un établissement partenaire (CHU) est prêt avant le 4 janvier 2027 ; une association seule n'est pas éligible. Plateforme : 17 h 30 ; PDF jusqu'à 17 h. Dates et heure à reconfirmer sur la page officielle."
+    },
+    {
+      "id": "phrc-preps-li-2027",
+      "appel": "PHRC / PHRIP / PRME / PREPS 2026-2027 (DGOS)",
+      "jalon": "Lettre d'intention",
+      "date": "2027-01-12",
+      "heure": "20:00",
+      "source": "https://sante.gouv.fr/sites/sante-gouv/files/2026-09/sfhi2620338n.pdf",
+      "statut": "à faire",
+      "responsable": "À attribuer",
+      "note": "GO seulement si un établissement de santé coordonnateur co-porte le projet ; lettre d'intention en anglais pour le PHRC-N ; santé des femmes = l'une des 5 priorités 2027 (non exclusive). Dates et heure à reconfirmer sur la page officielle."
+    },
+    {
+      "id": "apicil-douleur-ni-2027",
+      "appel": "Fondation APICIL — appel Douleur",
+      "jalon": "Note d'intention",
+      "date": "2027-01-15",
+      "heure": "",
+      "source": "https://fondation-apicil.org/soumettre-un-projet/",
+      "statut": "à faire",
+      "responsable": "À attribuer",
+      "note": "Porteur associatif ou équipe à but non lucratif ; les vagues suivantes sont suivies comme échéances séparées dans ce fichier. Dates et modalités à reconfirmer sur la page officielle."
+    },
+    {
+      "id": "apicil-douleur-vague-2027-03",
+      "appel": "Fondation APICIL — appel Douleur",
+      "jalon": "Vague du 15 mars",
+      "date": "2027-03-15",
+      "heure": "",
+      "source": "https://fondation-apicil.org/soumettre-un-projet/",
+      "statut": "à faire",
+      "responsable": "À attribuer",
+      "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle."
+    },
+    {
+      "id": "fondation-avenir-dossier-2027",
+      "appel": "Fondation de l'Avenir — Recherche médicale appliquée 2027",
+      "jalon": "Dossier complet",
+      "date": "2027-03-31",
+      "heure": "",
+      "source": "https://www.fondationdelavenir.org/appel-projet/appel-a-projets-recherche-medicale-appliquee-2",
+      "statut": "à faire",
+      "responsable": "À attribuer",
+      "note": "Dossier complet, suite de la lettre d'intention du 5 janvier 2027 ; heure à reconfirmer sur la page officielle."
+    },
+    {
+      "id": "apicil-douleur-vague-2027-06",
+      "appel": "Fondation APICIL — appel Douleur",
+      "jalon": "Vague du 15 juin",
+      "date": "2027-06-15",
+      "heure": "",
+      "source": "https://fondation-apicil.org/soumettre-un-projet/",
+      "statut": "à faire",
+      "responsable": "À attribuer",
+      "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle."
+    },
+    {
+      "id": "apicil-douleur-vague-2027-10",
+      "appel": "Fondation APICIL — appel Douleur",
+      "jalon": "Vague du 15 octobre",
+      "date": "2027-10-15",
+      "heure": "",
+      "source": "https://fondation-apicil.org/soumettre-un-projet/",
+      "statut": "à faire",
+      "responsable": "À attribuer",
+      "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle."
+    }
+  ]
+}

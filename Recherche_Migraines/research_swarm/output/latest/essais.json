@@ -1,0 +1,1291 @@
+[
+  {
+    "id": 43,
+    "source": "ctgov",
+    "source_id": "NCT07916571",
+    "title": "Migraine Menopause Study",
+    "status": "NOT_YET_RECRUITING",
+    "year": 2027,
+    "countries": [],
+    "interventions": [
+      "Eptinezumab 100 mg or Eptinezumab 300 mg administered intravenously in 100 mL saline solution",
+      "Placebo Normal Saline (NS)"
+    ],
+    "sponsor": "Alberta Neurologic Centre",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine",
+      "Menopausal",
+      "Perimenopause"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07916571",
+    "tags": [
+      "anti-CGRP"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT07916571\", \"title\": \"Migraine Menopause Study\", \"status\": \"NOT_YET_RECRUITING\", \"year\": 2027, \"countries\": [], \"interventions\": [\"Eptinezumab 100 mg or Eptinezumab 300 mg administered intravenously in 100 mL saline solution\", \"Placebo Normal Saline (NS)\"], \"sponsor\": \"Alberta Neurologic Centre\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\", \"Menopausal\", \"Perimenopause\"], \"url\": \"https://clinicaltrials.gov/study/NCT07916571\"}"
+  },
+  {
+    "id": 22,
+    "source": "ctgov",
+    "source_id": "NCT07634146",
+    "title": "Evaluation of the Migraceutics® Phase-Specific Dietary Supplement Regimen on Quality of Life, Work Productivity, and Biomarkers in Adult Migraineurs: The Migraceutics® START Study",
+    "status": "NOT_YET_RECRUITING",
+    "year": 2026,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Foundational dietary supplement",
+      "Luteal phase dietary supplement add-on",
+      "Migraine phase dietary supplement add-on",
+      "Reference dietary supplement"
+    ],
+    "sponsor": "Miracle Wellness LLC",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine",
+      "Migraine Disease",
+      "Migraine Disorder",
+      "Migraine Headache",
+      "Migraine Disability",
+      "Migraine in Adults",
+      "Menstrual Migraine",
+      "Menstrual Migraine (MM) Headaches"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07634146",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT07634146\", \"title\": \"Evaluation of the Migraceutics® Phase-Specific Dietary Supplement Regimen on Quality of Life, Work Productivity, and Biomarkers in Adult Migraineurs: The Migraceutics® START Study\", \"status\": \"NOT_YET_RECRUITING\", \"year\": 2026, \"countries\": [\"United States\"], \"interventions\": [\"Foundational dietary supplement\", \"Luteal phase dietary supplement add-on\", \"Migraine phase dietary supplement add-on\", \"Reference dietary supplement\"], \"sponsor\": \"Miracle Wellness LLC\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\", \"Migraine Disease\", \"Migraine Disorder\", \"Migraine Headache\", \"Migraine Disability\", \"Migraine in Adults\", \"Menstrual Migraine\", \"Menstrual Migraine (MM) Headaches\"], \"url\": \"https://clinicaltrials.gov/study/NCT07634146\"}"
+  },
+  {
+    "id": 44,
+    "source": "ctgov",
+    "source_id": "NCT06806293",
+    "title": "Study of Oral Atogepant to Assess Adverse Events and Change in Disease Activity in Adult Participants With Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2025,
+    "countries": [
+      "China",
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "Italy",
+      "Japan",
+      "Poland",
+      "Portugal",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "United Kingdom"
+    ],
+    "interventions": [
+      "Atogepant",
+      "Placebo for Atogepant"
+    ],
+    "sponsor": "AbbVie",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine (MM)"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06806293",
+    "tags": [
+      "gepant"
+    ],
+    "fetched_at": "2026-12-17T15:20:30+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT06806293\", \"title\": \"Study of Oral Atogepant to Assess Adverse Events and Change in Disease Activity in Adult Participants With Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2025, \"countries\": [\"China\", \"Czechia\", \"Germany\", \"Hungary\", \"Italy\", \"Japan\", \"Poland\", \"Portugal\", \"South Korea\", \"Spain\", \"Taiwan\", \"United Kingdom\"], \"interventions\": [\"Atogepant\", \"Placebo for Atogepant\"], \"sponsor\": \"AbbVie\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine (MM)\"], \"url\": \"https://clinicaltrials.gov/study/NCT06806293\"}"
+  },
+  {
+    "id": 29,
+    "source": "ctgov",
+    "source_id": "NCT07023926",
+    "title": "The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually Related Migraine",
+    "status": "RECRUITING",
+    "year": 2025,
+    "countries": [
+      "China"
+    ],
+    "interventions": [
+      "electroacupuncture",
+      "Sham electroacupuncture"
+    ],
+    "sponsor": "Guang'anmen Hospital of China Academy of Chinese Medical Sciences",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrually Related Migraine",
+      "Electroacupuncture"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07023926",
+    "tags": [
+      "non médicamenteux"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT07023926\", \"title\": \"The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually Related Migraine\", \"status\": \"RECRUITING\", \"year\": 2025, \"countries\": [\"China\"], \"interventions\": [\"electroacupuncture\", \"Sham electroacupuncture\"], \"sponsor\": \"Guang'anmen Hospital of China Academy of Chinese Medical Sciences\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrually Related Migraine\", \"Electroacupuncture\"], \"url\": \"https://clinicaltrials.gov/study/NCT07023926\"}"
+  },
+  {
+    "id": 8,
+    "source": "ctgov",
+    "source_id": "NCT06641466",
+    "title": "A Study to Learn About the Study Medicine Called Rimegepant in Women When Used for Intermittent Prevention of Menstrual Migraine",
+    "status": "RECRUITING",
+    "year": 2025,
+    "countries": [
+      "United States",
+      "Argentina",
+      "Canada",
+      "China",
+      "Denmark",
+      "Germany",
+      "India",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Netherlands",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "United Kingdom"
+    ],
+    "interventions": [
+      "Rimegepant",
+      "Placebo Comparator",
+      "Standard of Care"
+    ],
+    "sponsor": "Pfizer",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06641466",
+    "tags": [
+      "gepant"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT06641466\", \"title\": \"A Study to Learn About the Study Medicine Called Rimegepant in Women When Used for Intermittent Prevention of Menstrual Migraine\", \"status\": \"RECRUITING\", \"year\": 2025, \"countries\": [\"United States\", \"Argentina\", \"Canada\", \"China\", \"Denmark\", \"Germany\", \"India\", \"Italy\", \"Japan\", \"Mexico\", \"Netherlands\", \"Poland\", \"South Korea\", \"Spain\", \"United Kingdom\"], \"interventions\": [\"Rimegepant\", \"Placebo Comparator\", \"Standard of Care\"], \"sponsor\": \"Pfizer\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT06641466\"}"
+  },
+  {
+    "id": 37,
+    "source": "ctgov",
+    "source_id": "NCT06509503",
+    "title": "Impact of Combined Oral Contraceptive Pills on Migraine",
+    "status": "UNKNOWN",
+    "year": 2024,
+    "countries": [
+      "Egypt"
+    ],
+    "interventions": [
+      "Combined oral contraceptive",
+      "Vaginal Ring"
+    ],
+    "sponsor": "Kafrelsheikh University",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06509503",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT06509503\", \"title\": \"Impact of Combined Oral Contraceptive Pills on Migraine\", \"status\": \"UNKNOWN\", \"year\": 2024, \"countries\": [\"Egypt\"], \"interventions\": [\"Combined oral contraceptive\", \"Vaginal Ring\"], \"sponsor\": \"Kafrelsheikh University\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT06509503\"}"
+  },
+  {
+    "id": 28,
+    "source": "ctgov",
+    "source_id": "NCT07576309",
+    "title": "Repetitive GON Blockade for Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2024,
+    "countries": [
+      "Turkey (Türkiye)"
+    ],
+    "interventions": [
+      "0.5% bupivacaine",
+      "Normal Saline"
+    ],
+    "sponsor": "Saglik Bilimleri Universitesi",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine",
+      "Menstrually Related Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07576309",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT07576309\", \"title\": \"Repetitive GON Blockade for Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2024, \"countries\": [\"Turkey (Türkiye)\"], \"interventions\": [\"0.5% bupivacaine\", \"Normal Saline\"], \"sponsor\": \"Saglik Bilimleri Universitesi\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine\", \"Menstrually Related Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT07576309\"}"
+  },
+  {
+    "id": 27,
+    "source": "ctgov",
+    "source_id": "NCT06659120",
+    "title": "Fremanezumab for the Prevention of Menstrually-related Migraine Attacks",
+    "status": "RECRUITING",
+    "year": 2024,
+    "countries": [
+      "Switzerland"
+    ],
+    "interventions": [
+      "Fremanezumab"
+    ],
+    "sponsor": "Insel Gruppe AG, University Hospital Bern",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06659120",
+    "tags": [
+      "anti-CGRP"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT06659120\", \"title\": \"Fremanezumab for the Prevention of Menstrually-related Migraine Attacks\", \"status\": \"RECRUITING\", \"year\": 2024, \"countries\": [\"Switzerland\"], \"interventions\": [\"Fremanezumab\"], \"sponsor\": \"Insel Gruppe AG, University Hospital Bern\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT06659120\"}"
+  },
+  {
+    "id": 26,
+    "source": "ctgov",
+    "source_id": "NCT06173661",
+    "title": "Fremanezumab Treatment of Migraine in Women With Menstrual Migraine Ages 18-45",
+    "status": "COMPLETED",
+    "year": 2024,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Fremanezumab",
+      "Placebo"
+    ],
+    "sponsor": "Brigham and Women's Hospital",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine",
+      "Menstrual Migraine",
+      "Menstrually Related Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06173661",
+    "tags": [
+      "anti-CGRP"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT06173661\", \"title\": \"Fremanezumab Treatment of Migraine in Women With Menstrual Migraine Ages 18-45\", \"status\": \"COMPLETED\", \"year\": 2024, \"countries\": [\"United States\"], \"interventions\": [\"Fremanezumab\", \"Placebo\"], \"sponsor\": \"Brigham and Women's Hospital\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\", \"Menstrual Migraine\", \"Menstrually Related Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT06173661\"}"
+  },
+  {
+    "id": 24,
+    "source": "ctgov",
+    "source_id": "NCT06417775",
+    "title": "Study of Oral Ubrogepant to Assess Adverse Events and Change in Disease Activity in Adult Participants With Menstrual Migraine",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "year": 2024,
+    "countries": [
+      "United States",
+      "Puerto Rico"
+    ],
+    "interventions": [
+      "Ubrogepant",
+      "Placebo for Ubrogepant"
+    ],
+    "sponsor": "AbbVie",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06417775",
+    "tags": [
+      "gepant"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT06417775\", \"title\": \"Study of Oral Ubrogepant to Assess Adverse Events and Change in Disease Activity in Adult Participants With Menstrual Migraine\", \"status\": \"ACTIVE_NOT_RECRUITING\", \"year\": 2024, \"countries\": [\"United States\", \"Puerto Rico\"], \"interventions\": [\"Ubrogepant\", \"Placebo for Ubrogepant\"], \"sponsor\": \"AbbVie\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT06417775\"}"
+  },
+  {
+    "id": 2,
+    "source": "ctgov",
+    "source_id": "NCT04600388",
+    "title": "Efficacy and Safety of Nerivio for the Acute Treatment of Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2020,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Nerivio"
+    ],
+    "sponsor": "Theranica",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04600388",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT04600388\", \"title\": \"Efficacy and Safety of Nerivio for the Acute Treatment of Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2020, \"countries\": [\"United States\"], \"interventions\": [\"Nerivio\"], \"sponsor\": \"Theranica\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT04600388\"}"
+  },
+  {
+    "id": 18,
+    "source": "ctgov",
+    "source_id": "NCT04102995",
+    "title": "A Study Investigating the Efficacy and Safety of Sepranolone in Women With Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2019,
+    "countries": [
+      "Finland",
+      "Sweden"
+    ],
+    "interventions": [
+      "Sepranolone injection low dose",
+      "Sepranolone injection high dose",
+      "Placebo injection"
+    ],
+    "sponsor": "Asarina Pharma",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04102995",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT04102995\", \"title\": \"A Study Investigating the Efficacy and Safety of Sepranolone in Women With Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2019, \"countries\": [\"Finland\", \"Sweden\"], \"interventions\": [\"Sepranolone injection low dose\", \"Sepranolone injection high dose\", \"Placebo injection\"], \"sponsor\": \"Asarina Pharma\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT04102995\"}"
+  },
+  {
+    "id": 5,
+    "source": "ctgov",
+    "source_id": "NCT03844412",
+    "title": "Vestibulodynia: Understanding Pathophysiology and Determining Appropriate Treatments",
+    "status": "COMPLETED",
+    "year": 2019,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "5% lidocaine/5 mg/ml 0.02% estradiol compound cream",
+      "Nortriptyline",
+      "Placebo cream",
+      "Placebo pill"
+    ],
+    "sponsor": "Duke University",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Vestibulodynia",
+      "Temporomandibular Disorder",
+      "Fibromyalgia Syndrome",
+      "Irritable Bowel Syndrome",
+      "Migraines",
+      "Tension Headache",
+      "Endometriosis",
+      "Interstitial Cystitis",
+      "Back Pain",
+      "Chronic Fatigue Syndrome"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03844412",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT03844412\", \"title\": \"Vestibulodynia: Understanding Pathophysiology and Determining Appropriate Treatments\", \"status\": \"COMPLETED\", \"year\": 2019, \"countries\": [\"United States\"], \"interventions\": [\"5% lidocaine/5 mg/ml 0.02% estradiol compound cream\", \"Nortriptyline\", \"Placebo cream\", \"Placebo pill\"], \"sponsor\": \"Duke University\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Vestibulodynia\", \"Temporomandibular Disorder\", \"Fibromyalgia Syndrome\", \"Irritable Bowel Syndrome\", \"Migraines\", \"Tension Headache\", \"Endometriosis\", \"Interstitial Cystitis\", \"Back Pain\", \"Chronic Fatigue Syndrome\"], \"url\": \"https://clinicaltrials.gov/study/NCT03844412\"}"
+  },
+  {
+    "id": 3,
+    "source": "ctgov",
+    "source_id": "NCT04007874",
+    "title": "Oral Contraceptive Pill Compared With Vitamin E in Women With Migraine",
+    "status": "UNKNOWN",
+    "year": 2019,
+    "countries": [
+      "Netherlands"
+    ],
+    "interventions": [
+      "Ethinylestradiol/levonorgestrel",
+      "Vitamin E"
+    ],
+    "sponsor": "Leiden University Medical Center",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine",
+      "Migraine;Menstrual"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04007874",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT04007874\", \"title\": \"Oral Contraceptive Pill Compared With Vitamin E in Women With Migraine\", \"status\": \"UNKNOWN\", \"year\": 2019, \"countries\": [\"Netherlands\"], \"interventions\": [\"Ethinylestradiol/levonorgestrel\", \"Vitamin E\"], \"sponsor\": \"Leiden University Medical Center\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\", \"Migraine;Menstrual\"], \"url\": \"https://clinicaltrials.gov/study/NCT04007874\"}"
+  },
+  {
+    "id": 39,
+    "source": "ctgov",
+    "source_id": "NCT03335163",
+    "title": "The Effect of Topiramate on Etonogestrel Concentrations in Contraceptive Implant Users",
+    "status": "COMPLETED",
+    "year": 2018,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Topiramate"
+    ],
+    "sponsor": "University of Colorado, Denver",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine",
+      "Migraine;Menstrual",
+      "Contraception"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03335163",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT03335163\", \"title\": \"The Effect of Topiramate on Etonogestrel Concentrations in Contraceptive Implant Users\", \"status\": \"COMPLETED\", \"year\": 2018, \"countries\": [\"United States\"], \"interventions\": [\"Topiramate\"], \"sponsor\": \"University of Colorado, Denver\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\", \"Migraine;Menstrual\", \"Contraception\"], \"url\": \"https://clinicaltrials.gov/study/NCT03335163\"}"
+  },
+  {
+    "id": 15,
+    "source": "ctgov",
+    "source_id": "NCT03702114",
+    "title": "Detecting Auricular Points in MMG by a Novel APD ( APD-MMG )",
+    "status": "UNKNOWN",
+    "year": 2018,
+    "countries": [
+      "Hong Kong"
+    ],
+    "interventions": [
+      "auricular point detection"
+    ],
+    "sponsor": "The University of Hong Kong",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03702114",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT03702114\", \"title\": \"Detecting Auricular Points in MMG by a Novel APD ( APD-MMG )\", \"status\": \"UNKNOWN\", \"year\": 2018, \"countries\": [\"Hong Kong\"], \"interventions\": [\"auricular point detection\"], \"sponsor\": \"The University of Hong Kong\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT03702114\"}"
+  },
+  {
+    "id": 34,
+    "source": "ctgov",
+    "source_id": "NCT04012593",
+    "title": "Diary-based Study on the Course of Hormone-withdrawal Migraines",
+    "status": "COMPLETED",
+    "year": 2017,
+    "countries": [
+      "Switzerland"
+    ],
+    "interventions": [
+      "Diary"
+    ],
+    "sponsor": "University of Zurich",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04012593",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT04012593\", \"title\": \"Diary-based Study on the Course of Hormone-withdrawal Migraines\", \"status\": \"COMPLETED\", \"year\": 2017, \"countries\": [\"Switzerland\"], \"interventions\": [\"Diary\"], \"sponsor\": \"University of Zurich\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT04012593\"}"
+  },
+  {
+    "id": 41,
+    "source": "ctgov",
+    "source_id": "NCT02820974",
+    "title": "The Functional Magnetic Resonance Imaging Study on the Processing of Acute Pain and Cognition Among Perimenopause Women",
+    "status": "UNKNOWN",
+    "year": 2016,
+    "countries": [],
+    "interventions": [],
+    "sponsor": "Tang-Du Hospital",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Menopause",
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT02820974",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT02820974\", \"title\": \"The Functional Magnetic Resonance Imaging Study on the Processing of Acute Pain and Cognition Among Perimenopause Women\", \"status\": \"UNKNOWN\", \"year\": 2016, \"countries\": [], \"interventions\": [], \"sponsor\": \"Tang-Du Hospital\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Menopause\", \"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT02820974\"}"
+  },
+  {
+    "id": 35,
+    "source": "ctgov",
+    "source_id": "NCT02792517",
+    "title": "Erenumab (AMG 334) Plus Combined Oral Contraceptive Drug Interaction Study in Healthy Females",
+    "status": "COMPLETED",
+    "year": 2016,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Erenumab",
+      "Ethynil Estradiol/Norgestimate Oral Contraceptive"
+    ],
+    "sponsor": "Amgen",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Headache, Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT02792517",
+    "tags": [
+      "anti-CGRP",
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT02792517\", \"title\": \"Erenumab (AMG 334) Plus Combined Oral Contraceptive Drug Interaction Study in Healthy Females\", \"status\": \"COMPLETED\", \"year\": 2016, \"countries\": [\"United States\"], \"interventions\": [\"Erenumab\", \"Ethynil Estradiol/Norgestimate Oral Contraceptive\"], \"sponsor\": \"Amgen\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Headache, Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT02792517\"}"
+  },
+  {
+    "id": 11,
+    "source": "ctgov",
+    "source_id": "NCT02592681",
+    "title": "Comparison of the Prophylactic Effect Between Acupuncture and Acupressure on Menstrual Migraine",
+    "status": "UNKNOWN",
+    "year": 2015,
+    "countries": [],
+    "interventions": [
+      "verum acupuncture",
+      "acupressure",
+      "control acupuncture"
+    ],
+    "sponsor": "Western University, Canada",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT02592681",
+    "tags": [
+      "non médicamenteux"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT02592681\", \"title\": \"Comparison of the Prophylactic Effect Between Acupuncture and Acupressure on Menstrual Migraine\", \"status\": \"UNKNOWN\", \"year\": 2015, \"countries\": [], \"interventions\": [\"verum acupuncture\", \"acupressure\", \"control acupuncture\"], \"sponsor\": \"Western University, Canada\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT02592681\"}"
+  },
+  {
+    "id": 40,
+    "source": "ctgov",
+    "source_id": "NCT02214550",
+    "title": "Chronic Pain Risk Associated With Menstrual Period Pain",
+    "status": "COMPLETED",
+    "year": 2014,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "cyclic microgestin 1/20",
+      "continuous microgestin 1/20"
+    ],
+    "sponsor": "Endeavor Health",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Cystitis, Interstitial",
+      "Dysmenorrhea",
+      "Migraine Disorders",
+      "Pelvic Pain",
+      "Endometriosis",
+      "Visceral Pain",
+      "Chronic Pain"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT02214550",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT02214550\", \"title\": \"Chronic Pain Risk Associated With Menstrual Period Pain\", \"status\": \"COMPLETED\", \"year\": 2014, \"countries\": [\"United States\"], \"interventions\": [\"cyclic microgestin 1/20\", \"continuous microgestin 1/20\"], \"sponsor\": \"Endeavor Health\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Cystitis, Interstitial\", \"Dysmenorrhea\", \"Migraine Disorders\", \"Pelvic Pain\", \"Endometriosis\", \"Visceral Pain\", \"Chronic Pain\"], \"url\": \"https://clinicaltrials.gov/study/NCT02214550\"}"
+  },
+  {
+    "id": 36,
+    "source": "ctgov",
+    "source_id": "NCT02219269",
+    "title": "A Complex Contraception Registry",
+    "status": "COMPLETED",
+    "year": 2014,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [],
+    "sponsor": "University of California, San Diego",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Diabetes",
+      "Cardiovascular Disease",
+      "Epilepsy",
+      "Migraine",
+      "Neurological Disorders",
+      "Cancer",
+      "Bariatric Surgery Candidate",
+      "Organ or Tissue Transplant; Complications",
+      "Lupus Erythematosus, Systemic",
+      "Other Hematologic Conditions",
+      "Other Venous Embolism and Thrombosis"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT02219269",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT02219269\", \"title\": \"A Complex Contraception Registry\", \"status\": \"COMPLETED\", \"year\": 2014, \"countries\": [\"United States\"], \"interventions\": [], \"sponsor\": \"University of California, San Diego\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Diabetes\", \"Cardiovascular Disease\", \"Epilepsy\", \"Migraine\", \"Neurological Disorders\", \"Cancer\", \"Bariatric Surgery Candidate\", \"Organ or Tissue Transplant; Complications\", \"Lupus Erythematosus, Systemic\", \"Other Hematologic Conditions\", \"Other Venous Embolism and Thrombosis\"], \"url\": \"https://clinicaltrials.gov/study/NCT02219269\"}"
+  },
+  {
+    "id": 33,
+    "source": "ctgov",
+    "source_id": "NCT03152305",
+    "title": "Intracranial Pressure During Migraine",
+    "status": "UNKNOWN",
+    "year": 2014,
+    "countries": [
+      "France"
+    ],
+    "interventions": [
+      "Intracranial pressure variations"
+    ],
+    "sponsor": "University Hospital, Clermont-Ferrand",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03152305",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT03152305\", \"title\": \"Intracranial Pressure During Migraine\", \"status\": \"UNKNOWN\", \"year\": 2014, \"countries\": [\"France\"], \"interventions\": [\"Intracranial pressure variations\"], \"sponsor\": \"University Hospital, Clermont-Ferrand\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT03152305\"}"
+  },
+  {
+    "id": 20,
+    "source": "ctgov",
+    "source_id": "NCT01431326",
+    "title": "Pharmacokinetics of Understudied Drugs Administered to Children Per Standard of Care",
+    "status": "COMPLETED",
+    "year": 2011,
+    "countries": [
+      "United States",
+      "Canada",
+      "Israel",
+      "Singapore",
+      "United Kingdom"
+    ],
+    "interventions": [
+      "The POPS study is collecting PK data on children prescribed the following drugs of interest per standard of care:"
+    ],
+    "sponsor": "Daniel Benjamin",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Adenovirus",
+      "Anesthesia",
+      "Anxiety",
+      "Anxiolysis",
+      "Autism",
+      "Autistic Disorder",
+      "Bacterial Meningitis",
+      "Bacterial Septicemia",
+      "Benzodiazepine",
+      "Bipolar Disorder",
+      "Bone and Joint Infections",
+      "Central Nervous System Infections",
+      "Convulsions",
+      "Cytomegalovirus Retinitis",
+      "Early-onset Schizophrenia Spectrum Disorders",
+      "Epilepsy",
+      "General Anesthesia",
+      "Gynecologic Infections",
+      "Herpes Simplex Virus",
+      "Infantile Hemangioma",
+      "Infection",
+      "Inflammation",
+      "Inflammatory Conditions",
+      "Intra-abdominal Infections",
+      "Lower Respiratory Tract Infections",
+      "Migraines",
+      "Pain",
+      "Pneumonia",
+      "Schizophrenia",
+      "Sedation",
+      "Seizures",
+      "Skeletal Muscle Spasms",
+      "Skin and Skin-structure Infections",
+      "Treatment-resistant Schizophrenia",
+      "Urinary Tract Infections",
+      "Withdrawal",
+      "Sepsis",
+      "Gram-negative Infection",
+      "Bradycardia",
+      "Cardiac Arrest",
+      "Cardiac Arrhythmia",
+      "Staphylococcal Infections",
+      "Nosocomial Pneumonia",
+      "Neuromuscular Blockade",
+      "Methicillin Resistant Staphylococcus Aureus",
+      "Endocarditis",
+      "Neutropenia",
+      "Headache",
+      "Fibrinolytic Bleeding",
+      "Pulmonary Arterial Hypertension",
+      "CMV Retinitis",
+      "Hypertension",
+      "Chronic Kidney Diseases",
+      "Hyperaldosteronism",
+      "Hypokalemia",
+      "Heart Failure",
+      "Hemophilia",
+      "Heavy Menstrual Bleeding",
+      "Insomnia"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01431326",
+    "tags": [
+      "pédiatrie"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01431326\", \"title\": \"Pharmacokinetics of Understudied Drugs Administered to Children Per Standard of Care\", \"status\": \"COMPLETED\", \"year\": 2011, \"countries\": [\"United States\", \"Canada\", \"Israel\", \"Singapore\", \"United Kingdom\"], \"interventions\": [\"The POPS study is collecting PK data on children prescribed the following drugs of interest per standard of care:\"], \"sponsor\": \"Daniel Benjamin\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Adenovirus\", \"Anesthesia\", \"Anxiety\", \"Anxiolysis\", \"Autism\", \"Autistic Disorder\", \"Bacterial Meningitis\", \"Bacterial Septicemia\", \"Benzodiazepine\", \"Bipolar Disorder\", \"Bone and Joint Infections\", \"Central Nervous System Infections\", \"Convulsions\", \"Cytomegalovirus Retinitis\", \"Early-onset Schizophrenia Spectrum Disorders\", \"Epilepsy\", \"General Anesthesia\", \"Gynecologic Infections\", \"Herpes Simplex Virus\", \"Infantile Hemangioma\", \"Infection\", \"Inflammation\", \"Inflammatory Conditions\", \"Intra-abdominal Infections\", \"Lower Respiratory Tract Infections\", \"Migraines\", \"Pain\", \"Pneumonia\", \"Schizophrenia\", \"Sedation\", \"Seizures\", \"Skeletal Muscle Spasms\", \"Skin and Skin-structure Infections\", \"Treatment-resistant Schizophrenia\", \"Urinary Tract Infections\", \"Withdrawal\", \"Sepsis\", \"Gram-negative Infection\", \"Bradycardia\", \"Cardiac Arrest\", \"Cardiac Arrhythmia\", \"Staphylococcal Infections\", \"Nosocomial Pneumonia\", \"Neuromuscular Blockade\", \"Methicillin Resistant Staphylococcus Aureus\", \"Endocarditis\", \"Neutropenia\", \"Headache\", \"Fibrinolytic Bleeding\", \"Pulmonary Arterial Hypertension\", \"CMV Retinitis\", \"Hypertension\", \"Chronic Kidney Diseases\", \"Hyperaldosteronism\", \"Hypokalemia\", \"Heart Failure\", \"Hemophilia\", \"Heavy Menstrual Bleeding\", \"Insomnia\"], \"url\": \"https://clinicaltrials.gov/study/NCT01431326\"}"
+  },
+  {
+    "id": 17,
+    "source": "ctgov",
+    "source_id": "NCT01329562",
+    "title": "CGRP, Estrogen, Cortisol, VIP, α-Amylase, PGE2, PGI2 and ß-Endorphin Levels in Menstrual Migraine Before and After Treximet",
+    "status": "COMPLETED",
+    "year": 2011,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Treximet",
+      "Placebo"
+    ],
+    "sponsor": "Cady, Roger, M.D.",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01329562",
+    "tags": [
+      "anti-CGRP"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01329562\", \"title\": \"CGRP, Estrogen, Cortisol, VIP, α-Amylase, PGE2, PGI2 and ß-Endorphin Levels in Menstrual Migraine Before and After Treximet\", \"status\": \"COMPLETED\", \"year\": 2011, \"countries\": [\"United States\"], \"interventions\": [\"Treximet\", \"Placebo\"], \"sponsor\": \"Cady, Roger, M.D.\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT01329562\"}"
+  },
+  {
+    "id": 9,
+    "source": "ctgov",
+    "source_id": "NCT01578941",
+    "title": "An Investigation of the Safety and Utility of Treximet in the Treatment of Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2011,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Diary"
+    ],
+    "sponsor": "University of Alabama at Birmingham",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01578941",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01578941\", \"title\": \"An Investigation of the Safety and Utility of Treximet in the Treatment of Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2011, \"countries\": [\"United States\"], \"interventions\": [\"Diary\"], \"sponsor\": \"University of Alabama at Birmingham\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT01578941\"}"
+  },
+  {
+    "id": 4,
+    "source": "ctgov",
+    "source_id": "NCT01395264",
+    "title": "Saccadometry in Primary Headache Syndromes",
+    "status": "TERMINATED",
+    "year": 2011,
+    "countries": [
+      "United Kingdom"
+    ],
+    "interventions": [],
+    "sponsor": "Tim Young",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Migraine",
+      "Cluster Headache",
+      "Control",
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01395264",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01395264\", \"title\": \"Saccadometry in Primary Headache Syndromes\", \"status\": \"TERMINATED\", \"year\": 2011, \"countries\": [\"United Kingdom\"], \"interventions\": [], \"sponsor\": \"Tim Young\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Migraine\", \"Cluster Headache\", \"Control\", \"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT01395264\"}"
+  },
+  {
+    "id": 38,
+    "source": "ctgov",
+    "source_id": "NCT01216358",
+    "title": "Boston Migraine and Contraception Study",
+    "status": "COMPLETED",
+    "year": 2010,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [],
+    "sponsor": "Planned Parenthood League of Massachusetts",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Headache"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01216358",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01216358\", \"title\": \"Boston Migraine and Contraception Study\", \"status\": \"COMPLETED\", \"year\": 2010, \"countries\": [\"United States\"], \"interventions\": [], \"sponsor\": \"Planned Parenthood League of Massachusetts\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Headache\"], \"url\": \"https://clinicaltrials.gov/study/NCT01216358\"}"
+  },
+  {
+    "id": 23,
+    "source": "ctgov",
+    "source_id": "NCT01114711",
+    "title": "Frovatriptan and Menstrual Migraine",
+    "status": "TERMINATED",
+    "year": 2010,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [],
+    "sponsor": "Mclean Hospital",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Frovatriptan",
+      "Menstrual Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01114711",
+    "tags": [
+      "triptan"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01114711\", \"title\": \"Frovatriptan and Menstrual Migraine\", \"status\": \"TERMINATED\", \"year\": 2010, \"countries\": [\"United States\"], \"interventions\": [], \"sponsor\": \"Mclean Hospital\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Frovatriptan\", \"Menstrual Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT01114711\"}"
+  },
+  {
+    "id": 19,
+    "source": "ctgov",
+    "source_id": "NCT01251263",
+    "title": "Prevention of Menstrual Migraines: Effects of Estrogen Add-back During the HFI in Patients Using Continuous Oral Contraceptives.",
+    "status": "UNKNOWN",
+    "year": 2010,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Estradiol or Placebo"
+    ],
+    "sponsor": "Scott and White Hospital & Clinic",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraines",
+      "Menstrual Bleeding",
+      "Menstrual Spotting"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01251263",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01251263\", \"title\": \"Prevention of Menstrual Migraines: Effects of Estrogen Add-back During the HFI in Patients Using Continuous Oral Contraceptives.\", \"status\": \"UNKNOWN\", \"year\": 2010, \"countries\": [\"United States\"], \"interventions\": [\"Estradiol or Placebo\"], \"sponsor\": \"Scott and White Hospital & Clinic\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraines\", \"Menstrual Bleeding\", \"Menstrual Spotting\"], \"url\": \"https://clinicaltrials.gov/study/NCT01251263\"}"
+  },
+  {
+    "id": 13,
+    "source": "ctgov",
+    "source_id": "NCT01125774",
+    "title": "Telcagepant for Prevention of Menstrually Related Migraine in Female Participants With Episodic Migraine (MK-0974-065)",
+    "status": "COMPLETED",
+    "year": 2010,
+    "countries": [],
+    "interventions": [
+      "Telcagepant",
+      "Placebo"
+    ],
+    "sponsor": "Merck Sharp & Dohme LLC",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01125774",
+    "tags": [
+      "gepant"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01125774\", \"title\": \"Telcagepant for Prevention of Menstrually Related Migraine in Female Participants With Episodic Migraine (MK-0974-065)\", \"status\": \"COMPLETED\", \"year\": 2010, \"countries\": [], \"interventions\": [\"Telcagepant\", \"Placebo\"], \"sponsor\": \"Merck Sharp & Dohme LLC\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT01125774\"}"
+  },
+  {
+    "id": 42,
+    "source": "ctgov",
+    "source_id": "NCT01050465",
+    "title": "MedlinePlus Health Prescriptions: Developing a Pragmatic Approach for Clinic Use",
+    "status": "COMPLETED",
+    "year": 2009,
+    "countries": [],
+    "interventions": [
+      "health information prescription"
+    ],
+    "sponsor": "University of Missouri-Columbia",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Acne Vulgaris",
+      "Allergic Rhinitis",
+      "Anxiety",
+      "Asthma",
+      "Back Pain",
+      "Prostatic Hyperplasia",
+      "Bursitis",
+      "Chronic Obstructive Pulmonary Disease",
+      "Cough",
+      "Coronary Artery Disease",
+      "Depression",
+      "Diabetes Mellitus",
+      "Diarrhea",
+      "Gastroesophageal Reflux",
+      "Fibromyalgia",
+      "Headache",
+      "HIV Infections",
+      "Hypothyroidism",
+      "Hyperlipidemia",
+      "Hypertension",
+      "Influenza",
+      "Sleep Initiation and Maintenance Disorders",
+      "Irritable Bowel Syndrome",
+      "Migraine Disorders",
+      "Obesity",
+      "Obstructive Sleep Apnea",
+      "Osteoarthritis",
+      "Senile Osteoporosis",
+      "Shoulder Pain",
+      "Sinusitis",
+      "Smoking Cessation",
+      "Tobacco Use Cessation",
+      "Menopause",
+      "Urinary Incontinence",
+      "Urinary Tract Infection",
+      "Vaginitis",
+      "Vertigo"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01050465",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01050465\", \"title\": \"MedlinePlus Health Prescriptions: Developing a Pragmatic Approach for Clinic Use\", \"status\": \"COMPLETED\", \"year\": 2009, \"countries\": [], \"interventions\": [\"health information prescription\"], \"sponsor\": \"University of Missouri-Columbia\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Acne Vulgaris\", \"Allergic Rhinitis\", \"Anxiety\", \"Asthma\", \"Back Pain\", \"Prostatic Hyperplasia\", \"Bursitis\", \"Chronic Obstructive Pulmonary Disease\", \"Cough\", \"Coronary Artery Disease\", \"Depression\", \"Diabetes Mellitus\", \"Diarrhea\", \"Gastroesophageal Reflux\", \"Fibromyalgia\", \"Headache\", \"HIV Infections\", \"Hypothyroidism\", \"Hyperlipidemia\", \"Hypertension\", \"Influenza\", \"Sleep Initiation and Maintenance Disorders\", \"Irritable Bowel Syndrome\", \"Migraine Disorders\", \"Obesity\", \"Obstructive Sleep Apnea\", \"Osteoarthritis\", \"Senile Osteoporosis\", \"Shoulder Pain\", \"Sinusitis\", \"Smoking Cessation\", \"Tobacco Use Cessation\", \"Menopause\", \"Urinary Incontinence\", \"Urinary Tract Infection\", \"Vaginitis\", \"Vertigo\"], \"url\": \"https://clinicaltrials.gov/study/NCT01050465\"}"
+  },
+  {
+    "id": 21,
+    "source": "ctgov",
+    "source_id": "NCT00781456",
+    "title": "A Multicenter Study to Evaluate the Efficacy of a 91-Day Extended Cycle Oral Contraceptive for Menstrually-Related Migraine Headaches",
+    "status": "COMPLETED",
+    "year": 2009,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "91-day Levonorgestrel Oral Contraceptive",
+      "Placebo"
+    ],
+    "sponsor": "Duramed Research",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00781456",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00781456\", \"title\": \"A Multicenter Study to Evaluate the Efficacy of a 91-Day Extended Cycle Oral Contraceptive for Menstrually-Related Migraine Headaches\", \"status\": \"COMPLETED\", \"year\": 2009, \"countries\": [\"United States\"], \"interventions\": [\"91-day Levonorgestrel Oral Contraceptive\", \"Placebo\"], \"sponsor\": \"Duramed Research\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT00781456\"}"
+  },
+  {
+    "id": 12,
+    "source": "ctgov",
+    "source_id": "NCT00700128",
+    "title": "Prevention of Menstrual Migraines: Using Frovatriptan or Placebo During Hormone Free Intervals",
+    "status": "COMPLETED",
+    "year": 2008,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "frovatriptan",
+      "placebo"
+    ],
+    "sponsor": "Scott and White Hospital & Clinic",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraines",
+      "Bleeding",
+      "Spotting"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00700128",
+    "tags": [
+      "triptan",
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00700128\", \"title\": \"Prevention of Menstrual Migraines: Using Frovatriptan or Placebo During Hormone Free Intervals\", \"status\": \"COMPLETED\", \"year\": 2008, \"countries\": [\"United States\"], \"interventions\": [\"frovatriptan\", \"placebo\"], \"sponsor\": \"Scott and White Hospital & Clinic\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraines\", \"Bleeding\", \"Spotting\"], \"url\": \"https://clinicaltrials.gov/study/NCT00700128\"}"
+  },
+  {
+    "id": 7,
+    "source": "ctgov",
+    "source_id": "NCT00904150",
+    "title": "Study of the Molecular Genetics of Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2007,
+    "countries": [
+      "United Kingdom"
+    ],
+    "interventions": [],
+    "sponsor": "The City of London Migraine Clinic",
+    "study_type": "OBSERVATIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00904150",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00904150\", \"title\": \"Study of the Molecular Genetics of Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2007, \"countries\": [\"United Kingdom\"], \"interventions\": [], \"sponsor\": \"The City of London Migraine Clinic\", \"study_type\": \"OBSERVATIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT00904150\"}"
+  },
+  {
+    "id": 45,
+    "source": "ctgov",
+    "source_id": "NCT00329459",
+    "title": "Treximet (Sumatriptan/Naproxen Sodium), Formerly Known as TREXIMA, for Menstrual Migraine in Women With Dysmenorrhea",
+    "status": "COMPLETED",
+    "year": 2006,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "sumatriptan succinate/naproxen sodium",
+      "placebo"
+    ],
+    "sponsor": "GlaxoSmithKline",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine Disorders"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00329459",
+    "tags": [
+      "triptan",
+      "AINS"
+    ],
+    "fetched_at": "2026-12-17T15:20:30+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00329459\", \"title\": \"Treximet (Sumatriptan/Naproxen Sodium), Formerly Known as TREXIMA, for Menstrual Migraine in Women With Dysmenorrhea\", \"status\": \"COMPLETED\", \"year\": 2006, \"countries\": [\"United States\"], \"interventions\": [\"sumatriptan succinate/naproxen sodium\", \"placebo\"], \"sponsor\": \"GlaxoSmithKline\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine Disorders\"], \"url\": \"https://clinicaltrials.gov/study/NCT00329459\"}"
+  },
+  {
+    "id": 10,
+    "source": "ctgov",
+    "source_id": "NCT00329355",
+    "title": "Menstrual Migraine Treatment With TREXIMET (Formerly Known as TREXIMA)",
+    "status": "COMPLETED",
+    "year": 2006,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "sumatriptan succinate/naproxen sodium"
+    ],
+    "sponsor": "GlaxoSmithKline",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine",
+      "Migraine Disorders"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00329355",
+    "tags": [
+      "triptan",
+      "AINS"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00329355\", \"title\": \"Menstrual Migraine Treatment With TREXIMET (Formerly Known as TREXIMA)\", \"status\": \"COMPLETED\", \"year\": 2006, \"countries\": [\"United States\"], \"interventions\": [\"sumatriptan succinate/naproxen sodium\"], \"sponsor\": \"GlaxoSmithKline\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\", \"Migraine Disorders\"], \"url\": \"https://clinicaltrials.gov/study/NCT00329355\"}"
+  },
+  {
+    "id": 14,
+    "source": "ctgov",
+    "source_id": "NCT00904098",
+    "title": "Effectiveness And Safety Of Frovatriptan For The Management (Acute Treatment) Of Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2005,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Frovatriptan",
+      "Usual Care"
+    ],
+    "sponsor": "Endo USA Inc., a Keenova Therapeutics Company",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrual Migraine (MM) Headaches"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00904098",
+    "tags": [
+      "triptan"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00904098\", \"title\": \"Effectiveness And Safety Of Frovatriptan For The Management (Acute Treatment) Of Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2005, \"countries\": [\"United States\"], \"interventions\": [\"Frovatriptan\", \"Usual Care\"], \"sponsor\": \"Endo USA Inc., a Keenova Therapeutics Company\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrual Migraine (MM) Headaches\"], \"url\": \"https://clinicaltrials.gov/study/NCT00904098\"}"
+  },
+  {
+    "id": 6,
+    "source": "ctgov",
+    "source_id": "NCT00111709",
+    "title": "Study to Test a Marketed Drug in the Treatment of Menstrual Migraine (0462-071)",
+    "status": "COMPLETED",
+    "year": 2005,
+    "countries": [],
+    "interventions": [
+      "MK0462, rizatriptan benzoate / Duration of Treatment -1 day",
+      "Comparator: placebo / Duration of Treatment - 1 day"
+    ],
+    "sponsor": "Organon and Co",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00111709",
+    "tags": [
+      "triptan"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00111709\", \"title\": \"Study to Test a Marketed Drug in the Treatment of Menstrual Migraine (0462-071)\", \"status\": \"COMPLETED\", \"year\": 2005, \"countries\": [], \"interventions\": [\"MK0462, rizatriptan benzoate / Duration of Treatment -1 day\", \"Comparator: placebo / Duration of Treatment - 1 day\"], \"sponsor\": \"Organon and Co\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT00111709\"}"
+  },
+  {
+    "id": 32,
+    "source": "ctgov",
+    "source_id": "NCT00259649",
+    "title": "Prospective Survey of Menstrual Migraine & Prevention With Eletriptan",
+    "status": "COMPLETED",
+    "year": 2004,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "eletriptan"
+    ],
+    "sponsor": "University of Pittsburgh",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00259649",
+    "tags": [
+      "triptan"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00259649\", \"title\": \"Prospective Survey of Menstrual Migraine & Prevention With Eletriptan\", \"status\": \"COMPLETED\", \"year\": 2004, \"countries\": [\"United States\"], \"interventions\": [\"eletriptan\"], \"sponsor\": \"University of Pittsburgh\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT00259649\"}"
+  },
+  {
+    "id": 25,
+    "source": "ctgov",
+    "source_id": "NCT00475514",
+    "title": "A Controlled Trial to Investigate the Efficacy and Safety of Frovatriptan to Prevent Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2004,
+    "countries": [],
+    "interventions": [
+      "Frovatriptan 2.5mg QD",
+      "Frovatriptan 2.5 mg BID",
+      "placebo"
+    ],
+    "sponsor": "Endo USA Inc., a Keenova Therapeutics Company",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00475514",
+    "tags": [
+      "triptan"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00475514\", \"title\": \"A Controlled Trial to Investigate the Efficacy and Safety of Frovatriptan to Prevent Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2004, \"countries\": [], \"interventions\": [\"Frovatriptan 2.5mg QD\", \"Frovatriptan 2.5 mg BID\", \"placebo\"], \"sponsor\": \"Endo USA Inc., a Keenova Therapeutics Company\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT00475514\"}"
+  },
+  {
+    "id": 30,
+    "source": "ctgov",
+    "source_id": "NCT01035983",
+    "title": "Safety and Tolerability of Frovatriptan to Prevention of Menstrually Associated Migraine (MAM) Headaches",
+    "status": "COMPLETED",
+    "year": 2003,
+    "countries": [
+      "Germany",
+      "Hungary",
+      "Poland",
+      "South Africa",
+      "United Kingdom"
+    ],
+    "interventions": [
+      "Frovatriptan 2.5 mg"
+    ],
+    "sponsor": "Endo USA Inc., a Keenova Therapeutics Company",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01035983",
+    "tags": [
+      "triptan"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT01035983\", \"title\": \"Safety and Tolerability of Frovatriptan to Prevention of Menstrually Associated Migraine (MAM) Headaches\", \"status\": \"COMPLETED\", \"year\": 2003, \"countries\": [\"Germany\", \"Hungary\", \"Poland\", \"South Africa\", \"United Kingdom\"], \"interventions\": [\"Frovatriptan 2.5 mg\"], \"sponsor\": \"Endo USA Inc., a Keenova Therapeutics Company\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT01035983\"}"
+  },
+  {
+    "id": 1,
+    "source": "ctgov",
+    "source_id": "NCT00203255",
+    "title": "Clinical Study Examining Use of an Over-the-Counter Supplement for the Prevention of Menstrually-Associated Migraine Headache",
+    "status": "COMPLETED",
+    "year": 2003,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Soy Isoflavones"
+    ],
+    "sponsor": "Thomas Jefferson University",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine Headache"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00203255",
+    "tags": [],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00203255\", \"title\": \"Clinical Study Examining Use of an Over-the-Counter Supplement for the Prevention of Menstrually-Associated Migraine Headache\", \"status\": \"COMPLETED\", \"year\": 2003, \"countries\": [\"United States\"], \"interventions\": [\"Soy Isoflavones\"], \"sponsor\": \"Thomas Jefferson University\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine Headache\"], \"url\": \"https://clinicaltrials.gov/study/NCT00203255\"}"
+  },
+  {
+    "id": 31,
+    "source": "ctgov",
+    "source_id": "NCT00644033",
+    "title": "A Randomized Trial of Frovatriptan for the Intermittent Prevention of Menstrual Migraine",
+    "status": "COMPLETED",
+    "year": 2001,
+    "countries": [
+      "United States"
+    ],
+    "interventions": [
+      "Frovatriptan",
+      "Placebo"
+    ],
+    "sponsor": "Endo USA Inc., a Keenova Therapeutics Company",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Menstrually Associated Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00644033",
+    "tags": [
+      "triptan"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00644033\", \"title\": \"A Randomized Trial of Frovatriptan for the Intermittent Prevention of Menstrual Migraine\", \"status\": \"COMPLETED\", \"year\": 2001, \"countries\": [\"United States\"], \"interventions\": [\"Frovatriptan\", \"Placebo\"], \"sponsor\": \"Endo USA Inc., a Keenova Therapeutics Company\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Menstrually Associated Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT00644033\"}"
+  },
+  {
+    "id": 16,
+    "source": "ctgov",
+    "source_id": "NCT00204074",
+    "title": "Treatment of Menstrual Migraine With Sequential, Transdermal, 17-Beta-Estradiol. A Double-Blind, Randomised, Cross-Over Trial.",
+    "status": "UNKNOWN",
+    "year": 2001,
+    "countries": [
+      "Sweden"
+    ],
+    "interventions": [
+      "17-beta-estradiol (drug)"
+    ],
+    "sponsor": "University Hospital, Linkoeping",
+    "study_type": "INTERVENTIONAL",
+    "conditions": [
+      "Migraine"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT00204074",
+    "tags": [
+      "hormonal"
+    ],
+    "fetched_at": "2026-12-16T17:01:44+00:00",
+    "raw": "{\"source\": \"ctgov\", \"source_id\": \"NCT00204074\", \"title\": \"Treatment of Menstrual Migraine With Sequential, Transdermal, 17-Beta-Estradiol. A Double-Blind, Randomised, Cross-Over Trial.\", \"status\": \"UNKNOWN\", \"year\": 2001, \"countries\": [\"Sweden\"], \"interventions\": [\"17-beta-estradiol (drug)\"], \"sponsor\": \"University Hospital, Linkoeping\", \"study_type\": \"INTERVENTIONAL\", \"conditions\": [\"Migraine\"], \"url\": \"https://clinicaltrials.gov/study/NCT00204074\"}"
+  }
+]

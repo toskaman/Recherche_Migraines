@@ -1,0 +1,25 @@
+{
+  "genere_le": "2026-12-17T15:31:54+00:00",
+  "avertissement": "Document d'aide au tri. Les notes d'IA (Neon) et les chiffres datés restent à revérifier avant usage. Ce document n'est pas un avis médical.",
+  "fichiers": {
+    "brief_html": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\brief_decision.html",
+    "brief_pdf": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\brief_decision.pdf",
+    "articles_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.csv",
+    "articles_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.json",
+    "trials_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\essais.csv",
+    "trials_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\essais.json",
+    "deadlines_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\echeances.csv",
+    "deadlines_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\echeances.json",
+    "relecture_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\relecture.csv",
+    "relecture_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\relecture.json",
+    "pistes_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\pistes.csv",
+    "pistes_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\pistes.json"
+  },
+  "compteurs": {
+    "articles": 182,
+    "essais": 45,
+    "echeances": 7,
+    "relecture": 56,
+    "pistes": 9
+  }
+}

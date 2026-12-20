@@ -1,0 +1,260 @@
+[
+  {
+    "id": "fondation-avenir-li-2027",
+    "appel": "Fondation de l'Avenir — Recherche médicale appliquée 2027",
+    "jalon": "Lettre d'intention",
+    "date": "2027-01-05",
+    "heure": "17:00",
+    "source": "https://www.fondationdelavenir.org/appel-projet/appel-a-projets-recherche-medicale-appliquee-2",
+    "statut": "à faire",
+    "responsable": "À attribuer",
+    "note": "GO seulement si un établissement partenaire (CHU) est prêt avant le 4 janvier 2027 ; une association seule n'est pas éligible. Dates et heure à reconfirmer sur la page officielle.",
+    "jours_restants": 19,
+    "clos": false,
+    "etat": "ouvert",
+    "etat_libelle": "dans 19 j",
+    "rappels": [
+      {
+        "label": "J−30",
+        "date": "2026-12-06",
+        "state": "actif",
+        "state_label": "actif"
+      },
+      {
+        "label": "J−7",
+        "date": "2026-12-29",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−1",
+        "date": "2027-01-04",
+        "state": "a_venir",
+        "state_label": "à venir"
+      }
+    ],
+    "rappels_actifs": [
+      "J−30"
+    ]
+  },
+  {
+    "id": "phrc-preps-li-2027",
+    "appel": "PHRC / PHRIP / PRME / PREPS 2026-2027 (DGOS)",
+    "jalon": "Lettre d'intention",
+    "date": "2027-01-12",
+    "heure": "20:00",
+    "source": "https://sante.gouv.fr/sites/sante-gouv/files/2026-09/sfhi2620338n.pdf",
+    "statut": "à faire",
+    "responsable": "À attribuer",
+    "note": "GO seulement si un établissement de santé coordonnateur co-porte le projet ; lettre d'intention en anglais pour le PHRC-N ; priorité 2027 « santé des femmes ». Dates et heure à reconfirmer sur la page officielle.",
+    "jours_restants": 26,
+    "clos": false,
+    "etat": "ouvert",
+    "etat_libelle": "dans 26 j",
+    "rappels": [
+      {
+        "label": "J−30",
+        "date": "2026-12-13",
+        "state": "actif",
+        "state_label": "actif"
+      },
+      {
+        "label": "J−7",
+        "date": "2027-01-05",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−1",
+        "date": "2027-01-11",
+        "state": "a_venir",
+        "state_label": "à venir"
+      }
+    ],
+    "rappels_actifs": [
+      "J−30"
+    ]
+  },
+  {
+    "id": "apicil-douleur-ni-2027",
+    "appel": "Fondation APICIL — appel Douleur",
+    "jalon": "Note d'intention",
+    "date": "2027-01-15",
+    "heure": "",
+    "source": "https://fondation-apicil.org/soumettre-un-projet/",
+    "statut": "à faire",
+    "responsable": "À attribuer",
+    "note": "Porteur associatif ou équipe à but non lucratif ; les vagues suivantes sont suivies comme échéances séparées dans ce fichier. Dates et modalités à reconfirmer sur la page officielle.",
+    "jours_restants": 29,
+    "clos": false,
+    "etat": "ouvert",
+    "etat_libelle": "dans 29 j",
+    "rappels": [
+      {
+        "label": "J−30",
+        "date": "2026-12-16",
+        "state": "actif",
+        "state_label": "actif"
+      },
+      {
+        "label": "J−7",
+        "date": "2027-01-08",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−1",
+        "date": "2027-01-14",
+        "state": "a_venir",
+        "state_label": "à venir"
+      }
+    ],
+    "rappels_actifs": [
+      "J−30"
+    ]
+  },
+  {
+    "id": "apicil-douleur-vague-2027-03",
+    "appel": "Fondation APICIL — appel Douleur",
+    "jalon": "Vague du 15 mars",
+    "date": "2027-03-15",
+    "heure": "",
+    "source": "https://fondation-apicil.org/soumettre-un-projet/",
+    "statut": "à faire",
+    "responsable": "À attribuer",
+    "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle.",
+    "jours_restants": 88,
+    "clos": false,
+    "etat": "ouvert",
+    "etat_libelle": "dans 88 j",
+    "rappels": [
+      {
+        "label": "J−30",
+        "date": "2027-02-13",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−7",
+        "date": "2027-03-08",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−1",
+        "date": "2027-03-14",
+        "state": "a_venir",
+        "state_label": "à venir"
+      }
+    ],
+    "rappels_actifs": []
+  },
+  {
+    "id": "fondation-avenir-dossier-2027",
+    "appel": "Fondation de l'Avenir — Recherche médicale appliquée 2027",
+    "jalon": "Dossier complet",
+    "date": "2027-03-31",
+    "heure": "",
+    "source": "https://www.fondationdelavenir.org/appel-projet/appel-a-projets-recherche-medicale-appliquee-2",
+    "statut": "à faire",
+    "responsable": "À attribuer",
+    "note": "Dossier complet, suite de la lettre d'intention du 5 janvier 2027 ; heure à reconfirmer sur la page officielle.",
+    "jours_restants": 104,
+    "clos": false,
+    "etat": "ouvert",
+    "etat_libelle": "dans 104 j",
+    "rappels": [
+      {
+        "label": "J−30",
+        "date": "2027-03-01",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−7",
+        "date": "2027-03-24",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−1",
+        "date": "2027-03-30",
+        "state": "a_venir",
+        "state_label": "à venir"
+      }
+    ],
+    "rappels_actifs": []
+  },
+  {
+    "id": "apicil-douleur-vague-2027-06",
+    "appel": "Fondation APICIL — appel Douleur",
+    "jalon": "Vague du 15 juin",
+    "date": "2027-06-15",
+    "heure": "",
+    "source": "https://fondation-apicil.org/soumettre-un-projet/",
+    "statut": "à faire",
+    "responsable": "À attribuer",
+    "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle.",
+    "jours_restants": 180,
+    "clos": false,
+    "etat": "ouvert",
+    "etat_libelle": "dans 180 j",
+    "rappels": [
+      {
+        "label": "J−30",
+        "date": "2027-05-16",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−7",
+        "date": "2027-06-08",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−1",
+        "date": "2027-06-14",
+        "state": "a_venir",
+        "state_label": "à venir"
+      }
+    ],
+    "rappels_actifs": []
+  },
+  {
+    "id": "apicil-douleur-vague-2027-10",
+    "appel": "Fondation APICIL — appel Douleur",
+    "jalon": "Vague du 15 octobre",
+    "date": "2027-10-15",
+    "heure": "",
+    "source": "https://fondation-apicil.org/soumettre-un-projet/",
+    "statut": "à faire",
+    "responsable": "À attribuer",
+    "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle.",
+    "jours_restants": 302,
+    "clos": false,
+    "etat": "ouvert",
+    "etat_libelle": "dans 302 j",
+    "rappels": [
+      {
+        "label": "J−30",
+        "date": "2027-09-15",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−7",
+        "date": "2027-10-08",
+        "state": "a_venir",
+        "state_label": "à venir"
+      },
+      {
+        "label": "J−1",
+        "date": "2027-10-14",
+        "state": "a_venir",
+        "state_label": "à venir"
+      }
+    ],
+    "rappels_actifs": []
+  }
+]

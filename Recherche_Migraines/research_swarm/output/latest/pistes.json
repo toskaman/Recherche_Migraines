@@ -1,0 +1,380 @@
+[
+  {
+    "id": 1,
+    "piste_key": "france_trials",
+    "title": "Essais du corpus avec un site en France : 1 sur 45",
+    "detail": "Parmi les essais du corpus (migraine liée aux règles) : 1 essai(s) sur 45 incluent un site en France (2 %). À suivre : NCT03152305.",
+    "score": 8.8,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "essai",
+        "ref": "NCT03152305",
+        "id": 33,
+        "title": "Intracranial Pressure During Migraine"
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 2,
+    "piste_key": "france_watch",
+    "title": "Essais migraine actifs avec site en France (tous sujets) : 17",
+    "detail": "17 essai(s) actif(s) sur la migraine avec au moins un site en France (tous sujets, registre ClinicalTrials.gov). Piste : partenariat avec les équipes françaises de ces essais. Exemples : NCT07067112, NCT07177885, NCT07691164, NCT07877493, NCT06426316, NCT06623188.",
+    "score": 8.5,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "reference",
+        "ref": "NCT07067112"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT07177885"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT07691164"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT07877493"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT06426316"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT06623188"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT07018700"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT07018713"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT07081685"
+      },
+      {
+        "type": "reference",
+        "ref": "NCT07100496"
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 3,
+    "piste_key": "care_pathway_gap",
+    "title": "Parcours et diagnostic : 19 article(s) récent(s), 0 essai(s)",
+    "detail": "19 article(s) depuis 2022 traitent du diagnostic ou du parcours de soins ; 0 essai(s) du corpus portent sur ce thème.",
+    "score": 8.5,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "article",
+        "ref": "42492556",
+        "id": 141,
+        "title": "Tolerability, safety, and efficacy of atogepant versus topiramate in adults with migraine (TEMPLE): a randomised, head-to-head, phase 3b trial."
+      },
+      {
+        "type": "article",
+        "ref": "42210070",
+        "id": 96,
+        "title": "Clinical and social burden of migraine in Japanese males: a cross-sectional comparison with females without menstrual migraine."
+      },
+      {
+        "type": "article",
+        "ref": "42483148",
+        "id": 95,
+        "title": "Prevalence of Risk of Iron Deficiency."
+      },
+      {
+        "type": "article",
+        "ref": "41324222",
+        "id": 80,
+        "title": "Vestibular migraine. Clinical and diagnostic challenges, and emerging therapeutic approaches."
+      },
+      {
+        "type": "article",
+        "ref": "41934093",
+        "id": 51,
+        "title": "Migraine across the menopausal transition and beyond: A narrative review."
+      },
+      {
+        "type": "article",
+        "ref": "39838307",
+        "id": 154,
+        "title": "The epidemiology and unmet need of migraine in five european countries: results from the national health and wellness survey."
+      },
+      {
+        "type": "article",
+        "ref": "41225335",
+        "id": 108,
+        "title": "Short-term prevention of perimenstrual migraine with rimegepant."
+      },
+      {
+        "type": "article",
+        "ref": "40586413",
+        "id": 94,
+        "title": "Underdiagnosis and impact of menstrual migraine in real-world clinical practice: A real-world survey."
+      },
+      {
+        "type": "article",
+        "ref": "40085393",
+        "id": 74,
+        "title": "Menopause, Perimenopause, and Migraine: Understanding the Intersections and Implications for Treatment."
+      },
+      {
+        "type": "article",
+        "ref": "39979846",
+        "id": 59,
+        "title": "Migraine and stroke: correlation, coexistence, dependence - a modern perspective."
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 4,
+    "piste_key": "french_watch",
+    "title": "Veille sources françaises : 94 élément(s) unique(s)",
+    "detail": "94 élément(s) unique(s) issu(s) de 12 source(s) française(s) (Open Medic, eDOL-CephaMig, MIG-ESND, SFEMC/SFETD, HAS/ANSM, La Voix des Migraineux, EndoFrance, AFC, HAL et thèses). Répartition : AFC (Association Française des Céphalées) (9), ANSM (2), eDOL-CephaMig (Fondation Analgesia / SFEMC) (1),…",
+    "score": 8.0,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "veille_fr",
+        "ref": "ansm:https://ansm.sante.fr/informations-de-securite/curettes-pour-biopsie-endometriale-aesculap-b-braun-medical",
+        "title": "Curettes pour biopsie endométriale Aesculap – B.Braun Medical",
+        "url": "https://ansm.sante.fr/informations-de-securite/curettes-pour-biopsie-endometriale-aesculap-b-braun-medical"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "ansm:https://ansm.sante.fr/informations-de-securite/mounjaro-tirzepatide-nouvelles-mesures-contraceptives-pour-les-femmes-utilisant-des-contraceptifs-oraux",
+        "title": "Mounjaro (tirzépatide) : nouvelles mesures contraceptives pour les femmes utilisant des contraceptifs oraux",
+        "url": "https://ansm.sante.fr/informations-de-securite/mounjaro-tirzepatide-nouvelles-mesures-contraceptives-pour-les-femmes-utilisant-des-contraceptifs-oraux"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "mig_esnd:page:7424cc9830d2273c",
+        "title": "MIG-ESND — page mise à jour",
+        "url": "https://health-data-hub.fr/projets/etude-mig-esnd-parcours-de-soin-des-patients-migraineux-en-france-0"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "edol_cephamig:page:01a34358b5c663ea",
+        "title": "eDOL-CephaMig — page mise à jour",
+        "url": "https://www.fondation-analgesia.org/projets-recherche-douleur-france/suivi-douleur-chronique-edol"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "open_medic:dbe1b76a-8309-494e-bc2d-f3a3599e61c6:2026-12-17T00:15:45",
+        "title": "Open Medic : base complète sur les dépenses de médicaments interrégimes — Open Medic 2024",
+        "url": "https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes?resource_id=dbe1b76a-8309-494e-bc2d-f3a3599e61c6"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "open_medic:113a3cdc-0a7b-4607-acec-53b4cdb13349:2026-12-17T00:25:21",
+        "title": "Open Medic : base complète sur les dépenses de médicaments interrégimes — 2020 ATC5",
+        "url": "https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes?resource_id=113a3cdc-0a7b-4607-acec-53b4cdb13349"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "open_medic:c0eb2dd2-06be-4a07-b23c-f6c35844fe49:2026-12-16T11:43:49",
+        "title": "Open Medic : base complète sur les dépenses de médicaments interrégimes — Open Medic 2021",
+        "url": "https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes?resource_id=c0eb2dd2-06be-4a07-b23c-f6c35844fe49"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "open_medic:b2204046-2e68-466e-ba73-ecbdb8344e0a:2026-12-16T13:21:58",
+        "title": "Open Medic : base complète sur les dépenses de médicaments interrégimes — 2021 ATC5",
+        "url": "https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes?resource_id=b2204046-2e68-466e-ba73-ecbdb8344e0a"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "open_medic:2c146c7e-4ad8-4f3e-a99a-3c75ffec5255:2026-12-16T12:07:40",
+        "title": "Open Medic : base complète sur les dépenses de médicaments interrégimes — Open Medic 2022",
+        "url": "https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes?resource_id=2c146c7e-4ad8-4f3e-a99a-3c75ffec5255"
+      },
+      {
+        "type": "veille_fr",
+        "ref": "open_medic:b369b089-cd94-437f-bbda-99d897bb563b:2026-12-16T13:44:53",
+        "title": "Open Medic : base complète sur les dépenses de médicaments interrégimes — Open Medic 2023",
+        "url": "https://www.data.gouv.fr/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes?resource_id=b369b089-cd94-437f-bbda-99d897bb563b"
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 5,
+    "piste_key": "non_drug_gap",
+    "title": "Approches non médicamenteuses dans les essais : 2 sur 45",
+    "detail": "2 essai(s) sur 45 portent sur une approche non médicamenteuse (4 %). Exemples : NCT07023926, NCT02592681.",
+    "score": 7.6,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "essai",
+        "ref": "NCT07023926",
+        "id": 29,
+        "title": "The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually Related Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT02592681",
+        "id": 11,
+        "title": "Comparison of the Prophylactic Effect Between Acupuncture and Acupressure on Menstrual Migraine"
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 6,
+    "piste_key": "recruiting_watch",
+    "title": "Essais en cours de recrutement ou actifs : 6",
+    "detail": "NCT07916571 (NOT_YET_RECRUITING) Migraine Menopause Study ; NCT07634146 (NOT_YET_RECRUITING) Evaluation of the Migraceutics® Phase-Specific Dietary Supplement Reg… ; NCT07023926 (RECRUITING) The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually… ; NCT06641466 (RECRUITING) A Study to…",
+    "score": 7.0,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "essai",
+        "ref": "NCT07916571",
+        "id": 43,
+        "title": "Migraine Menopause Study"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07634146",
+        "id": 22,
+        "title": "Evaluation of the Migraceutics® Phase-Specific Dietary Supplement Regimen on Quality of Life, Work Productivity, and Biomarkers in Adult Migraineurs: The Migra…"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07023926",
+        "id": 29,
+        "title": "The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually Related Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT06641466",
+        "id": 8,
+        "title": "A Study to Learn About the Study Medicine Called Rimegepant in Women When Used for Intermittent Prevention of Menstrual Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT06659120",
+        "id": 27,
+        "title": "Fremanezumab for the Prevention of Menstrually-related Migraine Attacks"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT06417775",
+        "id": 24,
+        "title": "Study of Oral Ubrogepant to Assess Adverse Events and Change in Disease Activity in Adult Participants With Menstrual Migraine"
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 7,
+    "piste_key": "animal_studies",
+    "title": "Études animales dans le corpus : 1",
+    "detail": "1 article(s) portent sur des modèles animaux (rongeurs, cycle œstral, retrait hormonal). Piste : collaborations précliniques sur les mécanismes (estradiol, CGRP, progestérone). Exemples : 37237336.",
+    "score": 6.5,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "article",
+        "ref": "37237336",
+        "id": 58,
+        "title": "Estrogen modulation of cortical spreading depression."
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 8,
+    "piste_key": "top_cited_paper",
+    "title": "Article le plus cité : The International Classification of Headache Disorders, 3rd edition (beta version)",
+    "detail": "Cephalalgia (2013) — 8212 citations — https://doi.org/10.1177/0333102413485658",
+    "score": 6.0,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [
+      {
+        "type": "article",
+        "ref": "W2769724041",
+        "id": 1,
+        "title": "The International Classification of Headache Disorders, 3rd edition (beta version)"
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  },
+  {
+    "id": 9,
+    "piste_key": "publication_trend",
+    "title": "Tendance des publications (8 dernières années du corpus)",
+    "detail": "2019 : 4 ; 2020 : 8 ; 2021 : 12 ; 2022 : 8 ; 2023 : 17 ; 2024 : 11 ; 2025 : 13 ; 2026 : 18",
+    "score": 4.0,
+    "statut": "nouvelle",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 1,
+    "first_seen_run": 32,
+    "last_seen_run": 32,
+    "evidence": [],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-17T15:31:45+00:00"
+  }
+]

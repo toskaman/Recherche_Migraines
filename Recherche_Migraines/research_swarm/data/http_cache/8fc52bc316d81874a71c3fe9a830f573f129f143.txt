@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>La voix des migraineux</title>
+	<atom:link href="https://www.lavoixdesmigraineux.fr/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.lavoixdesmigraineux.fr</link>
+	<description>survivre pour vivre</description>
+	<lastBuildDate>Thu, 26 Nov 2026 15:38:05 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.lavoixdesmigraineux.fr/wp-content/uploads/2021/01/cropped-icon-32x32.png</url>
+	<title>La voix des migraineux</title>
+	<link>https://www.lavoixdesmigraineux.fr</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Pénurie de Nocertone</title>
+		<link>https://www.lavoixdesmigraineux.fr/penurie-de-nocertone-2/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 15:34:24 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20421</guid>
+
+					<description><![CDATA[La situation concernant la disponibilité du Nocertone reste préoccupante. Selon les dernières informations communiquées, le laboratoire Sanofi a cédé ses droits de production du médicament à un autre laboratoire, dans le cadre de négociations confidentielles. Cette cession aurait été actée le 15 septembre. Interrogé sur la situation, Sanofi indique désormais ne plus être en charge [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Congrès national de la SFETD à Lille</title>
+		<link>https://www.lavoixdesmigraineux.fr/congres-national-de-la-sfetd-a-lille/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 15:27:03 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20416</guid>
+
+					<description><![CDATA[La Voix des Migraineux était présente au congrès national de la Société Française d&#8217;Étude et de Traitement de la Douleur (SFETD) à Lille du 18 au 20 novembre 2026 ! Pendant ces deux journées, Sabine Debremaeker, Morgane Rivera-Vargas et Cassandre Clément, bénévoles de l&#8217;association, sont allées à la rencontre des professionnels de santé, des chercheurs [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Congrès GPACH-SUMMIT 2026 à Osaka</title>
+		<link>https://www.lavoixdesmigraineux.fr/congres-gpach-summit-2026-a-osaka/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 15:46:23 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20412</guid>
+
+					<description><![CDATA[Les 7 et 8 novembre 2026, Osaka accueillait le GPACH-Summit / HMSJ in Asia 2026, un rendez-vous international consacré aux céphalées et à la migraine. Morgane Rivera-Vargas est intervenue en visioconférence lors d&#8217;une table ronde, en clôture d&#8217;un témoignage particulièrement émouvant d&#8217;une patiente japonaise. Sa présentation, préparée en amont, s&#8217;est révélée être une véritable synthèse [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Webinaire « Migraine et Scolarité »</title>
+		<link>https://www.lavoixdesmigraineux.fr/webinaire-migraine-et-scolarite/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Wed, 11 Nov 2026 18:51:51 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20406</guid>
+
+					<description><![CDATA[La migraine de l’enfant reste encore trop méconnue. Pourtant, elle constitue la première cause d’invalidité liée aux maladies neurologiques chez les enfants et les adolescents, comme le souligne cette publication : Lire l’article. Face à cet enjeu de santé publique, l’association La Voix des Migraineux agit depuis 2022 pour faire reconnaître la migraine de l’enfant [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Prise d&#8217;anti-CGRP et grossesse</title>
+		<link>https://www.lavoixdesmigraineux.fr/prise-danti-cgrp-et-grossesse/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Sat, 07 Nov 2026 16:13:05 +0000</pubDate>
+				<category><![CDATA[Actualité secondaire]]></category>
+		<category><![CDATA[Actualités]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20393</guid>
+
+					<description><![CDATA[Une étude publiée le 12 octobre 2026 dans la revue JAMA Neurology (Flatman et al.) s&#8217;est intéressée au lien éventuel entre les traitements anti-CGRP utilisés contre la migraine et le risque de fausse couche spontanée. Les chercheurs ont analysé les données de 7 579 grossesses chez des femmes atteintes de migraine. Les résultats mettent en [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>États Généraux de la Douleur des Femmes</title>
+		<link>https://www.lavoixdesmigraineux.fr/etats-generaux-de-la-douleur-des-femmes/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Wed, 21 Oct 2026 17:15:39 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20357</guid>
+
+					<description><![CDATA[À l’occasion de la Journée de lutte contre la douleur, les résultats des États Généraux de la Douleur des Femmes ont été présentés au ministère de la Santé. Annette, bénévole, y représentait l’association, engagée depuis plusieurs mois dans cette démarche collective. Cette restitution s’appuie sur la compilation de 600 témoignages, les échanges menés lors de [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Congrès international des interventions non médicamenteuses, les 7 et 8 octobre</title>
+		<link>https://www.lavoixdesmigraineux.fr/congres-international-des-interventions-non-medicamenteuses-les-7-et-8-octobre/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Wed, 30 Sep 2026 14:08:52 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20183</guid>
+
+					<description><![CDATA[La Voix des Migraineux encourage les interventions non médicamenteuses, à condition qu'elles soient encadrées légalement, qu'il y ait des recherches scientifiques sur le sujet, qu'elles soient pratiquées par de nombreux praticiens. Un intervention non médicamenteuse doit être reproductible avec les mêmes effets par plusieurs praticiens.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Replay du Sommet Francophone de la Migraine 2026</title>
+		<link>https://www.lavoixdesmigraineux.fr/replay-du-sommet-francophone-de-la-migraine-2026/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Wed, 30 Sep 2026 13:44:47 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Acutalité principale]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20178</guid>
+
+					<description><![CDATA[Le replay du Sommet Francophone de la Migraine 2026 est disponible sur la page Youtube de l'association.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Les premiers résultats de l’enquête « Enfants, jeunes adultes et migraines » dévoilés</title>
+		<link>https://www.lavoixdesmigraineux.fr/les-premiers-resultats-de-lenquete-enfants-jeunes-adultes-et-migraines-devoiles/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Fri, 18 Sep 2026 13:44:38 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20126</guid>
+
+					<description><![CDATA[À l’occasion de la conférence de presse du Sommet francophone de la migraine, les premiers résultats de l’enquête « Enfants, jeunes adultes et migraines » ont été présentés. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Conférence de presse du Sommet de la Migraine 2026</title>
+		<link>https://www.lavoixdesmigraineux.fr/conference-de-presse-du-sommet-de-la-migraine-2026/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Tue, 15 Sep 2026 09:58:19 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20110</guid>
+
+					<description><![CDATA[Dans le cadre de la tenue du SOMMET FRANCOPHONE DE LA MIGRAINE, le 19 septembre à 16h00, la Voix des Migraineux a organisé une conférence de presse.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title> Journée de la migraine à l’Hôpital Lariboisière (75)</title>
+		<link>https://www.lavoixdesmigraineux.fr/journee-de-la-migraine-a-lhopital-lariboisiere-75/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Mon, 07 Sep 2026 12:54:00 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20082</guid>
+
+					<description><![CDATA[Nous sommes heureux de vous annoncer la tenue de la Journée de la migraine, le mercredi 9 septembre 2026, à l’Hôpital Lariboisière.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Sommet Francophone de la Migraine 2026. Save the date !</title>
+		<link>https://www.lavoixdesmigraineux.fr/sommet-francophone-de-la-migraine-2026-save-the-date/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Wed, 02 Sep 2026 17:40:07 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Acutalité principale]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19993</guid>
+
+					<description><![CDATA[À VOS AGENDAS ! Le Sommet Francophone de la Migraine 2026 aura lieu le 19 Septembre à 16H en live sur la chaîne Youtube de l&#8217;association. Pour vous connecter c&#8217;est ici : Vivre, dormir, bouger avec la migraine : entre l&#8217;expérience des patients et les données de la science.&#160; Les patients sont les premiers experts [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Enquête migraine et activité physique &#8211; CHU de Nantes</title>
+		<link>https://www.lavoixdesmigraineux.fr/enquete-migraine-et-activite-physique-chu-de-nantes/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Mon, 24 Aug 2026 18:34:19 +0000</pubDate>
+				<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=20003</guid>
+
+					<description><![CDATA[LA VOIX DES MIGRAINEUX soutient toutes les initiatives de recherche pour l’amélioration des connaissances sur la migraine et sa prise en charge. Une équipe du CHU de Nantes nous a sollicité pour participer à l’élaboration d’un questionnaire adapté réellement au migraineux, même s’il est impossible de tout prévoir. Ils ont besoin de 200 à 300 [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Résumé des 4èmes Rencontres sur les Maladies Chroniques</title>
+		<link>https://www.lavoixdesmigraineux.fr/resume-des-4emes-rencontres-sur-les-maladies-chroniques/</link>
+		
+		<dc:creator><![CDATA[Sylvie Cochet]]></dc:creator>
+		<pubDate>Thu, 23 Jul 2026 20:06:57 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19628</guid>
+
+					<description><![CDATA[Actes validés de la 4ème rencontre sur les maladies chroniques. Découvrez le document dès maintenant. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Enquête Anti-CGRP et GÉPANTS</title>
+		<link>https://www.lavoixdesmigraineux.fr/enquete-anti-cgrp-et-gepants/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Tue, 21 Jul 2026 09:50:21 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19476</guid>
+
+					<description><![CDATA[La Commission de la Transparence de la Haute Autorité de Santé (HAS) va prochainement réévaluer plusieurs traitements de la migraine : Ajovy®, Aimovig®, Emgality®, Vyepti® et Aquipta®. Pour que l&#8217;expérience des patients soit prise en compte dans cette réévaluation, nous avons besoin de votre témoignage. Les premiers dossiers doivent être remis dès la fin du [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Participation aux 4e Rencontres des Maladies Chroniques</title>
+		<link>https://www.lavoixdesmigraineux.fr/participation-aux-4e-rencontres-des-maladies-chroniques/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Tue, 30 Jun 2026 09:08:54 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19351</guid>
+
+					<description><![CDATA[Sabine Debremaeker a eu l'honneur d'intervenir lors des 4ᵉ Rencontres des Maladies Chroniques, aux côtés du Dr Demarquay, présidente de la Société Française d'Étude des Migraine et Céphalées.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Participation au #1VoiceSummit</title>
+		<link>https://www.lavoixdesmigraineux.fr/participation-au-1voicesummit/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Fri, 26 Jun 2026 17:49:41 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19337</guid>
+
+					<description><![CDATA[Pour la 12ᵉ année, le laboratoire pharmaceutique Lundbeck organisait à Copenhague le #1VoiceSummit, un rendez-vous international réunissant la communauté de défense des patients engagée pour la santé cérébrale. Pendant trois jours, des représentants d’associations du monde entier se sont retrouvés pour partager leurs expériences, échanger leurs bonnes pratiques et réfléchir ensemble aux enjeux de demain en matière de représentation et d’accompagnement des patients.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Enquête Enfants / Jeunes Adultes et Migraine</title>
+		<link>https://www.lavoixdesmigraineux.fr/enquete-enfants-jeunes-adultes-et-migraine/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Wed, 24 Jun 2026 14:01:05 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19324</guid>
+
+					<description><![CDATA[Cette enquête a pour objectif de mieux comprendre l’impact de la migraine sur la vie quotidienne des enfants, des adolescents et des jeunes adultes à travers des situations concrètes de la vie familiale, scolaire, sociale et professionnelle.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Replay &#8211; Webinaire « Les traitements de crise, entre mythe et réalité  »</title>
+		<link>https://www.lavoixdesmigraineux.fr/replay-webinaire-les-traitements-de-crise-entre-mythe-et-realite/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Fri, 05 Jun 2026 12:33:42 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Acutalité principale]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19076</guid>
+
+					<description><![CDATA[La vidéo de notre webinaire du 22 mai, avec le Dr Christian Lucas, est en ligne sur YouTube !
+
+Merci au Dr Christian Lucas d'avoir eu la gentillesse de réenregistrer ce webinaire en raison d'un problème technique 🙏
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Pfizer : Semaine Nationale de la Prévention Santé du 1er au 7 juin 2026</title>
+		<link>https://www.lavoixdesmigraineux.fr/pfizer-semaine-nationale-de-la-prevention-sante-du-1er-au-7-juin-2026/</link>
+		
+		<dc:creator><![CDATA[Julie]]></dc:creator>
+		<pubDate>Thu, 04 Jun 2026 13:07:47 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Actualité secondaire]]></category>
+		<guid isPermaLink="false">https://www.lavoixdesmigraineux.fr/?p=19066</guid>
+
+					<description><![CDATA[Céline Féron, co-conceptrice de l’application Apo-Migraine et bénévole de l’association, était présente à la semaine de la prévention organisée par le laboratoire Pfizer.]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

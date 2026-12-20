@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "reference_date": "2026-12-16",
+  "description": "Chiffres clés du benchmark des outils et bases françaises (révisés sur sources primaires le 19 décembre 2026). Chaque entrée est confrontée au benchmark, au rapport de deep research source et, quand c'est possible, à la veille française du cycle. Un motif absent ou modifié est signalé comme écart ; un chiffre présent mais daté reste à reconfirmer.",
+  "checks": [
+    {
+      "id": "compare",
+      "label": "ComPaRe (AP-HP)",
+      "figure": "> 60 000 participants ; 7 296 dans Douleurs chroniques (sept. 2025)",
+      "patterns": [
+        "60 000 participants",
+        "7 296 dans Douleurs chroniques"
+      ]
+    },
+    {
+      "id": "framig",
+      "label": "FRAMIG 3",
+      "figure": "10 532 adultes ; 11,2 % migraine stricte + 10,1 % probable ; 60 % ne se savaient pas migraineux",
+      "patterns": [
+        "10 532 adultes",
+        "11,2 % migraine stricte",
+        "10,1 % probable",
+        "60 % ne se savaient pas migraineux"
+      ]
+    },
+    {
+      "id": "e3n",
+      "label": "E3N / E4N",
+      "figure": "98 995 femmes ; étude ménopause (56 202 femmes ménopausées) : 9 543 → 11 030 migraineuses ; HR hypertension 1,29 (IC 1,24–1,35)",
+      "patterns": [
+        "98 995 femmes E3N",
+        "56 202 femmes ménopausées",
+        "9 543 migraineuses déclarées en 1993 → 11 030 en 2005",
+        "HR hypertension 1,29",
+        "IC 1,24–1,35"
+      ]
+    },
+    {
+      "id": "constances",
+      "label": "Constances",
+      "figure": "220 000 volontaires, 54 % de femmes ; CASD depuis octobre 2025",
+      "patterns": [
+        "220 000 volontaires, 54 % de femmes",
+        "CASD depuis octobre 2025"
+      ]
+    },
+    {
+      "id": "nutrinet",
+      "label": "NutriNet-Santé",
+      "figure": "> 182 000 participants ; échantillon analytique 2018 (31 770 inclus parmi 119 451 sollicités : 8 042 hommes, 23 728 femmes) : migraine 9,2 % des hommes / 25,7 % des femmes",
+      "patterns": [
+        "> 182 000 participants",
+        "échantillon analytique 2018",
+        "31 770 inclus",
+        "119 451 sollicités",
+        "9,2 % des hommes / 25,7 % des femmes"
+      ]
+    },
+    {
+      "id": "open_medic",
+      "label": "SNDS / Open Medic (Ameli)",
+      "figure": "CSV 2014-2025 ; 949 639 patients traités en 2025 (Redon et al., Rev Neurol 2026 ; recalcul direct NB_2025_atc4 : 946 027 bénéficiaires, écart 0,38 %) ; 4,1 → 4,8 millions de boîtes ; 138,1 → 66,7 M€ ; anomalies 2025 corrigées (région 10/07/2026 ; NB ATC5 classe N 18/05/2026) ; écart de 48 strates probablement lié au secret statistique (<10), sans certitude",
+      "patterns": [
+        "CSV 2014-2025",
+        "949 639 patients traités en 2025",
+        "Redon",
+        "946 027",
+        "0,38 %",
+        "48 strates",
+        "4,1 → 4,8 millions de boîtes",
+        "138,1 → 66,7 M€"
+      ],
+      "live": "open_medic_2025"
+    },
+    {
+      "id": "spf",
+      "label": "Baromètre Santé publique France",
+      "figure": "34 940 répondants ; aucun module migraine dans le questionnaire 2024",
+      "patterns": [
+        "34 940 répondants",
+        "aucun module migraine dans le questionnaire 2024"
+      ]
+    },
+    {
+      "id": "drees",
+      "label": "DREES (enquête décennale Santé)",
+      "figure": "46,8 % céphalalgiques ; migraine possible 13,3 %, stricte 5,4 % (77,3 % de femmes)",
+      "patterns": [
+        "46,8 % céphalalgiques",
+        "migraine possible 13,3 %, stricte 5,4 %",
+        "77,3 % de femmes"
+      ]
+    },
+    {
+      "id": "edol",
+      "label": "eDOL-CephaMig",
+      "figure": "> 2 700 patients eDOL en 2025 ; cohorte nichée CephaMig annoncée en 2027 (page officielle Analgesia, date de dernière modification indexée 01/09/2026) ; l'Essentiel 2025 annonçait 2026 (divergence documentée)",
+      "patterns": [
+        "2 700 patients eDOL en 2025",
+        "cohorte nichée CephaMig annoncé en 2027",
+        "pas de registre national confirmé",
+        "projet de registre national",
+        "date de dernière modification indexée 01/09/2026"
+      ],
+      "live": "edol_cephamig",
+      "reconfirm": "Vérifier la page Analgesia et la date précise de lancement (annonce 2027) ; l'Essentiel 2025 évoque un projet de registre national, pas un registre existant."
+    },
+    {
+      "id": "mig_esnd",
+      "label": "MIG-ESND (Health Data Hub)",
+      "figure": "Cohorte rétrospective SNDS des patients migraineux traités par triptan (2016-2021)",
+      "patterns": [
+        "Cohorte rétrospective SNDS des patients migraineux traités par triptan",
+        "2016-2021"
+      ],
+      "live": "mig_esnd"
+    },
+    {
+      "id": "lavoix",
+      "label": "La Voix des Migraineux",
+      "figure": "1 095 répondants en 2025 (95 % de femmes) ; 683 participants en 2022 ; 92,4 % de femmes ; 96 % d'impact important à sévère au HIT-6 (92,5 % sévère ; 3,5 % important) ; 70,7 % MIDAS sévère",
+      "patterns": [
+        "1 095 répondants, 95 % de femmes",
+        "683 participants, 92,4 % de femmes",
+        "96 % d'impact important à sévère au HIT-6",
+        "92,5 % sévère",
+        "3,5 % important",
+        "70,7 % MIDAS sévère"
+      ]
+    },
+    {
+      "id": "mylife",
+      "label": "My-LIFE (201 MG, dont 41 en France)",
+      "figure": "201 MG dans 5 pays européens (dont 41 en France) ; 85 % agenda au moins une fois ; 62 % carnet simple ; 36 % en 1re consultation ; 69 % au suivi ; ID-Migraine 63 % parmi les utilisateurs d'échelles validées",
+      "benchmark_patterns": [
+        "201 MG dans 5 pays européens, dont 41 en France",
+        "85 % demandent un agenda au moins une fois",
+        "62 % préfèrent un simple carnet",
+        "36 % utilisent l'agenda en 1re consultation",
+        "69 % au suivi",
+        "48 % des MG utilisent des échelles validées",
+        "parmi les utilisateurs d'échelles validées",
+        "63 % d'entre eux"
+      ],
+      "source_patterns": [
+        "201 MG dans 5 pays européens, dont 41 en France",
+        "85 % demandent un agenda au moins une fois",
+        "62 % préfèrent un simple carnet",
+        "36 % utilisent l'agenda en 1re consultation",
+        "69 % au suivi",
+        "48 % des MG utilisent des échelles validées",
+        "parmi les utilisateurs d'échelles validées",
+        "63 % d'entre eux"
+      ],
+      "reconfirm": "Vérifier les pourcentages My-LIFE sur l'échantillon total (201 MG) et distinguer les utilisateurs d'échelles validées."
+    },
+    {
+      "id": "verhagen",
+      "label": "Verhagen 2022",
+      "figure": "Verhagen 2022 : κ = 0,28 = agenda ICHD-3 vs modèle statistique (sMM), pas auto-déclaration vs agenda ; 83 % vs 66 % ; Se 85 %, Sp 21 %, VPP 68 %, VPN 42 % ; forme pure 0,3 % vs 7 % ; ~8 % des femmes migraineuses souffrent de migraine menstruelle pure (Burch 2020, cité par SFEMC 2022)",
+      "patterns": [
+        "83 % s'auto-déclaraient migraineuses menstruelles contre 66 %",
+        "sensibilité 85 %, spécificité 21 %, VPP 68 %, VPN 42 %",
+        "κ = 0,28.*modèle statistique.*et non l'auto-déclaration avec l'agenda",
+        "~8 % des femmes migraineuses souffrent de migraine menstruelle pure",
+        "Burch 2020, cité par SFEMC 2022"
+      ],
+      "source_patterns": [
+        "83 % s'auto-déclaraient migraineuses menstruelles contre 66 %",
+        "sensibilité 85 %, spécificité 21 %, VPP 68 %, VPN 42 %",
+        "κ = 0,28.*modèle statistique.*et non l'auto-déclaration avec l'agenda",
+        "~8 % des femmes migraineuses souffrent de migraine menstruelle pure",
+        "Burch 2020, cité par SFEMC 2022"
+      ],
+      "reconfirm": "Vérifier l'usage des valeurs du texte intégral Verhagen 2022 et la citation Burch 2020 reprise par SFEMC 2022 avant diffusion."
+    },
+    {
+      "id": "echelles",
+      "label": "Échelles ID-Migraine / MS-Q / MMAT",
+      "figure": "ID-Migraine 0,81/0,75 ; MS-Q 0,82/0,97 ; MMAT 0,94/0,74",
+      "patterns": [
+        "Sensibilité 0,81, spécificité 0,75",
+        "Sensibilité 0,82, spécificité 0,97",
+        "Sensibilité 0,94, spécificité 0,74"
+      ]
+    }
+  ]
+}

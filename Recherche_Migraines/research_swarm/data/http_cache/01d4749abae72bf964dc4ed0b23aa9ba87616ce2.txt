@@ -1,0 +1,1 @@
+{"version":"6.9","hitCount":0,"request":{"queryString":"(\"estrogen withdrawal migraine\") AND SRC:PPR","resultType":"core","cursorMark":"*","pageSize":10,"sort":"","synonym":false},"resultList":{"result":[]}}

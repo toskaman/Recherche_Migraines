@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>SFEMC</title>
+	<atom:link href="https://sfemc.fr/feed/" rel="self" type="application/rss+xml" />
+	<link>https://sfemc.fr/</link>
+	<description>Société Française D&#039;Étude des Migraines et Céphalées</description>
+	<lastBuildDate>Wed, 05 Mar 2025 11:24:31 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+	<item>
+		<title>Migraine treatment: Position paper of the French Headache Society</title>
+		<link>https://sfemc.fr/migraine-treatment-position-paper-of-the-french-headache-society/</link>
+		
+		<dc:creator><![CDATA[Isabelle Perrin]]></dc:creator>
+		<pubDate>Sat, 01 Feb 2025 08:26:00 +0000</pubDate>
+				<category><![CDATA[Migraine]]></category>
+		<guid isPermaLink="false">https://sfemc.fr/?p=1730</guid>
+
+					<description><![CDATA[<p>Migraine treatment: Position paper of the French Headache Society X. Moisset, G. Demarquay, S. de Gaalon, C. Roos, A. Donnet, P. Giraud, E. Guégan-Massardier, C. Lucas, J. Mawet, D. Valade, V. Corand, C. Gollion, N. Moreau, L. Grangeon, M. Lantéri-Minet, A. Ducros The French migraine management recommendations were published in 2021. However, in the last [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/migraine-treatment-position-paper-of-the-french-headache-society/">Migraine treatment: Position paper of the French Headache Society</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Migraine treatment: Position paper of the French Headache Society</strong><br />
+X. Moisset, G. Demarquay, S. de Gaalon, C. Roos, A. Donnet, P. Giraud, E. Guégan-Massardier, C. Lucas, J. Mawet, D. Valade, V. Corand, C. Gollion, N. Moreau, L. Grangeon, M. Lantéri-Minet, A. Ducros</p>
+<p>The French migraine management recommendations were published in 2021. However, in the last three years, new data have come to light and new drugs have been approved (eptinezumab, rimegepant and atogepant) by the European Medicines Agency that require us to take a position on their use and to update certain elements of the recommendations.<br />
+The first important message concerns the position of the French Headache Society on the use of preventive treatments (monoclonal antibodies and gepants) targeting the calcitonin gene-related peptide (CGRP) pathway. In terms of efficacy and safety, and as suggested by other national headache societies, these treatments can be offered as first-line treatment, although the scope defined by the French national health authority for possible reimbursement is limited to patients with severe migraine, at least eight headache days per month and Since the publication of the latest French recommendations for the management of migraine in adults, concerning diagnosis [1], drug treatments [2] and non-drug therapies [3], a number of important points need to be clarified. It is important to underline that the management of migraine has evolved considerably in recent years, thanks to improved knowledge of the pathophysiology of migraine. Indeed, the discovery in the 1980s of the key role played by calcitonin generelated peptide (CGRP) in the development of migraine pain led to the development of new targeted therapies [4,5]: monoclonal antibodies targeting CGRP or its receptor, and non-peptide small molecule CGRP receptor antagonists known as gepants. The main point of this article refers to the position taken by the French Headache Society on the use of the four monoclonal antibodies targeting the CGRP pathway (in alphabetical order, eptinezumab, erenumab, fremanezumab, galcanezumab) and the gepants. With the arrival of atogepant and rimegepant on the French market, these compounds must be positioned in the therapeutic armamentarium. Another very important point concerns the potential neurodevelopmental risk highlighted for topiramate, which was not clearly known when the 2021 guidelines were published and which now justifies extreme caution when using this drug in women of childbearing age.</p>
+<h5><strong>Téléchargez l&rsquo;article : </strong><a href="https://sfemc.fr/wp-content/uploads/2025/02/moisset-position-paper-revue-neurol-2024.pdf" target="_blank" rel="noopener">Migraine treatment: Position paper of the French Headache Society</a></h5>
+<p>L’article <a href="https://sfemc.fr/migraine-treatment-position-paper-of-the-french-headache-society/">Migraine treatment: Position paper of the French Headache Society</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Algie vasculaire de la face (AVF)</title>
+		<link>https://sfemc.fr/algie-vasculaire-de-la-face-avf/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Fri, 10 Nov 2017 14:40:12 +0000</pubDate>
+				<category><![CDATA[Algie vasculaire de la face (AVF)]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/algie-vasculaire-de-la-face-avf/</guid>
+
+					<description><![CDATA[<p>On estime la prévalence (nombre de personnes souffrant d’une maladie sur une année) à 0.1%, avec un pic à l’âge de 30 ans, 3 fois plus fréquent chez les hommes Chez 70 à 90% des patients il est retrouvé un tabagisme important L’AVF est définie selon les critères diagnostiques de l’International Headache Society (ICHD3). Elle [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/algie-vasculaire-de-la-face-avf/">Algie vasculaire de la face (AVF)</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>On estime la prévalence (nombre de personnes souffrant d’une maladie sur une année) à 0.1%, avec un pic à l’âge de 30 ans, 3 fois plus fréquent chez les hommes</p>
+<p>Chez 70 à 90% des patients il est retrouvé un tabagisme important</p>
+<p>L’AVF est définie selon les critères diagnostiques de l’International Headache Society (ICHD3). Elle se caractérise par des crises de douleurs sévères voire atroces comparées parfois à un arrachement ou de pieu dans l’oeil d’un seul côté du visage, en général autour de l’œil et de la tempe, mais parfois aussi dans les dents, l’oreille et le cou.</p>
+<p>Les douleurs sont souvent accompagnées de larmoiement, de congestion ou d’écoulement du nez, d’une fermeture de la paupière, et d’une rougeur de l’œil, du côté de la douleur. Les patients ont tendance à être agités et irritables durant les crises, même envers les personnes qui essaient de les aider.</p>
+<p>Les crises durent de 15 minutes à 3 heures, en général d’une demi-heure à ¾ h sans traitement. Elles surviennent 1 fois tous les 2 jours à 8 fois par jour, parfois à heures fixes, souvent la nuit (et elles réveillent alors le patient).</p>
+<p>L’alcool et l’altitude peuvent être un déclencheur lors des périodes de crises.</p>
+<p>Le plus souvent, dans environ 85% des cas, les crises viennent par périodes, ou cycles, de quelques semaines ne dépassant pas un an. Ces périodes surviennent chez un même patient au cours d’une même saison (surtout printemps et/ou automne) et recommencent ainsi tous les ans. Il s’agit d’une forme épisodique.</p>
+<p>Plus rarement, l’AVF est ou devient chronique, sans périodes de rémission ou avec des rémissions de moins de un mois  sur au moins une année.</p>
+<p>L’article <a href="https://sfemc.fr/algie-vasculaire-de-la-face-avf/">Algie vasculaire de la face (AVF)</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Existe-t-il des facteurs favorisants l’algie vasculaire de la face ?</title>
+		<link>https://sfemc.fr/facteurs-favorisants-algie-vasculaire-de-la-face/</link>
+		
+		<dc:creator><![CDATA[Isabelle Perrin]]></dc:creator>
+		<pubDate>Thu, 08 Sep 2022 09:53:22 +0000</pubDate>
+				<category><![CDATA[Algie vasculaire de la face (AVF)]]></category>
+		<guid isPermaLink="false">https://sfemc.fr/?p=934</guid>
+
+					<description><![CDATA[<p>Chez les patients souffrant d’AVF épisodiques, on retrouve parfois les variations climatiques et/ou atmosphériques à l’origine du début de la période. Les périodes fécondes arrivent relativement fréquemment aux solstices d’hiver ou d’été. Parmi les autres facteurs les évènements émotionnellement intenses, le manque de sommeil, l’anxiété et le surmenage peuvent être à l’origine d’une nouvelle période. [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/facteurs-favorisants-algie-vasculaire-de-la-face/">Existe-t-il des facteurs favorisants l’algie vasculaire de la face ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Chez les patients souffrant d’AVF épisodiques, on retrouve parfois les variations climatiques et/ou atmosphériques à l’origine du début de la période. Les périodes fécondes arrivent relativement fréquemment aux solstices d’hiver ou d’été.</p>
+<p>Parmi les autres facteurs les évènements émotionnellement intenses, le manque de sommeil, l’anxiété et le surmenage peuvent être à l’origine d’une nouvelle période.</p>
+<p>L’alcool est un « déclencheur » connu de crise et il est demandé au patient souffrant d’AVF de ne pas consommer d’alcool.</p>
+<p>L’article <a href="https://sfemc.fr/facteurs-favorisants-algie-vasculaire-de-la-face/">Existe-t-il des facteurs favorisants l’algie vasculaire de la face ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Migraine AINS et COVID-19 aucun risque</title>
+		<link>https://sfemc.fr/migraine-ains-et-covid-19-aucun-risque/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Tue, 25 Jan 2022 14:40:12 +0000</pubDate>
+				<category><![CDATA[Migraine]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/migraine-ains-et-covid-19-aucun-risque/</guid>
+
+					<description><![CDATA[<p>« Au début de la pandémie, la SFEMC avait déconseillé l’usage d’AINS pour traiter les crises de migraine par crainte d’une potentielle aggravation de l’infection à COVID-19 par ces traitements. De très larges études ont depuis montré que la prise d’AINS durant une infection par COVID-19 n’aggravait pas cette dernière. Alors que la pandémie se [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/migraine-ains-et-covid-19-aucun-risque/">Migraine AINS et COVID-19 aucun risque</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>« Au début de la pandémie, la SFEMC avait déconseillé l’usage d’AINS pour traiter les crises de migraine par crainte d’une potentielle aggravation de l’infection à COVID-19 par ces traitements. De très larges études ont depuis montré que la prise d’AINS durant une infection par COVID-19 n’aggravait pas cette dernière. Alors que la pandémie se poursuit, les recommandations de la SFEMC pour le traitement de la crise de migraine sont donc d’utiliser un AINS et/ou un triptan chez tous les patients éligibles. »</p>
+<p>Référence :</p>
+<p>Drake TM et al. NSAID use and outcomes of covid-19 in the ISARIC clinical characterisation protocol UK cohort : a mtched prospective cohort study. Lancet Rheumatol 2021;3: e498-506.<br />
+Park J, Lee SH, You SC, Kim J, Yang K. NSAID agent use may not be associated with mortality of coronavirus disease 19. Scientific reports 2021;11: 5087.<br />
+Wong AYS et al. Use of NSAID and risk of death from COVID 19 : an open safety cohort analysis based on 2 cohorts. Ann Rheum Dis 2021;80: 943-951.<br />
+Moore N, Bosco Levy P, Thurin N, Blin P, PerroteauC. NSAID and covid 19 : a systematic review and metaanalysis. Drug Saf 2021 sept 44 (9): 929-938.<br />
+Lund LC et al. Adverse outcomes and mortality in users of NSAID who tested positive for SARS-Cov-2: A Danish nationwide cohort study. Plos Medicine sept2020: 1-16</p>
+<p>L’article <a href="https://sfemc.fr/migraine-ains-et-covid-19-aucun-risque/">Migraine AINS et COVID-19 aucun risque</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Céphalées aux urgences</title>
+		<link>https://sfemc.fr/cephalees-aux-urgences/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Mon, 08 Oct 2018 13:40:17 +0000</pubDate>
+				<category><![CDATA[Céphalées aux urgences]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/cephalees-aux-urgences/</guid>
+
+					<description><![CDATA[<p>Sur 100 personnes qui consultent aux urgences, 2 viennent pour une céphalée. En effet, sur une période de 3 mois, 15% de la population générale présente au moins une céphalée intense. La très grande majorité des patients admis aux urgences pour une céphalée va pouvoir regagner son domicile avec un diagnostic de céphalée primaire, bénigne. [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/cephalees-aux-urgences/">Céphalées aux urgences</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Sur 100 personnes qui consultent aux urgences, 2 viennent pour une céphalée.<br />
+En effet, sur une période de 3 mois, 15% de la population générale présente au moins une céphalée intense.<br />
+La très grande majorité des patients admis aux urgences pour une céphalée va pouvoir regagner son domicile avec un diagnostic de céphalée primaire, bénigne.</p>
+<p>L’objectif du médecin des urgences est de ne pas passer à côté d’une céphalée secondaire révélatrice d’une cause grave. Ainsi, les céphalées récentes inhabituelles de début brutal ou rapidement croissantes doivent être considérées comme des céphalées secondaires jusqu’à preuve du contraire et justifient la réalisation d’examens complémentaires en urgence. En revanche, les crises de migraine peuvent être diagnostiquées simplement par l’interrogatoire, grâce aux critères de la classification internationale des céphalées (ICHD-3).</p>
+<p>La SFEMC a publié en 2016 des recommandations pour la prise en charge des céphalées en urgence. Ce texte rappelle les éléments clés de l’interrogatoire et de l’examen physique, propose une conduite à tenir diagnostique ainsi qu’un traitement pour les céphalées primaires les plus fréquentes.</p>
+<p>Référence : Moisset X, Mawet J, Guegan-Massardier E, Bozzolo E, Gilard V, Tollard E, et al. French Guidelines For the Emergency Management of Headaches. Rev. Neurol. (Paris) 2016; 172: 350–360.</p>
+<p>L’article <a href="https://sfemc.fr/cephalees-aux-urgences/">Céphalées aux urgences</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>La névralgie du trijumeau</title>
+		<link>https://sfemc.fr/la-nevralgie-du-trijumeau/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Mon, 08 Oct 2018 13:40:17 +0000</pubDate>
+				<category><![CDATA[Névralgie du trijumeau]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/la-nevralgie-du-trijumeau/</guid>
+
+					<description><![CDATA[<p>La Névralgie du nerf Trijumeau (NT) est une affection peu fréquente dont les signes sont très typiques et évocateurs. Le diagnostic clinique est dans la majorité des cas aisé. Des recommandations françaises pour le diagnostic et le traitement de la NT sont disponibles depuis 2017 en langue anglaise et 2018 en langue française. Elles représentent [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/la-nevralgie-du-trijumeau/">La névralgie du trijumeau</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>La Névralgie du nerf Trijumeau (NT) est une affection peu fréquente dont les signes sont très typiques et évocateurs. Le diagnostic clinique est dans la majorité des cas aisé.</p>
+<p>Des recommandations françaises pour le diagnostic et le traitement de la NT sont disponibles depuis 2017 en langue anglaise et 2018 en langue française. Elles représentent une synthèse des connaissances qui rappelle les critères diagnostiques, les examens requis, les diagnostics différentiels et les ressources thérapeutiques médicales et chirurgicales.</p>
+<p>La classification internationale (ICHD- 3) des céphalées sépare les formes classiques, avec ou sans douleur de fond, des névralgies faciales secondaires en lien avec la sclérose en plaques, des lésions cérébrales ou d’autres causes comme une infection (par exemple zona). Cette classification permet de mieux connaitre les signes et de rechercher d’éventuelles causes à cette affection.</p>
+<p><strong>EPIDEMIOLOGIE</strong><br />
+La névralgie du trijumeau (NT) est la plus répandue des névralgies touchant les nerfs de la face. La forme classique touche principalement le sujet au-delà de l’âge de 50 ans et majoritairement au-delà de 70 ans. La survenue d’une névralgie du trijumeau à des âges plus jeunes est possible mais toujours suspecte d’être de nature secondaire. La répartition selon les sexes fait état d’une discrète surreprésentation féminine.</p>
+<p><strong>LA NEVRALGIE DU TRIJUMEAU (NT), QUELS SONT LES SIGNES ?</strong><br />
+La NT est d’abord suspectée à l’interrogatoire qui permet d’évoquer le diagnostic. Si les signes cliniques ne sont pas bien détaillés, des erreurs diagnostiques sont possibles notamment avec d’autres formes plus fréquentes de douleurs de la face ou avec d’autres névralgies. La forme classique est la plus caractéristique et comprend des douleurs paroxystiques. Une autre forme comporte une douleur résiduelle entre les accès de douleur.</p>
+<p>La douleur est le signe cardinal de la maladie. Elle est décrite comme une décharge électrique qui se manifeste par brèves salves non prévisibles. Les salves douloureuses comportent plusieurs pics brefs de douleur intense, dont la durée peut atteindre plus d’une minute. Une période réfractaire (sans crise) peut séparer les accès, qui se répètent plusieurs fois par jour. L’intensité est extrême et imprévisible. Des mimiques faciales avec crispation sont possibles ce qui constitue le classique « tic douloureux de la face » décrit par Trousseau. Souvent, l’attouchement ou le contact d’une zone cutanée ou muqueuse (notamment dans la bouche) peut provoquer la survenue d’un accès de douleur. Ainsi les douleurs peuvent être déclenchées par le fait de manger, de boire, se brosser les dents et/ou se toucher le visage. Le siège de la douleur est fixe, toujours sur le même territoire d’une branche du nerf trijumeau. Il s’agit principalement du territoire cutané du nerf maxillaire, touchant la région sous orbitaire, l’aile du nez, le maxillaire ou la joue (dans 30-35% des cas). Le nerf mandibulaire ou l’association des deux nerfs maxillaire et mandibulaire sont ensuite, par ordre de fréquence, les plus fréquemment concernés. Exceptionnellement, les trois branches peuvent être le siège de la douleur. La participation de la branche ophtalmique est beaucoup plus rare.</p>
+<p>L’examen neurologique est normal durant ou au décours des accès. La palpation de la zone gâchette peut toutefois, lors de cet examen, déclencher une salve douloureuse, notamment durant la période d’activité de la maladie.</p>
+<p><strong>Y A-T-IL UNE PLACE POUR DES EXAMENS COMPLEMENTAIRES ?</strong><br />
+Les examens d’imagerie sont toujours nécessaires pour identifier une cause de névralgie du trijumeau, a fortiori si certains signes font suspecter une névralgie symptomatique : hypoesthésie ou anesthésie intercritique ou si elle débute avant 50 ans. Il faut systématiquement évoquer la d’une cause et seule l’imagerie peut exclure cette cause.</p>
+<p>L’examen de référence est l’IRM cérébrale avec injection de produit de contraste, qui a pour objectif de rechercher une cause lésionnelle (tumeur, plaque de sclérose en plaques…) ou de dépister un conflit entre une artère et le nerf lui-même. Dans la forme classique, ce conflit/contact est fréquemment observé et son intensité est caractérisée.</p>
+<p>Aucun autre examen ne s’avère utile en cas de névralgie du trijumeau pour aider au diagnostic ou à la prise en charge.</p>
+<p><strong>QUEL EST LE TRAITEMENT ?</strong><br />
+La prise en charge et le traitement dépendent de la cause de la névralgie, même si un traitement pour calmer la douleur sera toujours nécessaire. Aussi, nous détaillerons simplement le cas de la névralgie classique du trijumeau.</p>
+<p><em><strong>Le traitement médicamenteux</strong></em></p>
+<p>La carbamazepine et l’oxcarbazépine sont les traitements recommandés en première intention. Ils présentent un niveau de preuve élevé. Plus de 90% des patients répondent à ce traitement. Cependant, la tolérance de ce traitement est variable (au moins 10% d’arrêt du fait d’effet indésirables). Il s’agit de vertiges, nausées voire de problèmes cutanés plus ou moins sévères. Ce traitement doit être débuté lentement avec une ascension de dose progressive. Il faut également faire attention aux interactions avec d’autres médicaments. Une surveillance biologique par prise de sang régulières est nécessaire lors de l’initiation du traitement. En cas d’échec, d’intolérance ou d’inefficacité, d’autres traitements de la famille des anti-épileptiques peuvent être utilisés, toutefois ces traitements ont des niveaux de preuve plus limités et n’ont pas d’autorisation de mise sur le marché spécifique pour la NT. Les recommandations françaises aident le clinicien et peuvent permettre de guider un choix de traitement en cas de situation non contrôlée par le traitement de référence. Le choix sera aussi en fonction du ratio bénéfice risque propre à chaque molécule et en fonction des pathologies ou traitements associés.</p>
+<p>En cas de névralgie secondaire, il faut en plus du traitement antalgique, traiter la cause de la névralgie.</p>
+<p><strong><em>Le traitement neurochirurgical</em></strong></p>
+<p>Le traitement neurochirurgical est un traitement possible en cas d’échec, d’échappement ou d’intolérance au traitement médicamenteux dans la névralgie du trijumeau classique. Ce traitement dépend de la présence ou non d’un conflit vasculo nerveux et de l’âge d’apparition des signes. Il comporte plusieurs techniques principales. Il s’effectue soit par abord direct du nerf, soit par des techniques percutanées (à travers la peau). Pour chacune de ces méthodes, des avantages et des inconvénients sont présents et le choix de l’une ou l’autre est guidé par le praticien, en fonction de contraintes individuelles et des contre-indications propres à chacun. Leur mise en œuvre se fait en concertation, avec présentation des avantages des techniques et de leurs risques, lors de la consultation avec le chirurgien.</p>
+<p>La décompression micro-vasculaire par abord chirurgicale directe du nerf trijumeau est la technique d’approche directe qui est possible en cas de conflit entre le nerf et un vaisseau qui vient en contact avec celui-ci. La recherche et la découverte du conflit vasculo-nerveux entre le nerf trijumeau et certaines veines ou artères grâce à l’IRM cérébrale de qualité est à la base de cette technique. Elle justifie donc une imagerie IRM cérébrale de qualité. Le taux de réussite de cette méthode est  d’environ 90%. La récidive est cependant possible, mais rare. Des complications post opératoires sont possibles et le geste reste une chirurgie spécialisée avec anesthésie générale.</p>
+<p>Les techniques percutanées sont une autre option qui s’avèrent nettement moins invasives puisqu’ elles ne nécessitent pas d’abord direct du nerf (donc pas d’ouverture du crâne) mais avec un taux d’efficacité pouvant être moins important.</p>
+<p>– La radiochirurgie (Gamma-knife ou Novalis) ne nécessite pas d’anesthésie générale. Elle consiste à irradier le nerf au travers du crâne et reste possible au grand âge. Le résultat est différé d’au moins un mois et le risque potentiel de complication tardive lié au rayonnement reste une limite.</p>
+<p>– La thermocoagulation du nerf trijumeau consiste à chauffer le nerf après repérage et créer une lésion plus ou moins réversible des fibres du trijumeau. La méthode est possible en théorie quel que soit l’âge du candidat et ses maladies. Les risques principaux sont constitués par la présence d’anesthésie douloureuse possible dans le territoire lésé, d’une anesthésie cornéenne ou de dysesthésie (picotement désagréable) de la branche de division du nerf concerné.</p>
+<p>– la compression du nerf par ballonnet est également une possibilité qui est en théorie réversible.</p>
+<p><strong><em>Quel choix en pratique ?</em></strong></p>
+<p>Le consensus propose l’essai du traitement médicamenteux par la carbamazepine ou l’oxcarbazépine en première intention, mais fait discuter rapidement, devant un échec ou une intolérance, les autres options de traitement médicamenteux, voire neurochirurgicales. Votre médecin connaît ces médicaments et techniques. Il est à même de vous proposer celle correspondant le mieux à votre profil et de vous orienter vers un neurochirurgien.</p>
+<p><strong>CRITÈRES DIAGNOSTIQUES DE LA CLASSIFICATION INTERNATIONAL DES CÉPHALÉES (ICHD- III) DE LA NÉVRALGIE DU NERF TRIJUMEAU</strong></p>
+<p>A- Paroxysmes récurrents de douleur faciale unilatérale dans les distributions d’une ou plusieurs divisions du nerf trijumeau, sans diffusion au-delà et répondant aux critères B et C</p>
+<p>B- La douleur a toutes les caractéristiques suivantes :</p>
+<p style="padding-left: 40px;">1- elle dure entre une fraction de seconde et 2 minutes<br />
+2- son intensité est sévère<br />
+3- tonalité de chocs électriques, élancement, coups de poignard ou piqûre</p>
+<p>C- Déclenchée par des stimuli normalement non douloureux dans le territoire du trijumeau affecté</p>
+<p>D- N’est pas mieux expliquée par un autre diagnostic de l’ICHD-3.</p>
+<p>L’article <a href="https://sfemc.fr/la-nevralgie-du-trijumeau/">La névralgie du trijumeau</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Quelle est la définition de la migraine chronique ?</title>
+		<link>https://sfemc.fr/definition-de-la-migraine-chronique/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Fri, 10 Nov 2017 14:40:17 +0000</pubDate>
+				<category><![CDATA[Céphalée chronique quotidienne]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/quelle-est-la-definition-de-la-migraine-chronique/</guid>
+
+					<description><![CDATA[<p>C’est une céphalée chronique quotidienne primaire, qui se définit par la survenue depuis plus de 3 mois d’une céphalée plus de 15 jours par mois avec au moins de 8 jours de migraines. Elle peut être d’emblée diagnostiquée quand le migraineux ne présente pas d’abus médicamenteux. Elle peut être également diagnostiquée à posteriori quand elle [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/definition-de-la-migraine-chronique/">Quelle est la définition de la migraine chronique ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>C’est une céphalée chronique quotidienne primaire, qui se définit par la survenue depuis plus de 3 mois d’une céphalée plus de 15 jours par mois avec au moins de 8 jours de migraines.</p>
+<p>Elle peut être d’emblée diagnostiquée quand le migraineux ne présente pas d’abus médicamenteux.</p>
+<p>Elle peut être également diagnostiquée à posteriori quand elle est associée à un abus médicamenteux, lorsque le sevrage médicamenteux n’a pas permis de revenir à une migraine épisodique.</p>
+<p>L’article <a href="https://sfemc.fr/definition-de-la-migraine-chronique/">Quelle est la définition de la migraine chronique ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Est-ce que l&#8217;AVF est une migraine ?</title>
+		<link>https://sfemc.fr/est-ce-que-l-avf-est-une-migraine/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Fri, 10 Nov 2017 14:40:17 +0000</pubDate>
+				<category><![CDATA[Algie vasculaire de la face (AVF)]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/est-ce-que-lavf-est-une-migraine/</guid>
+
+					<description><![CDATA[<p>Non. Même s’il existe des points communs, il s’agit de deux maladies différentes, qui se traitent différemment. Les migraines atteignent plus souvent les femmes, alors que l’AVF atteint 3 hommes pour une femme. Un quart des AVF débutent avant l’âge de 18 ans. Les crises d’AVF durent moins de 3h, alors que les migraines durent [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/est-ce-que-l-avf-est-une-migraine/">Est-ce que l&rsquo;AVF est une migraine ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Non.</p>
+<p>Même s’il existe des points communs, il s’agit de deux maladies différentes, qui se traitent différemment. Les migraines atteignent plus souvent les femmes, alors que l’AVF atteint 3 hommes pour une femme. Un quart des AVF débutent avant l’âge de 18 ans. Les crises d’AVF durent moins de 3h, alors que les migraines durent plus de 4h. Votre médecin va différencier les deux types de crises grâce à votre interrogatoire lui permettant d’identifier les critères de l’algie vasculaire de la face. Néanmoins, il existe des cas exceptionnels où les patients peuvent avoir migraine et AVF. Par ailleurs, des femmes migraineuses peuvent évoluer vers des AVF notamment aux alentours de la ménopause. En 2022 a été trouvé pour la 1ère fois 4 gènes de prédisposition à l’AVF dont un sur le chromosome 6 qui expose à une prédisposition à la migraine et à l’AVF. Ceci pourrait expliquer les formes de passage d’une pathologie à l’autre.</p>
+<p>L’article <a href="https://sfemc.fr/est-ce-que-l-avf-est-une-migraine/">Est-ce que l&rsquo;AVF est une migraine ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Est ce que l&#8217;AVF est une maladie héréditaire que je peux transmettre à mes enfants ?</title>
+		<link>https://sfemc.fr/est-ce-que-l-avf-est-une-maladie-hereditaire-que-je-peux-transmettre-a-mes-enfants/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Fri, 10 Nov 2017 14:40:17 +0000</pubDate>
+				<category><![CDATA[Algie vasculaire de la face (AVF)]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/est-ce-que-lavf-est-une-maladie-hereditaire-que-je-peux-transmettre-a-mes-enfants/</guid>
+
+					<description><![CDATA[<p>L’AVF n’est pas considérée comme une maladie héréditaire, même si des facteurs génétiques complexes contribuent probablement à la survenue de la maladie. En 2022 a été trouvé pour la 1ère fois 4 gènes de prédisposition à l’AVF. Le plus souvent, le patient est le seul atteint de sa famille, et ses enfants n’ont (ou n’auront) [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/est-ce-que-l-avf-est-une-maladie-hereditaire-que-je-peux-transmettre-a-mes-enfants/">Est ce que l&rsquo;AVF est une maladie héréditaire que je peux transmettre à mes enfants ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>L’AVF n’est pas considérée comme une maladie héréditaire, même si des facteurs génétiques complexes contribuent probablement à la survenue de la maladie. En 2022 a été trouvé pour la 1ère fois 4 gènes de prédisposition à l’AVF.</p>
+<p>Le plus souvent, le patient est le seul atteint de sa famille, et ses enfants n’ont (ou n’auront) pas d’AVF.</p>
+<p>Près de 10% sont des cas familiaux.</p>
+<p>L’article <a href="https://sfemc.fr/est-ce-que-l-avf-est-une-maladie-hereditaire-que-je-peux-transmettre-a-mes-enfants/">Est ce que l&rsquo;AVF est une maladie héréditaire que je peux transmettre à mes enfants ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Dois-je passer des examens radiologiques (scanner, IRM) si j&#8217;ai une AVF ?</title>
+		<link>https://sfemc.fr/dois-je-passer-des-examens-radiologiques-scanner-irm-si-jai-une-avf/</link>
+		
+		<dc:creator><![CDATA[Studio ANAMORPHIK]]></dc:creator>
+		<pubDate>Fri, 10 Nov 2017 14:40:17 +0000</pubDate>
+				<category><![CDATA[Algie vasculaire de la face (AVF)]]></category>
+		<guid isPermaLink="false">https://dev.sfemc.fr/dois-je-passer-des-examens-radiologiques-scannerirm-si-jai-une-avf/</guid>
+
+					<description><![CDATA[<p>L’AVF est une maladie “primaire” du cerveau. Les crises proviennent d’une activation anormale de certains neurones, sans lésion visible sur les scanners ou les IRM. Cependant certaines AVF peuvent être associées à des anomalies découvertes sur l’IRM, raison pour laquelle cet examen est requis lors de la première consultation quand le diagnostic est suspecté ou [&#8230;]</p>
+<p>L’article <a href="https://sfemc.fr/dois-je-passer-des-examens-radiologiques-scanner-irm-si-jai-une-avf/">Dois-je passer des examens radiologiques (scanner, IRM) si j&rsquo;ai une AVF ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>L’AVF est une maladie “primaire” du cerveau. Les crises proviennent d’une activation anormale de certains neurones, sans lésion visible sur les scanners ou les IRM.</p>
+<p>Cependant certaines AVF peuvent être associées à des anomalies découvertes sur l’IRM, raison pour laquelle cet examen est requis lors de la première consultation quand le diagnostic est suspecté ou lorsqu’ il existe dans le suivi certaines atypies.</p>
+<p>L’article <a href="https://sfemc.fr/dois-je-passer-des-examens-radiologiques-scanner-irm-si-jai-une-avf/">Dois-je passer des examens radiologiques (scanner, IRM) si j&rsquo;ai une AVF ?</a> est apparu en premier sur <a href="https://sfemc.fr">SFEMC</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

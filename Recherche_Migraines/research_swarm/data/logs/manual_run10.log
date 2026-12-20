@@ -1,0 +1,29 @@
+[2026-12-16 22:15:12] Début de l'agent 'scout'
+[2026-12-16 22:15:12] Fin de l'agent 'scout' en 0.2s — ok=True — {"recus": 194, "filtrés_hors_sujet": 107, "nouveaux_articles": 0, "nouveaux_essais": 0, "essais_france_tous_sujets": 17, "requetes_neon": 0, "erreurs": [], "papers": 89, "trials": 43, "pmc_papers": 18, "france_trials": 1, "recruiting_trials": 6}
+[2026-12-16 22:15:12] Début de l'agent 'reader'
+[2026-12-16 22:15:12] Fin de l'agent 'reader' en 0.0s — ok=True — {"articles_analyses": 89, "articles_mis_a_jour": 0, "essais_analyses": 43, "essais_mis_a_jour": 0}
+[2026-12-16 22:15:12] Début de l'agent 'discover'
+[2026-12-16 22:15:12] Fin de l'agent 'discover' en 0.0s — ok=True — {"decouvertes": 8, "articles": 89, "essais": 43, "essais_france": 1, "essais_recrutement": 6, "etudes_animales": 1, "essais_france_tous_sujets": 17}
+[2026-12-16 22:15:12] Début de l'agent 'verify'
+[2026-12-16 22:16:21] Fin de l'agent 'verify' en 68.3s — ok=True — {"affirmations": {"confirme": 9}, "liens": {"ok": 121, "protege": 26, "erreur reseau": 10}, "total_liens": 157, "liens_casses": []}
+[2026-12-16 22:16:21] Début de l'agent 'test'
+[2026-12-16 22:16:22] Fin de l'agent 'test' en 1.5s — ok=True — {"tests": "ok", "code": 0, "message": "52 tests — OK", "problemes_donnees": 0}
+[2026-12-16 22:16:22] Début de l'agent 'neon'
+[2026-12-16 22:17:34] Fin de l'agent 'neon' en 72.0s — ok=True — {"statut": "ok", "modele": "Neon", "thinking": "Élevé", "secondes": 72.0, "octets_reponse": 11137, "fichier_reponse": "output/neon/analyse_20261216-221622.md", "fichier_prompt": "output/neon/mega_prompt_20261216-221622.md", "requetes_proposees": 5, "requetes_ignorees": 0}
+[2026-12-16 22:17:34] Début de l'agent 'synthesize'
+[2026-12-16 22:17:34] Fin de l'agent 'synthesize' en 0.0s — ok=True — {"rapport": "G:\\Recherche_Migraines\\RAPPORT_ESSAIM.md", "octets": 24263, "resume_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\run_summary.json"}
+[2026-12-16 22:17:34] Début de l'agent 'critic'
+[2026-12-16 22:17:34] Fin de l'agent 'critic' en 0.0s — ok=True — {"problemes": 0, "octets_rapport": 24263}
+[2026-12-16 22:17:34] Cycle terminé (run 10, statut ok, 142.1s)
+
+=== RÉSULTAT ===
+Statut : ok
+Rapport : G:\Recherche_Migraines\RAPPORT_ESSAIM.md
+- scout: ok=True {"recus": 194, "filtrés_hors_sujet": 107, "nouveaux_articles": 0, "nouveaux_essais": 0, "essais_france_tous_sujets": 17, "requetes_neon": 0, "erreurs": [], "papers": 89, "trials": 43, "pmc_papers": 18, "france_trials": 1, "recruiting_trials
+- reader: ok=True {"articles_analyses": 89, "articles_mis_a_jour": 0, "essais_analyses": 43, "essais_mis_a_jour": 0}
+- discover: ok=True {"decouvertes": 8, "articles": 89, "essais": 43, "essais_france": 1, "essais_recrutement": 6, "etudes_animales": 1, "essais_france_tous_sujets": 17}
+- verify: ok=True {"affirmations": {"confirme": 9}, "liens": {"ok": 121, "protege": 26, "erreur reseau": 10}, "total_liens": 157, "liens_casses": []}
+- test: ok=True {"tests": "ok", "code": 0, "message": "52 tests — OK", "problemes_donnees": 0}
+- neon: ok=True {"statut": "ok", "modele": "Neon", "thinking": "Élevé", "secondes": 72.0, "octets_reponse": 11137, "fichier_reponse": "output/neon/analyse_20261216-221622.md", "fichier_prompt": "output/neon/mega_prompt_20261216-221622.md", "requetes_propos
+- synthesize: ok=True {"rapport": "G:\\Recherche_Migraines\\RAPPORT_ESSAIM.md", "octets": 24263, "resume_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\run_summary.json"}
+- critic: ok=True {"problemes": 0, "octets_rapport": 24263}

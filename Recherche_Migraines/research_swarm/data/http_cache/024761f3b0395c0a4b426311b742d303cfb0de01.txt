@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+ <channel>
+  <title>Informations de sécurité - Ansm.sante.fr</title>
+  <link>https://ansm.sante.fr/informations-de-securite/</link>
+  <description>Informations de sécurité du jour de l'ANSM</description>
+  <item>
+   <title>Médicaments à base d’acide tranexamique injectable (Exacyl et ses génériques) : effets indésirables graves, y compris mortels, dus à une administration intrathécale accidentelle (erreur de voie d’administration)</title>
+   <description>Information destinée aux anesthésistes et pharmaciens hospitaliers - Publié le 12/01/2026 - Mis à jour le 17/12/2026</description>
+   <link>https://ansm.sante.fr/informations-de-securite/medicaments-a-base-dacide-tranexamique-injectable-exacyl-et-ses-generiques-effets-indesirables-graves-y-compris-mortels-dus-a-une-administration-intrathecale-accidentelle-erreur-de-voie-dadministration</link>
+   <guid>https://ansm.sante.fr/informations-de-securite/medicaments-a-base-dacide-tranexamique-injectable-exacyl-et-ses-generiques-effets-indesirables-graves-y-compris-mortels-dus-a-une-administration-intrathecale-accidentelle-erreur-de-voie-dadministration</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+  </item>
+  <item>
+   <title>EEG (Électroencéphalographe) – Brain Quick Software – Micromed S.p.A</title>
+   <description>Information n° R2637744 destinée aux établissements de santé - Publié le 17/12/2026</description>
+   <link>https://ansm.sante.fr/informations-de-securite/eeg-electroencephalographe-brain-quick-software-micromed-s-p-a</link>
+   <guid>https://ansm.sante.fr/informations-de-securite/eeg-electroencephalographe-brain-quick-software-micromed-s-p-a</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+  </item>
+  <item>
+   <title>Mounjaro (tirzépatide) : nouvelles mesures contraceptives pour les femmes utilisant des contraceptifs oraux</title>
+   <description>Information destinée aux médecins généralistes, aux spécialistes en endocrinologie – diabétologie – nutrition, aux médecins compétents en nutrition, aux chirurgiens viscéraux &amp; digestifs, aux médecins internistes, aux cardiologues, aux gynécologues et aux pharmaciens d'officine. - Publié le 17/12/2026</description>
+   <link>https://ansm.sante.fr/informations-de-securite/mounjaro-tirzepatide-nouvelles-mesures-contraceptives-pour-les-femmes-utilisant-des-contraceptifs-oraux</link>
+   <guid>https://ansm.sante.fr/informations-de-securite/mounjaro-tirzepatide-nouvelles-mesures-contraceptives-pour-les-femmes-utilisant-des-contraceptifs-oraux</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+  </item>
+  <item>
+   <title>LAP : logiciel d'aide à la prescription – Diane – Bow Médical</title>
+   <description>Information n° R2637883 destinée aux pharmacies d'usage intérieur et aux services de soins - Publié le 17/12/2026</description>
+   <link>https://ansm.sante.fr/informations-de-securite/lap-logiciel-daide-a-la-prescription-diane-bow-medical-2</link>
+   <guid>https://ansm.sante.fr/informations-de-securite/lap-logiciel-daide-a-la-prescription-diane-bow-medical-2</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+  </item>
+  <item>
+   <title>Curettes pour biopsie endométriale Aesculap – B.Braun Medical</title>
+   <description>Information n° R2637739/R2638274 destinée aux établissements de santé et centres d'imagerie médicale - Publié le 17/12/2026</description>
+   <link>https://ansm.sante.fr/informations-de-securite/curettes-pour-biopsie-endometriale-aesculap-b-braun-medical</link>
+   <guid>https://ansm.sante.fr/informations-de-securite/curettes-pour-biopsie-endometriale-aesculap-b-braun-medical</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+  </item>
+  <item>
+   <title>Système urodynamique Uromic Symphony FU5000 – Medkonsult Medical Technology</title>
+   <description>Information n° R2638990 destinée aux établissements de santé aux pharmacies à usage intérieur des établissements de santé et aux distributeurs - Publié le 17/12/2026</description>
+   <link>https://ansm.sante.fr/informations-de-securite/systeme-urodynamique-uromic-symphony-fu5000-medkonsult-medical-technology</link>
+   <guid>https://ansm.sante.fr/informations-de-securite/systeme-urodynamique-uromic-symphony-fu5000-medkonsult-medical-technology</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+  </item>
+  <item>
+   <title>Biochimie – Bicarbonate – Beckman Coulter Ireland</title>
+   <description>Information n° R2638550 destinée aux laboratoires d'analyses de biologie médicale - Publié le 17/12/2026</description>
+   <link>https://ansm.sante.fr/informations-de-securite/biochimie-bicarbonate-beckman-coulter-ireland</link>
+   <guid>https://ansm.sante.fr/informations-de-securite/biochimie-bicarbonate-beckman-coulter-ireland</guid>
+   <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+  </item>
+ </channel>
+</rss>

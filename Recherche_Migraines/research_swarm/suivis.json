@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "description": "Sujets suivis pour leur date précise : publications LUNA et MOSAIC, avis EMA sur l'atogépant, décision HAS sur les anti-CGRP, cohortes eDOL 2027 et MIG-ESND 2028. Une date précise (jour, mois, année) déclenche une alerte locale dédoublonnée ; une année ou un mois seul ne déclenche rien.",
+  "sujets": [
+    {
+      "id": "luna",
+      "label": "LUNA — publication évaluée par les pairs (atogépant 60 mg)",
+      "type": "publication",
+      "severity": "haute",
+      "constat": "Communiqué du 08/12/2026 et congrès EHC du 12/12/2026 ; pas encore de publication évaluée par les pairs au 18/12/2026.",
+      "motifs": [
+        ["\\bluna\\b", "nct06806293"],
+        ["atogepant", "aquipta", "menstrual", "menstruelle", "migraine"]
+      ],
+      "contexte_date": "publication|published|published online|epub|publiee? dans|publie dans|paru dans|article|doi|peer review|evaluee? par les pairs|revue",
+      "requete_epmc": "(LUNA OR NCT06806293) AND (atogepant OR Aquipta)",
+      "source_url": "https://clinicaltrials.gov/study/NCT06806293",
+      "date_min": "2026-12-18",
+      "dates_connues": []
+    },
+    {
+      "id": "mosaic",
+      "label": "MOSAIC — publication évaluée par les pairs (ubrogépant 100 mg)",
+      "type": "publication",
+      "severity": "haute",
+      "constat": "Communiqué du 01/12/2026 (détails relayés le 09/12/2026) ; résultat non publié au 18/12/2026.",
+      "motifs": [
+        ["\\bmosaic\\b", "nct06417775"],
+        ["ubrogepant", "ubrelvy", "menstrual", "menstruelle", "migraine"]
+      ],
+      "contexte_date": "publication|published|published online|epub|publiee? dans|publie dans|paru dans|article|doi|peer review|evaluee? par les pairs|revue",
+      "requete_epmc": "(MOSAIC OR NCT06417775) AND (ubrogepant OR Ubrelvy)",
+      "source_url": "https://clinicaltrials.gov/study/NCT06417775",
+      "date_min": "2026-12-18",
+      "dates_connues": []
+    },
+    {
+      "id": "ema_atogepant",
+      "label": "EMA — avis sur l'atogépant (Aquipta)",
+      "type": "avis",
+      "severity": "haute",
+      "constat": "Demande de prévention de la migraine menstruelle pour Aquipta en cours d'examen selon l'entreprise (18/12/2026) ; aucun avis publié à ce jour.",
+      "motifs": [
+        ["\\bema\\b", "european medicines agency", "agence europeenne des medicaments"],
+        ["atogepant", "aquipta"]
+      ],
+      "contexte_date": "opinion|avis|decision|recommandation|chmp|committee|comite|autorisation|authorisation|adopte|adopted",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aquipta",
+      "page_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aquipta",
+      "date_min": "2026-12-18",
+      "dates_connues": []
+    },
+    {
+      "id": "has_anti_cgrp",
+      "label": "HAS — décision sur les anti-CGRP (traitements de fond)",
+      "type": "decision",
+      "severity": "haute",
+      "constat": "Réévaluation des traitements de fond et des anti-CGRP en cours au 2e semestre 2026 ; anti-CGRP non remboursés hors établissements au 18/12/2026.",
+      "motifs": [
+        ["anti[- ]?cgrp", "\\bcgrp\\b", "gepant", "atogepant", "aquipta", "erenumab", "aimovig", "fremanezumab", "ajovy", "galcanezumab", "emgality", "eptinezumab", "vyepit"]
+      ],
+      "sources": ["has"],
+      "source_markers": "\\bhas\\b|haute autorite|commission de la transparence",
+      "contexte_date": "avis|decision|recommandation|reevaluation|remboursement|commission de la transparence|\\bct du\\b|adopte|rendu",
+      "source_url": "https://www.has-sante.fr/jcms/fc_2875171/fr/recherche?q=migraine",
+      "date_min": "2026-12-18",
+      "dates_connues": []
+    },
+    {
+      "id": "edol_cephamig_2027",
+      "label": "eDOL-CephaMig — cohorte nichée 2027",
+      "type": "cohorte",
+      "severity": "moyenne",
+      "constat": "Lancement de la cohorte nichée céphalées/migraine annoncé en 2027 avec la SFEMC (page officielle, 18/12/2026) ; aucune date précise publiée.",
+      "motifs": [
+        ["edol", "cephamig"],
+        ["2027", "cohorte", "lancement", "inclusion", "migraine"]
+      ],
+      "contexte_date": "lancement|inclusion|demarrage|ouverture|debut|premiere|cohorte",
+      "source_url": "https://www.fondation-analgesia.org/projets-recherche-douleur-france/suivi-douleur-chronique-edol",
+      "date_min": "2026-12-18",
+      "dates_connues": []
+    },
+    {
+      "id": "mig_esnd_2028",
+      "label": "MIG-ESND — résultats et fin de cohorte 2028",
+      "type": "cohorte",
+      "severity": "moyenne",
+      "constat": "Cohorte rétrospective SNDS 2016-2021 ; fin de projet annoncée au 04/09/2028 ; aucun résultat publié au 18/12/2026.",
+      "motifs": [
+        ["mig[- ]?esnd"],
+        ["2028", "resultat", "publication", "fin de projet", "cohorte", "snds", "migraine"]
+      ],
+      "contexte_date": "resultat|publication|fin de projet|livrable|echeance|calendrier",
+      "source_url": "https://health-data-hub.fr/projets/etude-mig-esnd-parcours-de-soin-des-patients-migraineux-en-france-0",
+      "date_min": "2026-12-18",
+      "dates_connues": ["2028-09-04"]
+    }
+  ]
+}

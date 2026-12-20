@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+<rss version="2.0">
+<channel>
+<title>HAS - Recommandations et guides</title>
+<link>https://www.has-sante.fr/</link>
+<description></description>
+<language>fr</language>
+<lastBuildDate>Thu, 17 Dec 2026 13:20:43 +0100</lastBuildDate>
+<generator>JCMS 10.0.8 (build-202610121134) add-pack AddPack_HAS (https://www.jalios.com/)</generator>
+<copyright>© 2019 - Haute Autorité de santé</copyright>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3632767/fr/sante-sexuelle-et-reproductive-fertilite-et-sante-globale-exploration-d-une-infertilite-consultation-preconceptionnelle</guid>
+<title>Santé sexuelle et reproductive : fertilité et santé globale, exploration d’une infertilité, consultation préconceptionnelle</title>
+<link>https://www.has-sante.fr/jcms/p_3632767/fr/sante-sexuelle-et-reproductive-fertilite-et-sante-globale-exploration-d-une-infertilite-consultation-preconceptionnelle</link>
+<author>mc.john@has-sante.fr</author>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La Haute Autorité de santé (HAS) publie une recommandation de bonne pratique visant à favoriser le dialogue sur la fertilité, à améliorer la santé reproductive et à accompagner les personnes en âge de procréer dans leurs choix, grâce à une approche personnalisée et adaptée à leurs besoins.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Tue, 24 Jun 2025 10:07:27 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4635173/fr/label-flash-securite-patient-prise-en-charge-des-patients-polytraumatises-quand-un-parcours-s-enraye-l-organisation-deraille</guid>
+<title>Label – Flash Sécurité Patient - «  Prise en charge des patients polytraumatisés. Quand un parcours s’enraye, l’organisation déraille !  »</title>
+<link>https://www.has-sante.fr/jcms/p_4635173/fr/label-flash-securite-patient-prise-en-charge-des-patients-polytraumatises-quand-un-parcours-s-enraye-l-organisation-deraille</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Ce flash sécurité patient, élaboré par le Centre hospitalier de Sens et labellisé par la HAS, sensibilise aux risques liés à la prise en charge des patients polytraumatisés. Il souligne l’importance d’une orientation adaptée, d’une coordination efficace entre professionnels et d’une anticipation des ressources nécessaires pour garantir la sécurité des patients et la continuité des soins.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 14 Dec 2026 08:59:25 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere</guid>
+<title>Stratégies de vaccination contre la COVID-19 et la grippe saisonnière</title>
+<link>https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La COVID-19 et la grippe saisonnière peuvent être graves chez les personnes âgées. mCOMBRIAX est un vaccin combiné indiqué pour l’immunisation active contre la grippe saisonnière et la COVID-19 chez les personnes âgées de 50 ans et plus.&amp;#xa0; Le laboratoire Moderna revendique l’utilisation préférentielle pour la vaccination contre la grippe saisonnière chez les personnes âgées de 65 ans et plus, au même titre qu’EFLUELDA et FLUAD. La HAS ne recommande pas à ce stade son intégration à la stratégie antigrippale, en l’absence notamment de données d’efficacité clinique propres à ce vaccin et une réactogénicité plus fréquente.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 3 Dec 2026 16:20:42 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4633263/fr/interets-des-techniques-d-amplifications-des-acides-nucleiques-taan-dans-la-prise-en-charge-medicale-des-personnes-migrantes</guid>
+<title>Intérêts des techniques d’amplifications des acides nucléiques (TAAN) dans la prise en charge médicale des personnes migrantes</title>
+<link>https://www.has-sante.fr/jcms/p_4633263/fr/interets-des-techniques-d-amplifications-des-acides-nucleiques-taan-dans-la-prise-en-charge-medicale-des-personnes-migrantes</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Techniques d’amplifications des acides nucléiques (TAAN)&amp;#xa0;; Polymerase chain reaction (PCR)&amp;#xa0;; simplex&amp;#xa0;; multiplex&amp;#xa0;; dépistage, bilan de santé&amp;#xa0;; migrant&amp;#xa0;; personne migrante&amp;#xa0;; primo-arrivant&amp;#xa0;; maladie infectieuse et tropicale&amp;#xa0;; tuberculose&amp;#xa0;; hépatites virales A, B, C ; paludisme&amp;#xa0;; VIH ; &lt;em&gt;Chlamydiae trachomatis&lt;/em&gt;/gonocoque&amp;#xa0;; syphilis&amp;#xa0;; HTLV-1&amp;#xa0;; varicelle&amp;#xa0;; tétanos&amp;#xa0;; parasitoses&amp;#xa0;; schistosomiase&amp;#xa0;; strongyloïdose&amp;#xa0;; maladie de Chagas&amp;#xa0;;&lt;strong&gt; &lt;/strong&gt;filariose&amp;#xa0;; agents pathogènes&amp;#xa0;; agents infectieux&amp;#xa0;; bactéries&amp;#xa0;; parasites&amp;#xa0;; virus&amp;#xa0;; performances diagnostiques&amp;#xa0;; conditions de réalisation&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 11 Dec 2026 11:14:40 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev</guid>
+<title>Élaboration d’une stratégie vaccinale contre l’encéphalite à tiques (TBE) chez les sujets à risque d’exposition au virus de l’encéphalite à tiques (TBEV)</title>
+<link>https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Face à l’augmentation du nombre de cas autochtones d’encéphalite à tiques et à l’extension des zones de circulation du virus en France, la Haute Autorité de santé définit une stratégie vaccinale ciblée qui distingue les expositions professionnelles et non professionnelles. La vaccination est recommandée aux professionnels exposés à un risque élevé de piqûres de tiques dans les régions de circulation active du virus et peut être proposée, dès l’âge de 3 ans, après évaluation individuelle du risque, aux personnes exposées dans leur lieu de résidence, lors de séjours ou d’activités de loisirs. Elle complète les mesures de protection contre les piqûres de tiques et de prévention de l’exposition alimentaire.&lt;sup&gt; &lt;/sup&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 2 Oct 2025 14:14:03 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4621495/fr/flash-securite-patient-complications-infectieuses-en-chirurgie-digestive-reperer-partager-agir-sans-tarder</guid>
+<title>Flash Sécurité Patient - « Complications infectieuses en chirurgie digestive . Repérer, partager, agir sans tarder »</title>
+<link>https://www.has-sante.fr/jcms/p_4621495/fr/flash-securite-patient-complications-infectieuses-en-chirurgie-digestive-reperer-partager-agir-sans-tarder</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 30 Nov 2026 15:33:48 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4630229/fr/sequencage-haut-debit-cible-des-panels-de-genes-en-pharmacogenetique-des-traitements-immunomodulateurs-immunosuppresseurs-et-anti-infectieux-rapport-d-evaluation</guid>
+<title>Séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements immunomodulateurs, immunosuppresseurs, et anti-infectieux - Rapport d&apos;évaluation</title>
+<link>https://www.has-sante.fr/jcms/p_4630229/fr/sequencage-haut-debit-cible-des-panels-de-genes-en-pharmacogenetique-des-traitements-immunomodulateurs-immunosuppresseurs-et-anti-infectieux-rapport-d-evaluation</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Evaluer l’intérêt clinique de l’utilisation du SHD ciblé des panels de gènes en pharmacogénétique des immunomodulateurs, immunosuppresseurs et anti-infectieux&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Tue, 8 Dec 2026 14:21:37 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19</guid>
+<title>Stratégie de vaccination contre la COVID-19</title>
+<link>https://www.has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La Haute Autorité de santé (HAS) intègre le vaccin à ARN messager mNEXSPIKE dans la stratégie vaccinale contre la COVID-19 en France, chez les personnes âgées de 30 ans et plus pour lesquelles la vaccination est recommandée. En raison des données très limitées disponibles pendant la grossesse, son utilisation n’est pas recommandée chez les femmes enceintes. Ce nouveau vaccin contribue à diversifier l’offre vaccinale contre la COVID-19.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 3 Dec 2026 16:14:13 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4627083/fr/flash-securite-patient-erreurs-de-diagnostic-des-meningites-bacteriennes-faites-chauffer-vos-meninges-pour-sauver-les-leurs</guid>
+<title>Flash Sécurité Patient - « Erreurs de diagnostic des méningites bactériennes. Faites chauffer vos méninges pour sauver les leurs »</title>
+<link>https://www.has-sante.fr/jcms/p_4627083/fr/flash-securite-patient-erreurs-de-diagnostic-des-meningites-bacteriennes-faites-chauffer-vos-meninges-pour-sauver-les-leurs</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 3 Dec 2026 09:01:31 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4627153/fr/recueillir-et-prendre-en-compte-le-point-de-vue-des-personnes-en-situation-de-grande-precarite</guid>
+<title>Recueillir et prendre en compte le point de vue des personnes en situation de grande précarité</title>
+<link>https://www.has-sante.fr/jcms/p_4627153/fr/recueillir-et-prendre-en-compte-le-point-de-vue-des-personnes-en-situation-de-grande-precarite</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Ce guide fournit aux professionnels des méthodes et conseils pratiques pour la mise en œuvre de la démarche de recueil et de prise en compte du point de vue des personnes en situation de grande précarité.&amp;#xa0;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 3 Dec 2026 16:49:53 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4621424/fr/label-flash-securite-patient-fers-injectables-ce-n-est-pas-une-mince-affaire</guid>
+<title>Label - Flash Sécurité Patient – « Fers injectables. Ce n’est pas une mince affaire ! »</title>
+<link>https://www.has-sante.fr/jcms/p_4621424/fr/label-flash-securite-patient-fers-injectables-ce-n-est-pas-une-mince-affaire</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Il existe deux risques principaux liés à l’administration des fers injectables :&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6}&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;/p&gt;&#10;   &lt;ul&gt;&#10;    &lt;li aria-setsize=&quot;-1&quot; data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;b&gt;&lt;span data-contrast=&quot;auto&quot;&gt;les confusions entre spécialités, qui peuvent entraîner un choc anaphylactique.&lt;/span&gt;&lt;/b&gt;&lt;span data-contrast=&quot;auto&quot;&gt; En effet, les spécialités de fer injectable &lt;/span&gt;&lt;b&gt;&lt;span data-contrast=&quot;auto&quot;&gt;ne sont pas interchangeables&lt;/span&gt;&lt;/b&gt;&lt;span data-contrast=&quot;auto&quot;&gt; : leurs modalités de préparation, leurs doses maximales et leurs vitesses d’administration diffèrent.&amp;#xa0;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;/li&gt;&#10;   &lt;/ul&gt;&#10;   &lt;ul&gt;&#10;    &lt;li aria-setsize=&quot;-1&quot; data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;b&gt;&lt;span data-contrast=&quot;auto&quot;&gt;les extravasations, susceptibles d’occasionner une coloration durable de la peau.&lt;/span&gt;&lt;/b&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;/li&gt;&#10;   &lt;/ul&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 30 Nov 2026 10:29:04 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4612129/fr/consommateurs-de-cocaine/crack-reperage-evaluation-accompagnement-et-soins-label-note-de-cadrage</guid>
+<title>Consommateurs de cocaïne/crack : repérage, évaluation, accompagnement et soins | Label – Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_4612129/fr/consommateurs-de-cocaine/crack-reperage-evaluation-accompagnement-et-soins-label-note-de-cadrage</link>
+<description></description>
+<pubDate>Wed, 18 Nov 2026 17:41:30 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3425934/fr/mesure-de-l-experience-rapportee-par-les-patients-sur-l-hygiene-des-mains</guid>
+<title>Mesure de l’expérience rapportée par les patients sur l&apos;hygiène des mains</title>
+<link>https://www.has-sante.fr/jcms/p_3425934/fr/mesure-de-l-experience-rapportee-par-les-patients-sur-l-hygiene-des-mains</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;L’expérimentation s&apos;est déroulée du 22 mai 2023 au 31 janvier 2024. En mars 2026 le questionnaire validé a été déployé au niveau national auprès de l’ensemble des établissements de santé concernés pour une durée de trois mois. En novembre 2026 un&lt;span style=&quot;font-size: 1rem;&quot;&gt; &lt;a href=&quot;https://www.has-sante.fr/jcms/p_4621200/fr/mesure-de-l-experience-rapportee-par-les-patients-sur-l-hygiene-des-mains-en-mco-rapport-de-developpement-novembre-2026&quot; title=&quot;Mesure de l’expérience rapportée par les patients sur l’hygiène des mains en MCO » - Rapport de développement - novembre 2026&quot; class=&quot;ctxTooltipCard&quot; data-jalios-id=&quot;p_4621200&quot;&gt; rapport de développement &lt;/a&gt; de l’indicateur est publié et les établissements de santé qui ont participé à l’expérimentation ont reçu des résultats détaillés individuels par mail.&lt;/span&gt;&lt;/p&gt;&#10;   &lt;p&gt;&amp;#xa0;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Wed, 5 Apr 2023 18:18:26 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4619832/fr/ia-en-contexte-de-soins-accompagner-le-bon-usage-avec-le-guide-cnil-et-has</guid>
+<title>IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS</title>
+<link>https://www.has-sante.fr/jcms/p_4619832/fr/ia-en-contexte-de-soins-accompagner-le-bon-usage-avec-le-guide-cnil-et-has</link>
+<author>a.mamouri@has-sante.fr</author>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la Commission nationale de l&apos;informatique et des libertés (CNIL) se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes pratiques.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 26 Nov 2026 11:32:44 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3737852/fr/evaluation-des-strategies-de-prevention-de-la-carie-dentaire</guid>
+<title>Évaluation des stratégies de prévention de la carie dentaire</title>
+<link>https://www.has-sante.fr/jcms/p_3737852/fr/evaluation-des-strategies-de-prevention-de-la-carie-dentaire</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;À la demande de la Caisse nationale de l’Assurance Maladie (Cnam), la Haute Autorité de santé (HAS) actualise les stratégies nationales de prévention des caries dentaires. Elle définit un parcours de prévention précoce et gradué selon le risque carieux, précisant les publics prioritaires, l’âge du premier contact préventif, la fréquence des examens et les interventions recommandées. L’objectif est d’améliorer le suivi bucco-dentaire et de réduire les inégalités d’accès à la prévention et aux soins.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 13 Nov 2025 11:01:36 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3260825/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire</guid>
+<title>Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours - Prévention primaire et prévention secondaire</title>
+<link>https://www.has-sante.fr/jcms/p_3260825/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Les objectifs de ces recommandations sont, dans le cadre de la médecine de premier recours :&lt;/p&gt;&#10;   &lt;ul&gt;&#10;    &lt;li&gt;d’évaluer la pertinence de l’utilisation d’un outil d’évaluation du risque cardiovasculaire en prévention primaire et, le cas échéant, adopter un outil suffisamment compatible avec la population française pour détecter le risque cardiovasculaire ;&lt;/li&gt;&#10;    &lt;li&gt;de définir une stratégie de prise en soins non médicamenteuse associée ou non à un traitement médicamenteux, en prévention primaire et secondaire d’un patient à risque cardiovasculaire ;&lt;/li&gt;&#10;    &lt;li&gt;de proposer une stratégie de prévention basée sur une approche centrée patient et une démarche EBM (Evidence-Based Medicine) qui intègre la perspective et les préférences du patient dans le cadre d’un processus de prise de décision partagée.&lt;/li&gt;&#10;   &lt;/ul&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 12 Apr 2021 15:02:43 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4088979/fr/substances-letales-pour-l-aide-a-mourir-et-conditions-d-administration</guid>
+<title>Substances létales pour l’aide à mourir et conditions d’administration</title>
+<link>https://www.has-sante.fr/jcms/p_4088979/fr/substances-letales-pour-l-aide-a-mourir-et-conditions-d-administration</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Les recommandations définissent les substances létales et leurs conditions d’administration pour la réalisation de l’aide à mourir. Elles encadrent la mise en œuvre de l’aide à mourir, avec une procédure efficace, sécurisée et adaptée à la situation de la personne et précisent les modalités de l&apos;accompagnement de la personne. Elles indiquent la conduite à tenir en cas de complication ou d’échec.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Wed, 17 Jun 2026 20:47:52 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3530129/fr/dosage-serique-des-chaines-legeres-libres-dans-les-gammapathies-monoclonales-rapport-d-evaluation</guid>
+<title>Dosage sérique des chaînes légères libres dans les gammapathies monoclonales - Rapport d&apos;évaluation</title>
+<link>https://www.has-sante.fr/jcms/p_3530129/fr/dosage-serique-des-chaines-legeres-libres-dans-les-gammapathies-monoclonales-rapport-d-evaluation</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Chaînes légères libres ; myélome multiple ; amylose AL ; myélome multiple indolent ; gammapathie monoclonale de signification indéterminée, gammapathie monoclonale de signification clinique ; plasmocytome solitaire&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 11 Jul 2024 13:45:51 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4606429/fr/vaccination-contre-les-infections-invasives-a-pneumocoques-place-du-vaccin-capvaxive-recommandation</guid>
+<title>Vaccination contre les infections invasives à pneumocoques : place du vaccin CAPVAXIVE - Recommandation</title>
+<link>https://www.has-sante.fr/jcms/p_4606429/fr/vaccination-contre-les-infections-invasives-a-pneumocoques-place-du-vaccin-capvaxive-recommandation</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La HAS a évalué la place du vaccin CAPVAXIVE (VPC21) dans la stratégie de vaccination contre les infections invasives à pneumocoques chez les enfants et adolescents à risque âgés de 2 à moins de 18 ans. Elle définit les populations susceptibles d’en bénéficier ainsi que ses modalités d’utilisation après la réalisation d’un schéma vaccinal pneumococcique complet.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 12 Nov 2026 15:12:25 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3603304/fr/parcours-de-soins-palliatifs-pediatriques</guid>
+<title>Parcours de soins palliatifs pédiatriques</title>
+<link>https://www.has-sante.fr/jcms/p_3603304/fr/parcours-de-soins-palliatifs-pediatriques</link>
+<author>mc.john@has-sante.fr</author>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Les soins palliatifs pédiatriques (SPP) sont définis par l&apos;OMS comme une prise en charge totale et active de l’enfant, incluant un soutien à sa famille, dès le diagnostic et indépendamment des traitements curatifs. En France, seuls 30 % des enfants nécessitant des SPP en bénéficient, et la prévalence des maladies chroniques complexes chez les enfants augmente. Les défis pour les professionnels incluent l&apos;incertitude pronostique, la personnalisation des soins en fonction du développement de l’enfant, et la facilitation de l’interdisciplinarité. La HAS propose l’élaboration d’un guide parcours de soins palliatifs pédiatriques dont les objectifs incluent l&apos;amélioration des parcours de soins, la définition des ressources nécessaires, et l’adaptation des soins aux besoins singuliers de chaque enfant.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 28 Apr 2025 10:34:15 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4584132/fr/analyse-des-declarations-d-eigs-lies-aux-gaz-a-usage-medical</guid>
+<title>Analyse des déclarations d’EIGS liés aux gaz à usage médical</title>
+<link>https://www.has-sante.fr/jcms/p_4584132/fr/analyse-des-declarations-d-eigs-lies-aux-gaz-a-usage-medical</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Les gaz à usage médical (notamment, oxygène, MEOPA et monoxyde d’azote) sont utilisés dans des contextes de soins de plus en plus diversifiés, au sein des établissements sanitaires mais aussi des établissements médico-sociaux ou du domicile des patients. La diversification des usages s&apos;accompagne donc d&apos;une multiplication des lieux d&apos;utilisation, des équipements, des modalités de stockage, de maintenance et de distribution et des acteurs impliqués dans leur mise en œuvre. En outre, la coexistence de gaz à usage médical relevant de statuts réglementaires différents – médicaments ou dispositifs médicaux – implique des responsabilités, des exigences de sécurité, de traçabilité et de gestion distinctes, ajoutant ainsi un niveau supplémentaire de complexité organisationnelle.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Tue, 13 Oct 2026 13:54:20 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4579272/fr/reponse-a-la-saisine-de-l-assurance-maladie-guide-d-accompagnement-pharmaceutique-des-patients-diabetiques-de-type-2-et-fiches-de-suivi-patient</guid>
+<title>Réponse à la saisine de l’Assurance Maladie : Guide d’accompagnement pharmaceutique des patients diabétiques de type 2 et fiches de suivi patient</title>
+<link>https://www.has-sante.fr/jcms/p_4579272/fr/reponse-a-la-saisine-de-l-assurance-maladie-guide-d-accompagnement-pharmaceutique-des-patients-diabetiques-de-type-2-et-fiches-de-suivi-patient</link>
+<author>mc.john@has-sante.fr</author>
+<description></description>
+<pubDate>Mon, 12 Oct 2026 15:09:53 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4559627/fr/l-accompagnement-des-familles-et-la-reponse-a-leurs-besoins-par-les-saad-familles-note-de-cadrage</guid>
+<title>L’accompagnement des familles et la réponse à leurs besoins par les SAAD Familles – Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_4559627/fr/l-accompagnement-des-familles-et-la-reponse-a-leurs-besoins-par-les-saad-familles-note-de-cadrage</link>
+<description></description>
+<pubDate>Thu, 8 Oct 2026 08:11:29 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3777770/fr/recommandation-vaccinale-contre-la-varicelle-chez-les-nourrissons-de-12-mois-et-plus-note-de-cadrage</guid>
+<title>Recommandation vaccinale contre la varicelle chez les nourrissons de 12 mois et plus – Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_3777770/fr/recommandation-vaccinale-contre-la-varicelle-chez-les-nourrissons-de-12-mois-et-plus-note-de-cadrage</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;La note de cadrage a été actualisée en octobre 2026. La publication de la recommandation est prévue pour le second semestre 2027.&lt;/span&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 5 Dec 2025 12:21:04 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4554297/fr/accompagnement-des-personnes-presentant-une-surdicecite-en-essms-note-de-cadrage</guid>
+<title>Accompagnement des personnes présentant une surdicécité en ESSMS – Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_4554297/fr/accompagnement-des-personnes-presentant-une-surdicecite-en-essms-note-de-cadrage</link>
+<description></description>
+<pubDate>Wed, 7 Oct 2026 13:00:04 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4511656/fr/iqss-e-satis-mater-mesure-de-l-experience-rapportee-par-les-patientes-en-maternite</guid>
+<title>IQSS - e-Satis MATER : Mesure de l’expérience rapportée par les patientes en maternité</title>
+<link>https://www.has-sante.fr/jcms/p_4511656/fr/iqss-e-satis-mater-mesure-de-l-experience-rapportee-par-les-patientes-en-maternite</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;Présentation du thème e-Satis mater : objectif, public concerné, questionnaire, calcul des scores (PREMs), restitution des résultats aux établissements, rapport de résultats de la campagne.&amp;#xa0;&lt;/span&gt;&lt;/p&gt;&#10;   &lt;p&gt;&amp;#xa0;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Tue, 29 Sep 2026 17:15:21 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4549147/fr/prevention-reperage-et-accompagnement-des-mineurs-en-situation-de-prostitution-relevant-de-la-protection-de-l-enfance-note-de-cadrage</guid>
+<title>Prévention, repérage et accompagnement des mineurs en situation de prostitution relevant de la protection de l’enfance – Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_4549147/fr/prevention-reperage-et-accompagnement-des-mineurs-en-situation-de-prostitution-relevant-de-la-protection-de-l-enfance-note-de-cadrage</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Plusieurs rapports et travaux de recherche soulignent une augmentation des situations de prostitution des mineurs ces dernières années, dans un contexte marqué par l’essor des usages numériques, des réseaux sociaux et des messageries instantanées. &lt;strong&gt;Les outils numériques ont profondément transformé les modalités d’entrée dans la prostitution,&lt;/strong&gt; en déplaçant les premiers contacts vers des espaces dématérialisés et anonymisés.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Tue, 6 Oct 2026 08:25:27 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3742023/fr/depistage-neonatal-de-cinq-maladies-lysosomales-et-peroxysomales-evaluation-a-priori-de-l-opportunite-d-un-depistage-a-la-naissance-en-population-generale-en-france-note-de-cadrage</guid>
+<title>Dépistage néonatal de cinq maladies lysosomales et peroxysomales : Évaluation a priori de l’opportunité d’un dépistage à la naissance en population générale en France - Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_3742023/fr/depistage-neonatal-de-cinq-maladies-lysosomales-et-peroxysomales-evaluation-a-priori-de-l-opportunite-d-un-depistage-a-la-naissance-en-population-generale-en-france-note-de-cadrage</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La présente note de cadrage décrit la méthodologie qui sera utilisée pour évaluer la pertinence d&apos;inclure l’adrénoleucodystrophie liée à l’X, la leucodystrophie métachromatique (LDM), la maladie de Pompe (MP), la mucopolysaccharidose de type I (MPSI) et le déficit en lipase acide lysosomale (DLAL) dans le programme de DNN. La recommandation de santé publique suivra le processus décrit dans le guide méthodologique HAS sur le DNN.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 20 Nov 2025 14:05:15 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4511542/fr/referentiel-de-pertinence-des-systemes-d-aide-a-la-decision-sadm-note-de-cadrage</guid>
+<title>Référentiel de pertinence des systèmes d&apos;aide à la décision (SADM) - Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_4511542/fr/referentiel-de-pertinence-des-systemes-d-aide-a-la-decision-sadm-note-de-cadrage</link>
+<description></description>
+<pubDate>Tue, 29 Sep 2026 15:03:28 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3961703/fr/recommandations-pour-l-organisation-de-la-prise-en-charge-de-l-urgence-vitale-intra-hospitaliere</guid>
+<title>Recommandations pour l&apos;organisation de la prise en charge de l&apos;urgence vitale intra-hospitalière</title>
+<link>https://www.has-sante.fr/jcms/p_3961703/fr/recommandations-pour-l-organisation-de-la-prise-en-charge-de-l-urgence-vitale-intra-hospitaliere</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;L’objectif est de fournir une actualisation des recommandations sur la prise en charge des urgences vitales intrahospitalières (UVIH).&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 24 Apr 2026 10:10:35 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3954016/fr/prise-en-charge-des-voies-aeriennes-de-l-adulte-au-bloc-operatoire</guid>
+<title>Prise en charge des voies aériennes de l’adulte au bloc opératoire</title>
+<link>https://www.has-sante.fr/jcms/p_3954016/fr/prise-en-charge-des-voies-aeriennes-de-l-adulte-au-bloc-operatoire</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;L’objectif de la recommandation intitulée « Prise en charge des voies aériennes de l’adulte au bloc opératoire » sera de fournir une actualisation des recommandations sur la gestion des voie aériennes de l’adulte au bloc opératoire afin d’améliorer la prise en charge du patient adulte.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Tue, 21 Apr 2026 09:28:17 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4415162/fr/analyse-des-declarations-d-eigs-survenus-chez-des-patients-en-fin-de-vie</guid>
+<title>Analyse des déclarations d’EIGS survenus chez des patients en fin de vie</title>
+<link>https://www.has-sante.fr/jcms/p_4415162/fr/analyse-des-declarations-d-eigs-survenus-chez-des-patients-en-fin-de-vie</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Les situations de fin de vie concernent des personnes atteintes d’une maladie grave et évolutive, nécessitant des soins et un accompagnement de plus en plus importants. Ces patients, particulièrement vulnérables, sont exposés à des risques spécifiques liés à la complexité de leur prise en charge. Face à l’évolution des attentes sociétales, au renforcement des droits des patients et au développement des soins hors de l’hôpital, la HAS a analysé les événements indésirables graves associés aux soins (EIGS) déclarés depuis 2017 afin de mieux identifier et prévenir ces risques.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Wed, 9 Sep 2026 16:43:24 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4126767/fr/analyse-des-declarations-d-eigs-en-lien-avec-les-etablissements-d-hebergement-pour-personnes-agees-dependantes-ehpad</guid>
+<title>Analyse des déclarations d&apos;EIGS en lien avec les établissements d&apos;hébergement pour personnes âgées dépendantes (Ehpad)</title>
+<link>https://www.has-sante.fr/jcms/p_4126767/fr/analyse-des-declarations-d-eigs-en-lien-avec-les-etablissements-d-hebergement-pour-personnes-agees-dependantes-ehpad</link>
+<author>m.korchi@has-sante.fr</author>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Les Ehpad accueillent plus de 573 000 personnes âgées dépendantes en France, mais les évaluations de la HAS montrent que leur démarche qualité et leur gestion des risques restent perfectibles. Si l’organisation des procédures de signalement des événements indésirables est globalement en place, leur mise en œuvre effective demeure insuffisante. Afin d’identifier les principales causes de ces événements et d’aider les établissements à améliorer la qualité et la sécurité des soins, la HAS a analysé les déclarations les concernant.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Wed, 1 Jul 2026 12:49:42 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3525810/fr/prescription-des-antibiotiques-en-pratique-bucco-dentaire</guid>
+<title>Prescription des antibiotiques en pratique bucco-dentaire</title>
+<link>https://www.has-sante.fr/jcms/p_3525810/fr/prescription-des-antibiotiques-en-pratique-bucco-dentaire</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Ce document présente les recommandations actualisées pour la prescription rationnelle des antibiotiques en pratique bucco-dentaire, visant à limiter l’antibiorésistance en précisant les indications, posologies et modalités d’antibioprophylaxie pour les patients généraux et à risque, tout en insistant sur l’importance d’un geste local associé et la nécessité d’une réévaluation rapide du traitement, avec l’amoxicilline comme antibiotique de première intention et la restriction de l’usage systématique d’antibiotiques ou d’antibiothérapie locale&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 24 Jun 2024 09:17:04 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4391602/fr/evenements-indesirables-graves-associes-aux-soins-eigs-rapport-annuel-2025</guid>
+<title>Évènements indésirables graves associés aux soins (EIGS) : rapport annuel 2025</title>
+<link>https://www.has-sante.fr/jcms/p_4391602/fr/evenements-indesirables-graves-associes-aux-soins-eigs-rapport-annuel-2025</link>
+<author>m.korchi@has-sante.fr</author>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p style=&quot;text-align: justify;&quot;&gt;La HAS publie son huitième rapport annuel sur les déclarations d’évènements indésirables graves associés à des soins (EIGS) qu’elle a reçues, accompagné de préconisations pour l’amélioration de la sécurité des patients.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 4 Sep 2026 10:30:40 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4359284/fr/mesure-de-la-satisfaction-et-de-l-experience-rapportee-par-les-patients-hospitalises-en-medecine-chirurgie-ou-obstetrique-bilan-de-10-annees-d-enquete-nationale</guid>
+<title>Mesure de la satisfaction et de l’expérience rapportée par les patients hospitalisés en médecine, chirurgie ou obstétrique : bilan de 10 années d’enquête nationale</title>
+<link>https://www.has-sante.fr/jcms/p_4359284/fr/mesure-de-la-satisfaction-et-de-l-experience-rapportee-par-les-patients-hospitalises-en-medecine-chirurgie-ou-obstetrique-bilan-de-10-annees-d-enquete-nationale</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Le &lt;a href=&quot;https://www.has-sante.fr/jcms/p_4359213/fr/iqss-2026-e-satis-48h-mco-rapport-mesure-de-la-satisfaction-et-de-l-experience-rapportee-par-les-patients-hospitalises-en-medecine-chirurgie-ou-obstetrique-bilan-de-10-annees-d-enquete-nationale-2026&quot; title=&quot;IQSS 2026 - e-Satis +48h MCO : Rapport - Mesure de la satisfaction et de l’expérience rapportée par les patients hospitalisés en médecine chirurgie ou obstétrique - Bilan de 10 années d&apos;enquête nationale 2026&quot; class=&quot;ctxTooltipCard&quot; data-jalios-id=&quot;p_4359213&quot; target=&quot;_blank&quot;&gt; rapport &lt;/a&gt;&amp;#xa0;fait le bilan sur 10 ans du recueil e-Satis +48h MCO, de l’évolution de la participation des établissements de santé et des patients, et des résultats par établissements.&lt;br&gt;&#10;     Il présente les freins et les leviers constatés, et les évolutions envisageables de l’enquête.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 28 Aug 2026 11:19:06 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4105719/fr/gestion-perioperatoire-des-patients-sous-antithrombotiques</guid>
+<title>Gestion périopératoire des patients sous antithrombotiques</title>
+<link>https://www.has-sante.fr/jcms/p_4105719/fr/gestion-perioperatoire-des-patients-sous-antithrombotiques</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span role=&quot;group&quot; aria-label=&quot;Paragraphe de contrôle de contenu de texte enrichi&quot;&gt;&lt;span lang=&quot;FR-FR&quot; xml:lang=&quot;FR-FR&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;ContentControl SCXW96989885 BCX0&quot; role=&quot;group&quot; aria-label=&quot;Paragraphe de contrôle de contenu de texte enrichi&quot;&gt;&lt;span class=&quot;TextRun SCXW96989885 BCX0&quot; lang=&quot;FR-FR&quot; xml:lang=&quot;FR-FR&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW96989885 BCX0&quot;&gt;Il est fréquent que les patients sous anticoagulant ou antiplaquettaire aient besoin d&apos;une intervention. Malgré l&apos;existence de nombreuses recommandations pour gérer au mieux ces traitements en périopératoire, des défaillances surviennent, avec des conséquences potentiellement importantes. L&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span role=&quot;group&quot; aria-label=&quot;Paragraphe de contrôle de contenu de texte enrichi&quot;&gt;&lt;span lang=&quot;FR-FR&quot; xml:lang=&quot;FR-FR&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;ContentControl SCXW96989885 BCX0&quot; role=&quot;group&quot; aria-label=&quot;Paragraphe de contrôle de contenu de texte enrichi&quot;&gt;&lt;span class=&quot;TextRun SCXW96989885 BCX0&quot; lang=&quot;FR-FR&quot; xml:lang=&quot;FR-FR&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW96989885 BCX0&quot;&gt;a HAS propose dans la solution pour la sécurité du patient &quot;Gestion périopératoire des patients sous antithrombotiques. Une gestion partagée de la consultation, au bloc opératoire, jusqu&apos;au domicile.&quot; des actions à mettre en oeuvre pour limiter les risques pouvant survenir lors d&apos;une intervention sur un patient sous antithrombotiques.&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 25 Jun 2026 17:33:10 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4259839/fr/parcours-d-accompagnement-preventif-pap-et-dispositif-affections-de-longues-durees-ald-criteres-medicaux-d-admission-note-de-cadrage</guid>
+<title>Parcours d’accompagnement préventif (PAP) et dispositif affections de longues durées (ALD) : critères médicaux d’admission - Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_4259839/fr/parcours-d-accompagnement-preventif-pap-et-dispositif-affections-de-longues-durees-ald-criteres-medicaux-d-admission-note-de-cadrage</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;L&lt;strong&gt;a prévention en santé&lt;/strong&gt; est l’ensemble des actions menées dans le but d’améliorer la santé publique. L’objectif est d’éviter l’apparition de troubles ou maladies qui pourraient affecter la population et de faire progresser son état de santé général.&lt;/p&gt;&#10;   &lt;p&gt;L’article 54 de la LFSS pour 2026 prévoit la création d’un « parcours d’accompagnement préventif sur prescription médicale » pour les « assurés sociaux souffrant d’une pathologie à risque d’évolution vers une affection » de longue durée (ALD).&lt;/p&gt;&#10;   &lt;p&gt;Dans ce contexte, la Haute&amp;#xa0;Autorité de santé&amp;#xa0;(HAS)&amp;#xa0;a été saisie par le ministère des Solidarités et de la Santé afin d’identifier «&amp;#xa0;des critères médicaux ouvrant droit à une prise en charge au titre du statut créé par l’article 54 de la LFSS pour 2026 » dans le cadre d’un parcours d’accompagnement préventif (PAP).&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 30 Jul 2026 10:44:56 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3748990/fr/depistage-du-cytomegalovirus-au-1er-trimestre-de-la-grossesse-prise-en-charge-et-suivi</guid>
+<title>Dépistage du cytomégalovirus au 1er trimestre de la grossesse : prise en charge et suivi</title>
+<link>https://www.has-sante.fr/jcms/p_3748990/fr/depistage-du-cytomegalovirus-au-1er-trimestre-de-la-grossesse-prise-en-charge-et-suivi</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;La HAS précise le parcours de prise en charge face au risque d&apos;infection à cytomégalovirus (CMV) pendant la grossesse: les mesures d’hygiène à adopter dès le projet de grossesse pour toutes les femmes, l’interprétation des sérologies et la conduite à tenir en cas de primo-infection maternelle. Cette fiche détaille également les modalités de traitement, d’amniocentèse et de suivi obstétrical afin de réduire le risque de transmission au fœtus et de séquelles.&lt;/span&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 24 Nov 2025 13:28:39 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4264251/fr/methodes-de-mesure-d-impact-et-d-evaluation-economique-des-interventions-sociales-et-medico-sociales-etat-des-connaissances-et-perspectives-feuille-de-route</guid>
+<title>Méthodes de mesure d&apos;impact et d&apos;évaluation économique des interventions sociales et médico-sociales : état des connaissances et perspectives - Feuille de route</title>
+<link>https://www.has-sante.fr/jcms/p_4264251/fr/methodes-de-mesure-d-impact-et-d-evaluation-economique-des-interventions-sociales-et-medico-sociales-etat-des-connaissances-et-perspectives-feuille-de-route</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;La HAS engage un programme de travail pour définir les méthodes de mesure d’impact et d’évaluation économique applicables aux interventions sociales et médico-sociales.&amp;#xa0;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;&amp;#xa0;Cette feuille de route présente&amp;#xa0;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;les travaux&amp;#xa0;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;prévus&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt; :&amp;#xa0;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;état des connaissances, recense&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;ment&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;d&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;es initiatives existantes&amp;#xa0;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;et&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt; structuration des&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW137035828 BCX8&quot; data-ccp-parastyle=&quot;No Spacing&quot;&gt;orientations méthodologiques pour la mesure de l’impact et l’évaluation économique des interventions sociales et médico-sociales.&lt;/span&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 31 Jul 2026 09:37:39 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3601959/fr/revision-de-la-strategie-de-vaccination-contre-les-infections-invasives-a-pneumocoques-place-des-vaccins-a-haute-valence-prevenar-20-chez-les-nourrissons-les-enfants-et-les-adultes-et-capvaxive-chez-les-adultes</guid>
+<title>Révision de la  stratégie de  vaccination contre  les infections  invasives à  pneumocoques - Place des vaccins à haute valence PREVENAR 20 chez les  nourrissons, les enfants et les  adultes, et CAPVAXIVE chez les  adultes</title>
+<link>https://www.has-sante.fr/jcms/p_3601959/fr/revision-de-la-strategie-de-vaccination-contre-les-infections-invasives-a-pneumocoques-place-des-vaccins-a-haute-valence-prevenar-20-chez-les-nourrissons-les-enfants-et-les-adultes-et-capvaxive-chez-les-adultes</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La HAS définit la place des nouveaux vaccins disponibles dans un contexte d’évolution des infections et des sérotypes en circulation. Elle recommande désormais l’utilisation du vaccin PREVENAR 20 (VPC20) chez les nourrissons et les enfants à risque, et le recours préférentiel au CAPVAXIVE (VPC21) chez les adultes à risque et les personnes âgées de 65 ans et plus.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Mon, 14 Apr 2025 15:15:03 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4255465/fr/recueillir-et-prendre-en-compte-le-point-de-vue-des-enfants-de-la-naissance-a-6-ans</guid>
+<title>Recueillir et prendre en compte le point de vue des enfants de la naissance à 6 ans</title>
+<link>https://www.has-sante.fr/jcms/p_4255465/fr/recueillir-et-prendre-en-compte-le-point-de-vue-des-enfants-de-la-naissance-a-6-ans</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Ce document propose des repères pratiques, des méthodes et des outils pour recueillir le point de vue des jeunes et très jeunes enfants et mieux le prendre en compte dans les décisions et les accompagnements qui les concernent.&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Wed, 29 Jul 2026 17:13:01 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4231687/fr/maladie-coeliaque-diagnostic-chez-l-enfant-et-l-adulte</guid>
+<title>Maladie coeliaque : diagnostic chez l’enfant et l’adulte</title>
+<link>https://www.has-sante.fr/jcms/p_4231687/fr/maladie-coeliaque-diagnostic-chez-l-enfant-et-l-adulte</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La maladie cœliaque est une pathologie chronique auto-immune de l’intestin grêle induite par l’ingestion de gluten alimentaire chez des individus génétiquement prédisposés. Sa prévalence est estimée à environ 1&amp;#xa0;% mais la maladie reste encore largement sous diagnostiquée du fait de la grande diversité de ses manifestations cliniques voire de l’absence de symptôme.&amp;#xa0;&lt;/p&gt;&#10;   &lt;p&gt;Ces recommandations ont pour objectif d’améliorer le repérage et diagnostic de la maladie chez l’enfant et l’adulte, afin de permettre une prise en charge précoce et de prévenir la survenue de complications.&lt;/p&gt;&#10;   &lt;p&gt;Elles sont principalement destinées aux médecins généralistes, pédiatres, médecins de PMI, gastro-entérologues, médecins internistes et aux diététiciens.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 23 Jul 2026 11:20:07 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4238099/fr/sequencage-haut-debit-cible-du-gene-cyp2d6-dans-le-cadre-de-la-pharmacogenetique-de-l-eliglustat-indique-dans-la-maladie-de-gaucher-de-type-1-rapport-d-evaluation</guid>
+<title>Séquençage haut débit ciblé du gène CYP2D6 dans le cadre de la pharmacogénétique de l’éliglustat indiqué dans la maladie de Gaucher de type 1 - Rapport d&apos;évaluation</title>
+<link>https://www.has-sante.fr/jcms/p_4238099/fr/sequencage-haut-debit-cible-du-gene-cyp2d6-dans-le-cadre-de-la-pharmacogenetique-de-l-eliglustat-indique-dans-la-maladie-de-gaucher-de-type-1-rapport-d-evaluation</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Evaluer l’intérêt clinique de l’utilisation du SHD ciblé du gène &lt;em&gt;CYP2D6&lt;/em&gt; dans la pharmacogénétique de l’éliglustat&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 24 Jul 2026 12:22:33 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4202356/fr/interet-des-techniques-d-amplification-des-acides-nucleiques-taan-multiplex-dans-la-prise-en-charge-medicale-du-sepsis</guid>
+<title>Intérêt des techniques d’amplification des acides nucléiques (TAAN) multiplex dans la prise en charge médicale du sepsis</title>
+<link>https://www.has-sante.fr/jcms/p_4202356/fr/interet-des-techniques-d-amplification-des-acides-nucleiques-taan-multiplex-dans-la-prise-en-charge-medicale-du-sepsis</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La Haute Autorité de santé (HAS) a évalué l’intérêt des techniques d’amplification des acides nucléiques (TAAN) dans la prise en charge du sepsis ou du choc septique sans autre point d’appel infectieux. Elle est favorable à l’inscription à la NABM d’une TAAN multiplex sur hémocultures positives, proposant un panel bactérien/&lt;em&gt;Candida&lt;/em&gt;, chez les patients hospitalisés à haut risque de bactéries multirésistantes et les enfants de moins de 6 mois. Ce test vise à accélérer l’identification des agents infectieux et de certains marqueurs de résistance afin d’adapter plus précocement le traitement. Il complète, sans les remplacer, la culture et l’antibiogramme ou l’antifongigramme. Les TAAN simplex sur sang conservent une place dans certaines situations ciblées.&amp;#xa0;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 17 Jul 2026 15:15:03 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4231706/fr/strategie-de-vaccination-contre-la-covid-19-place-du-vaccin-arnm-comirnaty-10-g-chez-les-enfants-ages-de-6-mois-a-4-ans-dans-la-strategie-vaccinale-en-remplacement-de-la-formulation-3-g</guid>
+<title>Stratégie de vaccination contre la Covid-19. Place du vaccin ARNm COMIRNATY 10 µg chez les enfants âgés de 6 mois à 4 ans dans la stratégie vaccinale en remplacement de la formulation 3 µg</title>
+<link>https://www.has-sante.fr/jcms/p_4231706/fr/strategie-de-vaccination-contre-la-covid-19-place-du-vaccin-arnm-comirnaty-10-g-chez-les-enfants-ages-de-6-mois-a-4-ans-dans-la-strategie-vaccinale-en-remplacement-de-la-formulation-3-g</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La HAS évalue la place du vaccin à ARNm COMIRNATY 10 µg (Pfizer) contre la COVID-19 chez les nourrissons et enfants âgés de 6 mois à 4 ans. Elle considère que ce vaccin peut être utilisé dans le cadre de son AMM en remplacement de la formulation pédiatrique 3 µg chez les enfants à risque de forme grave ou vivant dans l&apos;entourage de personnes immunodéprimées&lt;/p&gt;&#10;   &lt;p&gt;&amp;#xa0;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 23 Jul 2026 11:50:19 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4231835/fr/renforcer-l-acceptabilite-et-l-utilisation-du-calcul-economique-dans-la-decision-publique-en-sante-note-de-cadrage</guid>
+<title>Renforcer l&apos;acceptabilité et l&apos;utilisation du calcul économique dans la décision publique en santé – Note de cadrage</title>
+<link>https://www.has-sante.fr/jcms/p_4231835/fr/renforcer-l-acceptabilite-et-l-utilisation-du-calcul-economique-dans-la-decision-publique-en-sante-note-de-cadrage</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Ce projet vise à clarifier et renforcer la place du calcul économique dans la décision publique en santé, en particulier pour la tarification des produits de santé et l’adoption des interventions de prévention et de promotion de la santé. Il est attendu que cette réflexion et les préconisations qui en découleront participent à une meilleure compréhension de ce qu’est le calcul économique en santé, afin de renforcer son utilisation dans la décision publique.&lt;/p&gt;&#10;   &lt;p&gt;En particulier, ce travail apportera un éclairage sur trois problématiques.&lt;/p&gt;&#10;   &lt;ul&gt;&#10;    &lt;li&gt;Faciliter l’appropriation des avis économiques relatifs aux produits de santé et du raisonnement économique pour l’adoption des interventions de PPS.&lt;/li&gt;&#10;    &lt;li&gt;Identifier les caractéristiques des produits de santé et des interventions de santé publique pour lesquels le calcul économique est le plus pertinent.&lt;/li&gt;&#10;    &lt;li&gt;Donner des clés d’interprétation des résultats du calcul économique en santé.&lt;/li&gt;&#10;   &lt;/ul&gt;&#10;   &lt;p&gt;Ce travail conjoint de la Commission d’évaluation économique et de santé publique (CEESP) et du Service évaluation économique (SEE) de la HAS mobilise plusieurs méthodes en fonction des questions traitées&amp;#xa0;: recherche documentaire, focus groupe, consultation d’experts, appel à contributions des acteurs du système de santé ou de l’évaluation économique en santé.&lt;/p&gt;&#10;   &lt;p&gt;Le projet donnera lieu à deux rapports de synthèse et de préconisations, respectivement consacrés à la tarification des produits de santé et à la décision en santé publique.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 23 Jul 2026 16:36:23 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4202370/fr/determination-des-actes-d-analyse-du-systeme-hla-couvrant-l-activite-et-le-suivi-en-routine-d-une-greffe</guid>
+<title>Détermination des actes d’analyse du système HLA couvrant l’activité et le suivi en routine d’une greffe</title>
+<link>https://www.has-sante.fr/jcms/p_4202370/fr/determination-des-actes-d-analyse-du-systeme-hla-couvrant-l-activite-et-le-suivi-en-routine-d-une-greffe</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Cette évaluation technologique visait à déterminer la liste des actes de biologie médicale du système HLA couvrant en pré-, péri- et post-greffe l’activité et le suivi en routine d&apos;une transplantation d’organes ou d&apos;une allogreffe de cellules souches hématopoïétiques de l’adulte et de l’enfant en vue de proposer leur inscription au remboursement par l&apos;Assurance maladie. Une seconde liste d&apos;actes d&apos;analyse du système HLA à ne pas inscrire à la nomenclature car techniquement obsolète ou exposant à une perte de chance les patients greffés a aussi été tirée de ce travail.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Fri, 17 Jul 2026 15:38:47 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4159132/fr/label-flash-securite-patient-complications-infectieuses-liees-aux-instillations-endovesicales-de-bcg-bien-les-connaitre-pour-mieux-les-reconnaitre</guid>
+<title>Label - Flash Sécurité Patient – « Complications infectieuses liées aux instillations endovésicales de BCG. Bien les connaître pour mieux les reconnaître »</title>
+<link>https://www.has-sante.fr/jcms/p_4159132/fr/label-flash-securite-patient-complications-infectieuses-liees-aux-instillations-endovesicales-de-bcg-bien-les-connaitre-pour-mieux-les-reconnaitre</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Les instillations endovésicales de BCG peuvent être à l&apos;origine de complications infectieuses parfois graves (BCGite), dont le diagnostic est particulièrement complexe, pouvant mener à des retards de prise en charge.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 9 Jul 2026 11:17:53 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3701698/fr/grippe-saisonniere-evaluation-de-la-pertinence-d-une-obligation-vaccinale</guid>
+<title>Grippe saisonnière : Évaluation de la pertinence d&apos;une obligation vaccinale</title>
+<link>https://www.has-sante.fr/jcms/p_3701698/fr/grippe-saisonniere-evaluation-de-la-pertinence-d-une-obligation-vaccinale</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Dans le cadre d’une saisine ministérielle, la HAS a évalué la pertinence d’une obligation vaccinale annuelle contre la grippe saisonnière. Elle recommande le maintien de la recommandation vaccinale antigrippale en vigueur pour les personnes âgées en collectivité, sans obligation vaccinale. Pour les professionnels des secteurs sanitaire et médico-social, la HAS recommande d’instaurer progressivement une obligation vaccinale en priorisant les EHPAD et USLD.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Wed, 22 Oct 2025 15:30:39 +0200</pubDate>
+</item>
+</channel>
+</rss>
+

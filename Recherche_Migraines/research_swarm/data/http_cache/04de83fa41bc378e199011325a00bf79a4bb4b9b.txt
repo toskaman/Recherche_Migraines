@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+<rss version="2.0">
+<channel>
+<title>HAS - Avis sur les médicaments</title>
+<link>https://www.has-sante.fr/</link>
+<description></description>
+<language>fr</language>
+<lastBuildDate>Thu, 17 Dec 2026 13:49:47 +0100</lastBuildDate>
+<generator>JCMS 10.0.8 (build-202610121134) add-pack AddPack_HAS (https://www.jalios.com/)</generator>
+<copyright>© 2019 - Haute Autorité de santé</copyright>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere</guid>
+<title>Stratégies de vaccination contre la COVID-19 et la grippe saisonnière</title>
+<link>https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La COVID-19 et la grippe saisonnière peuvent être graves chez les personnes âgées. mCOMBRIAX est un vaccin combiné indiqué pour l’immunisation active contre la grippe saisonnière et la COVID-19 chez les personnes âgées de 50 ans et plus.&amp;#xa0; Le laboratoire Moderna revendique l’utilisation préférentielle pour la vaccination contre la grippe saisonnière chez les personnes âgées de 65 ans et plus, au même titre qu’EFLUELDA et FLUAD. La HAS ne recommande pas à ce stade son intégration à la stratégie antigrippale, en l’absence notamment de données d’efficacité clinique propres à ce vaccin et une réactogénicité plus fréquente.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 3 Dec 2026 16:20:42 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4633383/fr/medimex-exametazime</guid>
+<title>MEDIMEX (examétazime)</title>
+<link>https://www.has-sante.fr/jcms/p_4633383/fr/medimex-exametazime</link>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 15:32:03 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3644419/fr/dovprela-pretomanide</guid>
+<title>DOVPRELA (prétomanide)</title>
+<link>https://www.has-sante.fr/jcms/p_3644419/fr/dovprela-pretomanide</link>
+<description></description>
+<pubDate>Wed, 10 Sep 2025 10:56:43 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3453050/fr/zepzelca-lurbinectedine</guid>
+<title>ZEPZELCA (lurbinectédine)</title>
+<link>https://www.has-sante.fr/jcms/p_3453050/fr/zepzelca-lurbinectedine</link>
+<description></description>
+<pubDate>Tue, 18 Jul 2023 18:25:21 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2985590/fr/nanogam-immunoglobuline-humaine-normale</guid>
+<title>NANOGAM (immunoglobuline humaine normale)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2985590/fr/nanogam-immunoglobuline-humaine-normale</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:58:10 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3143419/fr/namuscla-mexiletine</guid>
+<title>NAMUSCLA (mexilétine)</title>
+<link>https://www.has-sante.fr/jcms/p_3143419/fr/namuscla-mexiletine</link>
+<description></description>
+<pubDate>Fri, 20 Dec 2019 13:37:35 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal</guid>
+<title>ATTROGY (diflunisal)</title>
+<link>https://www.has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal</link>
+<description></description>
+<pubDate>Thu, 10 Dec 2026 09:49:37 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev</guid>
+<title>Élaboration d’une stratégie vaccinale contre l’encéphalite à tiques (TBE) chez les sujets à risque d’exposition au virus de l’encéphalite à tiques (TBEV)</title>
+<link>https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;Face à l’augmentation du nombre de cas autochtones d’encéphalite à tiques et à l’extension des zones de circulation du virus en France, la Haute Autorité de santé définit une stratégie vaccinale ciblée qui distingue les expositions professionnelles et non professionnelles. La vaccination est recommandée aux professionnels exposés à un risque élevé de piqûres de tiques dans les régions de circulation active du virus et peut être proposée, dès l’âge de 3 ans, après évaluation individuelle du risque, aux personnes exposées dans leur lieu de résidence, lors de séjours ou d’activités de loisirs. Elle complète les mesures de protection contre les piqûres de tiques et de prévention de l’exposition alimentaire.&lt;sup&gt; &lt;/sup&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 2 Oct 2025 14:14:03 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4630627/fr/yeytuo-lenacapavir</guid>
+<title>YEYTUO (lénacapavir)</title>
+<link>https://www.has-sante.fr/jcms/p_4630627/fr/yeytuo-lenacapavir</link>
+<description></description>
+<pubDate>Wed, 9 Dec 2026 17:14:51 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4630596/fr/klisyri-tirbanibuline</guid>
+<title>KLISYRI (tirbanibuline)</title>
+<link>https://www.has-sante.fr/jcms/p_4630596/fr/klisyri-tirbanibuline</link>
+<description></description>
+<pubDate>Wed, 9 Dec 2026 16:44:07 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2985089/fr/famotidine-famotidine</guid>
+<title>FAMOTIDINE (famotidine)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2985089/fr/famotidine-famotidine</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:57:40 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3592975/fr/tepezza-teprotumumab</guid>
+<title>TEPEZZA (téprotumumab)</title>
+<link>https://www.has-sante.fr/jcms/p_3592975/fr/tepezza-teprotumumab</link>
+<description></description>
+<pubDate>Tue, 25 Feb 2025 15:46:21 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3859992/fr/rezdiffra-resmetirom</guid>
+<title>REZDIFFRA (resmétirom)</title>
+<link>https://www.has-sante.fr/jcms/p_3859992/fr/rezdiffra-resmetirom</link>
+<description></description>
+<pubDate>Wed, 11 Feb 2026 16:41:02 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19</guid>
+<title>Stratégie de vaccination contre la COVID-19</title>
+<link>https://www.has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19</link>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;La Haute Autorité de santé (HAS) intègre le vaccin à ARN messager mNEXSPIKE dans la stratégie vaccinale contre la COVID-19 en France, chez les personnes âgées de 30 ans et plus pour lesquelles la vaccination est recommandée. En raison des données très limitées disponibles pendant la grossesse, son utilisation n’est pas recommandée chez les femmes enceintes. Ce nouveau vaccin contribue à diversifier l’offre vaccinale contre la COVID-19.&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Thu, 3 Dec 2026 16:14:13 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2983547/fr/xolair-omalizumab</guid>
+<title>XOLAIR (omalizumab)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2983547/fr/xolair-omalizumab</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:56:22 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3472190/fr/opzelura-ruxolitinib</guid>
+<title>OPZELURA (ruxolitinib)</title>
+<link>https://www.has-sante.fr/jcms/p_3472190/fr/opzelura-ruxolitinib</link>
+<description></description>
+<pubDate>Thu, 9 Nov 2023 14:31:55 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4627738/fr/makmorsa-mexiletine</guid>
+<title>MAKMORSA (mexilétine)</title>
+<link>https://www.has-sante.fr/jcms/p_4627738/fr/makmorsa-mexiletine</link>
+<description></description>
+<pubDate>Fri, 4 Dec 2026 12:06:42 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2982864/fr/keytruda-pembrolizumab</guid>
+<title>KEYTRUDA (pembrolizumab)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2982864/fr/keytruda-pembrolizumab</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:55:57 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3868221/fr/voquily-melatonine</guid>
+<title>VOQUILY (mélatonine)</title>
+<link>https://www.has-sante.fr/jcms/p_3868221/fr/voquily-melatonine</link>
+<description></description>
+<pubDate>Fri, 20 Feb 2026 15:52:16 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2983812/fr/penthrox-methoxyflurane</guid>
+<title>PENTHROX (méthoxyflurane)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2983812/fr/penthrox-methoxyflurane</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:56:34 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3806165/fr/ricimed-fragments-f-ab-2-d-immunoglobuline-equine-anti-ricine</guid>
+<title>RICIMED (fragments F(ab&apos;)2 d’immunoglobuline équine anti-ricine)</title>
+<link>https://www.has-sante.fr/jcms/p_3806165/fr/ricimed-fragments-f-ab-2-d-immunoglobuline-equine-anti-ricine</link>
+<description></description>
+<pubDate>Thu, 18 Dec 2025 14:55:35 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4023264/fr/kygevvi-doxecitine/doxribtimine</guid>
+<title>KYGEVVI (doxécitine/doxribtimine) </title>
+<link>https://www.has-sante.fr/jcms/p_4023264/fr/kygevvi-doxecitine/doxribtimine</link>
+<description></description>
+<pubDate>Thu, 28 May 2026 11:32:40 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4621193/fr/paxneury-guanfacine</guid>
+<title>PAXNEURY (guanfacine)</title>
+<link>https://www.has-sante.fr/jcms/p_4621193/fr/paxneury-guanfacine</link>
+<description></description>
+<pubDate>Fri, 27 Nov 2026 09:59:59 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3368574/fr/zokinvy-lonafarnib</guid>
+<title>ZOKINVY (lonafarnib)</title>
+<link>https://www.has-sante.fr/jcms/p_3368574/fr/zokinvy-lonafarnib</link>
+<description></description>
+<pubDate>Thu, 22 Sep 2022 14:17:40 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3508336/fr/winrevair-sotatercept</guid>
+<title>WINREVAIR (sotatercept)</title>
+<link>https://www.has-sante.fr/jcms/p_3508336/fr/winrevair-sotatercept</link>
+<description></description>
+<pubDate>Mon, 15 Apr 2024 15:28:08 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3633425/fr/welireg-belzutifan</guid>
+<title>WELIREG (belzutifan)</title>
+<link>https://www.has-sante.fr/jcms/p_3633425/fr/welireg-belzutifan</link>
+<description></description>
+<pubDate>Fri, 27 Jun 2025 11:01:21 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3304529/fr/voxzogo-vosoritide</guid>
+<title>VOXZOGO (vosoritide)</title>
+<link>https://www.has-sante.fr/jcms/p_3304529/fr/voxzogo-vosoritide</link>
+<description></description>
+<pubDate>Mon, 13 Dec 2021 15:03:24 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3341919/fr/uplizna-inebilizumab</guid>
+<title>UPLIZNA (inebilizumab)</title>
+<link>https://www.has-sante.fr/jcms/p_3341919/fr/uplizna-inebilizumab</link>
+<description></description>
+<pubDate>Mon, 30 May 2022 16:41:48 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3202655/fr/ultomiris-ravulizumab</guid>
+<title>ULTOMIRIS (ravulizumab)</title>
+<link>https://www.has-sante.fr/jcms/p_3202655/fr/ultomiris-ravulizumab</link>
+<description></description>
+<pubDate>Tue, 22 Sep 2020 15:21:12 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3342049/fr/trodelvy-sacituzumab-govitecan</guid>
+<title>TRODELVY (sacituzumab govitecan)</title>
+<link>https://www.has-sante.fr/jcms/p_3342049/fr/trodelvy-sacituzumab-govitecan</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Tue, 31 May 2022 11:59:17 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3467581/fr/tibsovo-ivosidenib</guid>
+<title>TIBSOVO (ivosidenib)</title>
+<link>https://www.has-sante.fr/jcms/p_3467581/fr/tibsovo-ivosidenib</link>
+<description></description>
+<pubDate>Wed, 11 Oct 2023 14:33:15 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3318768/fr/tavneos-avacopan</guid>
+<title>TAVNEOS (avacopan)</title>
+<link>https://www.has-sante.fr/jcms/p_3318768/fr/tavneos-avacopan</link>
+<description></description>
+<pubDate>Tue, 22 Feb 2022 11:06:05 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3333296/fr/scemblix-asciminib</guid>
+<title>SCEMBLIX (asciminib)</title>
+<link>https://www.has-sante.fr/jcms/p_3333296/fr/scemblix-asciminib</link>
+<description></description>
+<pubDate>Wed, 20 Apr 2022 12:31:10 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3337170/fr/rybrevant-amivantamab</guid>
+<title>RYBREVANT (amivantamab)</title>
+<link>https://www.has-sante.fr/jcms/p_3337170/fr/rybrevant-amivantamab</link>
+<description></description>
+<pubDate>Mon, 2 May 2022 13:36:44 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2982912/fr/opdivo-nivolumab</guid>
+<title>OPDIVO (nivolumab)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2982912/fr/opdivo-nivolumab</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:55:59 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3312628/fr/minjuvi-tafasitamab</guid>
+<title>MINJUVI (tafasitamab)</title>
+<link>https://www.has-sante.fr/jcms/p_3312628/fr/minjuvi-tafasitamab</link>
+<description></description>
+<pubDate>Fri, 28 Jan 2022 13:45:25 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2984289/fr/lenvima-lenvatinib</guid>
+<title>LENVIMA (lenvatinib)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2984289/fr/lenvima-lenvatinib</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:56:57 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3312656/fr/kimmtrak-tebentafusp</guid>
+<title>KIMMTRAK (tébentafusp)</title>
+<link>https://www.has-sante.fr/jcms/p_3312656/fr/kimmtrak-tebentafusp</link>
+<description></description>
+<pubDate>Fri, 28 Jan 2022 14:04:34 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2984024/fr/jakavi-ruxolitinib</guid>
+<title>JAKAVI (ruxolitinib)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2984024/fr/jakavi-ruxolitinib</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:56:44 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3273604/fr/enhertu-trastuzumab-deruxtecan</guid>
+<title>ENHERTU (trastuzumab déruxtécan)</title>
+<link>https://www.has-sante.fr/jcms/p_3273604/fr/enhertu-trastuzumab-deruxtecan</link>
+<description></description>
+<pubDate>Wed, 23 Jun 2021 15:19:29 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2983161/fr/dupixent-dupilumab</guid>
+<title>DUPIXENT (dupilumab)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2983161/fr/dupixent-dupilumab</link>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:56:07 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2982892/fr/crysvita-burosumab</guid>
+<title>CRYSVITA (burosumab)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2982892/fr/crysvita-burosumab</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:55:59 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3242313/fr/ayvakyt-avapritinib</guid>
+<title>AYVAKYT (avapritinib)</title>
+<link>https://www.has-sante.fr/jcms/p_3242313/fr/ayvakyt-avapritinib</link>
+<description></description>
+<pubDate>Thu, 11 Mar 2021 15:17:38 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3395883/fr/amvuttra-vutrisiran</guid>
+<title>AMVUTTRA (vutrisiran)</title>
+<link>https://www.has-sante.fr/jcms/p_3395883/fr/amvuttra-vutrisiran</link>
+<description></description>
+<pubDate>Tue, 13 Dec 2022 15:53:40 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3284942/fr/abecma-idecabtagene-vicleucel</guid>
+<title>ABECMA (idecabtagene vicleucel)</title>
+<link>https://www.has-sante.fr/jcms/p_3284942/fr/abecma-idecabtagene-vicleucel</link>
+<description></description>
+<pubDate>Mon, 6 Sep 2021 11:25:34 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2983729/fr/prostatep-fluorocholine-18f</guid>
+<title>PROSTATEP (fluorocholine (18F))</title>
+<link>https://www.has-sante.fr/jcms/pprd_2983729/fr/prostatep-fluorocholine-18f</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:56:31 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4614476/fr/datroway-datopotamab-deruxtecan</guid>
+<title>DATROWAY (datopotamab déruxtécan)</title>
+<link>https://www.has-sante.fr/jcms/p_4614476/fr/datroway-datopotamab-deruxtecan</link>
+<description></description>
+<pubDate>Fri, 20 Nov 2026 14:25:51 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_4611635/fr/velarudis-mycobacterium-bovis-bcg-bacille-de-calmette-guerin-souche-danoise-1331-vivant-attenue</guid>
+<title>VELARUDIS (Mycobacterium Bovis BCG (bacille de Calmette-Guérin), souche danoise 1331, vivant atténué)</title>
+<link>https://www.has-sante.fr/jcms/p_4611635/fr/velarudis-mycobacterium-bovis-bcg-bacille-de-calmette-guerin-souche-danoise-1331-vivant-attenue</link>
+<description></description>
+<pubDate>Tue, 17 Nov 2026 16:04:38 +0100</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2983529/fr/omnipaque-iohexol</guid>
+<title>OMNIPAQUE (iohexol)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2983529/fr/omnipaque-iohexol</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:56:21 +0200</pubDate>
+</item>
+<item>
+<guid>https://www.has-sante.fr/jcms/pprd_2984836/fr/carbaglu-acide-carglumique</guid>
+<title>CARBAGLU (acide carglumique)</title>
+<link>https://www.has-sante.fr/jcms/pprd_2984836/fr/carbaglu-acide-carglumique</link>
+<author>noreply@has-sante.fr</author>
+<description></description>
+<pubDate>Wed, 12 Jun 2019 15:57:25 +0200</pubDate>
+</item>
+</channel>
+</rss>
+

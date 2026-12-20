@@ -1,0 +1,61 @@
+{
+  "genere_le": "2026-12-17T15:31:55+00:00",
+  "cycle": 32,
+  "statut": "alerte",
+  "alertes": [
+    "Cycle partiel : verify, test, neon.",
+    "Analyse Neon indisponible : Réponse Gemini Neon inexploitable : sections manquantes (1, 2, 3, 4, 5, 6) ; 53 caractères reçus ; extrait : « Je ne sui.",
+    "Marge du prompt faible : 3568 caractères (seuil 5000).",
+    "Sources joignables mais contenu ancien : SFEMC, SFETD, HAS.",
+    "Silence prolongé (seuil 3 cycles) : SFETD (13 cycles), HAS (13 cycles)."
+  ],
+  "indicateurs": {
+    "duree_cycle_s": 909.0,
+    "duree_neon_s": 321.5,
+    "neon_statut": "erreur",
+    "prompt_chars": 38432,
+    "marge_prompt_chars": 3568,
+    "sources_vides": [],
+    "sources_erreur": [],
+    "sources_contenu_ancien": [
+      "SFEMC",
+      "SFETD",
+      "HAS"
+    ],
+    "sources_sans_date": [],
+    "sources_dernier_element_recent": {
+      "Open Medic (Assurance Maladie)": "2026-12-17",
+      "eDOL-CephaMig (Fondation Analgesia / SFEMC)": "2026-12-17",
+      "MIG-ESND (Health Data Hub)": "2026-12-17",
+      "ANSM": "2026-12-17",
+      "La Voix des Migraineux": "2026-11-23",
+      "EndoFrance": "2026-12-05",
+      "AFC (Association Française des Céphalées)": "2026-11-05",
+      "HAL": "2026-01-01",
+      "Thèses et mémoires (HAL/TEL)": "2026-01-01"
+    },
+    "silences_prolonges": [
+      {
+        "source": "SFETD",
+        "cycles": 13
+      },
+      {
+        "source": "HAS",
+        "cycles": 13
+      }
+    ],
+    "cycle_interrompu": false,
+    "prochaine_etape": "",
+    "age_rapport_heures": 0.0,
+    "rapport": "G:\\Recherche_Migraines\\RAPPORT_ESSAIM.md"
+  },
+  "seuils": {
+    "duree_cycle_s": 1800,
+    "duree_neon_s": 1200,
+    "marge_prompt_chars": 5000,
+    "age_rapport_heures": 8.0,
+    "silence_sources_cycles": 3,
+    "fraicheur_sources_jours": 365,
+    "budget_cycle_s": 2400
+  }
+}

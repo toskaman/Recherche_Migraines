@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+<rss version="2.0">
+<channel>
+<title>HAS - Actualité</title>
+<link>https://www.has-sante.fr/</link>
+<description></description>
+<language>fr</language>
+<lastBuildDate>Thu, 17 Dec 2026 13:25:19 +0100</lastBuildDate>
+<generator>JCMS 10.0.8 (build-202610121134) add-pack AddPack_HAS (https://www.jalios.com/)</generator>
+<copyright>© 2019 - Haute Autorité de santé</copyright>
+<item>
+<guid>https://www.has-sante.fr/jcms/p_3529688/fr/accreditation-des-medecins-et-des-equipes-medicales-la-has-vient-a-votre-rencontre</guid>
+<title>Accréditation des médecins et des équipes médicales : la HAS vient à votre rencontre</title>
+<link>https://www.has-sante.fr/jcms/p_3529688/fr/accreditation-des-medecins-et-des-equipes-medicales-la-has-vient-a-votre-rencontre</link>
+<author>s.pedrosa@has-sante.fr</author>
+<description>&lt;html&gt;&#10; &lt;head&gt;&lt;/head&gt;&#10; &lt;body&gt;&#10;  &lt;div class=&quot;wysiwyg feed&quot;&gt;&#10;   &lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;La Haute Autorité de santé (HAS) se mobilise dans le cadre de la &lt;/span&gt;&lt;a href=&quot;https://www.has-sante.fr/jcms/p_3516983/fr/ameliorer-la-securite-des-patients-et-des-residents-feuille-de-route-2023-2025&quot;&gt;&lt;span data-contrast=&quot;none&quot;&gt;feuille de route nationale 2023-2025 du Ministère de la Santé et de la Prévention « Améliorer la sécurité des patients et des résidents »&lt;/span&gt;&lt;/a&gt;&lt;span data-contrast=&quot;none&quot;&gt;.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:2,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335557856&amp;quot;:16777215,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240,&amp;quot;335559740&amp;quot;:336}&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;/p&gt;&#10;   &lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;Une des actions menées a pour but de renforcer la communication sur le programme d’accréditation des médecins et des équipes médicales, notamment auprès des professionnels concernés. Ainsi, la HAS propose de venir à leur rencontre, dans leur établissement, pour échanger sur la démarche, partager des expériences d’équipes accréditées et répondre à leurs questions (dont l’articulation avec d’autres dispositifs tels que la certification des ES ou la certification périodique des professionnels de santé).  &lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:2,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335557856&amp;quot;:16777215,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240,&amp;quot;335559740&amp;quot;:336}&quot;&gt;&amp;#xa0;&lt;/span&gt;&lt;/p&gt;&#10;  &lt;/div&gt;&#10; &lt;/body&gt;&#10;&lt;/html&gt;</description>
+<pubDate>Tue, 9 Jul 2024 15:09:21 +0200</pubDate>
+</item>
+</channel>
+</rss>
+
