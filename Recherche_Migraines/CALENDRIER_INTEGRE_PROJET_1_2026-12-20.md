@@ -1,6 +1,6 @@
 # Calendrier intégré du Projet 1 — du COPIL à la première inclusion
 
-**Date :** 20 décembre 2026 · **Version :** 0.1 · **Statut :** document interne de planification, **non validé**, publié comme document de travail dans le dépôt public. **Aucune action n'est lancée** : aucun envoi, contact, dépôt, recrutement, pré-criblage, collecte ou test sur données réelles. Le protocole de revue systématique vivante v1.1 et son manifeste sont inchangés.
+**Date :** 20 décembre 2026 · **Version :** 0.1 · **Statut :** document de travail de planification, **non validé**, publié dans le dépôt public. **Aucune action n'est lancée** : aucun envoi, contact, dépôt, recrutement, pré-criblage, collecte ou test sur données réelles. Le protocole de revue systématique vivante v1.1 et son manifeste sont inchangés.
 
 **Objet :** ordonner le chemin du **Projet 1** (pilote observationnel de faisabilité sur 3 cycles, 150–350 k€, 18 conditions) depuis le COPIL jusqu'à la première inclusion : jalons, prérequis, pilote unique par jalon, responsables à désigner et chemin critique. Il ne planifie ni le Projet 2 (« Ma fiche Migraine & Cycle », 10 000 €) ni la conduite complète après la première inclusion.
 

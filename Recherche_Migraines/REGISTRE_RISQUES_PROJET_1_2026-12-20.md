@@ -1,6 +1,6 @@
 # Registre des risques du Projet 1 — pilote de faisabilité sur 3 cycles
 
-**Date :** 20 décembre 2026 · **Version :** 0.1 · **Statut :** document interne de gestion des risques, **non validé**, publié comme document de travail dans le dépôt public. **Aucune action n'est lancée** : aucun envoi, contact, dépôt, recrutement, pré-criblage, collecte ou test sur données réelles. Le protocole de revue systématique vivante v1.1 et son manifeste sont inchangés.
+**Date :** 20 décembre 2026 · **Version :** 0.1 · **Statut :** document de travail de gestion des risques, **non validé**, publié dans le dépôt public. **Aucune action n'est lancée** : aucun envoi, contact, dépôt, recrutement, pré-criblage, collecte ou test sur données réelles. Le protocole de revue systématique vivante v1.1 et son manifeste sont inchangés.
 
 **Objet :** identifier les risques du **Projet 1** (pilote observationnel de faisabilité sur 3 cycles, 150–350 k€, 18 conditions), les coter, définir un signe d'alerte observable, une mesure de réduction et un responsable à désigner pour chacun. Le registre couvre l'ensemble du Projet 1, du COPIL jusqu'à l'analyse et à la diffusion, avec une attention prioritaire aux risques qui conditionnent la première inclusion.
 

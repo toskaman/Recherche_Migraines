@@ -26,7 +26,7 @@ Recherche_Migraines/
 ├── DOSSIER_QUALIFICATION_COMPARE_DRCI_DPO_2026-12-20.md
 ├── CALENDRIER_INTEGRE_PROJET_1_2026-12-20.md
 ├── REGISTRE_RISQUES_PROJET_1_2026-12-20.md
-├── ... (44 documents à la racine de Recherche_Migraines/)
+├── ... (44 fichiers au total à la racine de Recherche_Migraines/, dont les 9 ci-dessus)
 ├── figures/          # 4 figures PNG
 └── research_swarm/   # outil Python de veille, tests et base bibliographique
 ```
