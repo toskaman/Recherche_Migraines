@@ -61,6 +61,7 @@ class AgentContext:
     client: object
     topic: str = config.DEFAULT_TOPIC
     queries: list = field(default_factory=lambda: list(config.DEFAULT_QUERIES))
+    scope: str = config.DEFAULT_SCOPE
     neon_queries: list = field(default_factory=list)
     max_papers: int = config.DEFAULT_MAX_PAPERS
     max_trials: int = config.DEFAULT_MAX_TRIALS
@@ -144,14 +145,20 @@ def _trial_text(trial: dict) -> str:
     ])
 
 
-def is_relevant_publication(pub: dict) -> bool:
-    text = _publication_text(pub)
-    return bool(RELEVANT_MIGRAINE_RE.search(text) and RELEVANT_CYCLE_RE.search(text))
+def _is_relevant_text(text: str, scope: str) -> bool:
+    if not RELEVANT_MIGRAINE_RE.search(text):
+        return False
+    if str(scope or config.DEFAULT_SCOPE) == "migraine":
+        return True
+    return bool(RELEVANT_CYCLE_RE.search(text))
 
 
-def is_relevant_trial(trial: dict) -> bool:
-    text = _trial_text(trial)
-    return bool(RELEVANT_MIGRAINE_RE.search(text) and RELEVANT_CYCLE_RE.search(text))
+def is_relevant_publication(pub: dict, scope: str = config.DEFAULT_SCOPE) -> bool:
+    return _is_relevant_text(_publication_text(pub), scope)
+
+
+def is_relevant_trial(trial: dict, scope: str = config.DEFAULT_SCOPE) -> bool:
+    return _is_relevant_text(_trial_text(trial), scope)
 
 
 # ---------------------------------------------------------------------------
@@ -215,28 +222,28 @@ class ScoutAgent:
             return _query_job(
                 "pubmed", SCOPE_PUBLICATION, ctx.queries,
                 lambda query: search_pubmed(ctx.client, query, retmax=ctx.max_papers),
-                is_relevant_publication, details=pubmed_details,
+                lambda item: is_relevant_publication(item, ctx.scope), details=pubmed_details,
             )
 
         def ctgov_job():
             return _query_job(
                 "ctgov", SCOPE_TRIAL, ctx.queries,
                 lambda query: search_ctgov(ctx.client, query, page_size=ctx.max_trials),
-                is_relevant_trial, details=ctgov_details,
+                lambda item: is_relevant_trial(item, ctx.scope), details=ctgov_details,
             )
 
         def openalex_job():
             return _query_job(
                 "openalex", SCOPE_PUBLICATION, ctx.queries[:2],
                 lambda query: search_openalex(ctx.client, query, per_page=ctx.max_papers),
-                is_relevant_publication, details=openalex_details,
+                lambda item: is_relevant_publication(item, ctx.scope), details=openalex_details,
             )
 
         def preprints_job():
             return _query_job(
                 "europepmc", SCOPE_PUBLICATION, ctx.queries,
                 lambda query: search_epmc_preprints(ctx.client, query, page_size=ctx.max_preprints),
-                is_relevant_publication, details=epmc_details,
+                lambda item: is_relevant_publication(item, ctx.scope), details=epmc_details,
             )
 
         france_query = str(getattr(config, "FRANCE_WATCH_CONDITION", "migraine") or "migraine")
@@ -276,14 +283,14 @@ class ScoutAgent:
             return _query_job(
                 "ctis", SCOPE_TRIAL, ctx.queries[:2],
                 lambda query: search_ctis(ctx.client, query),
-                is_relevant_trial, details=ctis_details,
+                lambda item: is_relevant_trial(item, ctx.scope), details=ctis_details,
             )
 
         def ictrp_job():
             return _query_job(
                 "ictrp", SCOPE_TRIAL, ctx.queries[:2],
                 lambda query: search_ictrp(ctx.client, query),
-                is_relevant_trial, details=ictrp_details,
+                lambda item: is_relevant_trial(item, ctx.scope), details=ictrp_details,
             )
 
         def french_job():
@@ -346,8 +353,8 @@ class ScoutAgent:
             else:
                 pubs.extend(items)
 
-        kept_pubs = [p for p in pubs if is_relevant_publication(p)]
-        kept_trials = [t for t in trials if is_relevant_trial(t)]
+        kept_pubs = [p for p in pubs if is_relevant_publication(p, ctx.scope)]
+        kept_trials = [t for t in trials if is_relevant_trial(t, ctx.scope)]
         filtered_out = (len(pubs) - len(kept_pubs)) + (len(trials) - len(kept_trials))
         pubs, trials = kept_pubs, kept_trials
 

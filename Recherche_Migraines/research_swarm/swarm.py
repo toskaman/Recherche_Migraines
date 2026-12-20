@@ -116,8 +116,17 @@ from swarm_app.visite import build_since_last_visit, mark_visit  # noqa: E402
 
 
 def _add_run_arguments(parser: argparse.ArgumentParser) -> None:
-    parser.add_argument("--topic", default=config.DEFAULT_TOPIC)
-    parser.add_argument("--queries", default="", help="Requêtes séparées par des points-virgules (défaut : requêtes intégrées)")
+    parser.add_argument("--topic", default=None, help="Sujet affiché (défaut : selon le périmètre de recherche)")
+    parser.add_argument(
+        "--perimetre",
+        choices=config.SEARCH_SCOPES,
+        default=config.DEFAULT_SCOPE,
+        help=(
+            "Périmètre de recherche : 'regles' (migraine liée au cycle, défaut) "
+            "ou 'migraine' (tous les sujets migraine, sans filtre de cycle)"
+        ),
+    )
+    parser.add_argument("--queries", default="", help="Requêtes séparées par des points-virgules (défaut : requêtes du périmètre)")
     parser.add_argument("--max-papers", type=int, default=config.DEFAULT_MAX_PAPERS, help="Résultats PubMed/OpenAlex par requête")
     parser.add_argument("--max-trials", type=int, default=config.DEFAULT_MAX_TRIALS, help="Essais max par requête")
     parser.add_argument("--refresh", action="store_true", help="Ignorer le cache HTTP et redemander les sources")
@@ -204,6 +213,7 @@ def cmd_run(args) -> int:
             result = orch.run(
                 topic=args.topic,
                 queries=queries,
+                scope=getattr(args, "perimetre", config.DEFAULT_SCOPE),
                 max_papers=args.max_papers,
                 max_trials=args.max_trials,
                 docs_dir=docs_dir,
@@ -294,6 +304,7 @@ def cmd_watch(args) -> int:
             result = orch.run(
                 topic=args.topic,
                 queries=queries,
+                scope=getattr(args, "perimetre", config.DEFAULT_SCOPE),
                 max_papers=args.max_papers,
                 max_trials=args.max_trials,
                 docs_dir=docs_dir,

@@ -90,6 +90,7 @@ Options utiles de `run` (également disponibles sur `watch`) :
 
 ```bash
 python swarm.py run --queries "menstrual migraine;migraine treatment" --max-papers 20 --max-trials 80
+python swarm.py run --perimetre migraine   # tous les sujets migraine, pas seulement le cycle
 python swarm.py run --refresh          # ignore le cache HTTP (12 h par défaut) et redemande les sources
 python swarm.py run --out C:/chemin/rapport.md
 python swarm.py run --budget-secondes 1800   # budget du cycle en secondes (défaut 2400, 0 = sans limite)
@@ -116,6 +117,8 @@ Le fichier `PROMPT_MEGA.md` (à la racine de `research_swarm/`) contient les con
   - `MIGRAINE_NCBI_API_KEY` : clé API NCBI optionnelle (10 req/s au lieu de 3), transmise à PubMed avec `tool=migraine-research-swarm`, jamais écrite dans le dépôt ni dans les journaux (les URL d'erreur sont expurgées : `api_key=***`).
 
 Sans option, l'essaim travaille sur le thème « Migraine liée aux règles » avec 7 requêtes : `menstrual migraine`, `menstrually related migraine`, `catamenial migraine`, `menstrual migraine treatment`, `estrogen withdrawal migraine`, `contraceptive migraine`, `menopausal migraine`.
+
+Le périmètre se choisit avec `--perimetre` (commandes `run` et `watch`) : `regles` (défaut) exige migraine/céphalée **et** cycle/ménstruel/hormonal ; `migraine` cherche tous les sujets migraine (requêtes `migraine`, `migraine treatment`, `migraine prevention`, `migraine diagnosis`, `migraine guideline`, `migraine CGRP`, `migraine France`) et retient tout résultat qui parle de migraine ou de céphalée, sans filtre de cycle. Des requêtes `--queries` explicites restent prioritaires sur les requêtes par défaut du périmètre. Le sujet affiché suit le périmètre (`Migraine (tous sujets, pas seulement liée aux règles)` pour `migraine`) sauf `--topic` explicite. Le périmètre est refusé s'il est inconnu et conservé dans le point de reprise.
 Le cache HTTP expire au bout de 12 heures : un lancement planifié récupère donc les nouveautés. `--refresh` force la mise à jour immédiate.
 Le client HTTP s'identifie avec `MigraineResearchSwarm/0.17.0 (migraine-research-swarm; outil de recherche autonome; contact: ...)` quand `MIGRAINE_CONTACT_EMAIL` est défini (sinon `contact non renseigne`), applique un débit par hôte, lit `Retry-After` (secondes ou date HTTP, plafonné à 120 s) et utilise un délai progressif avec jitter sur 429 et erreurs 5xx (3 essais).
 

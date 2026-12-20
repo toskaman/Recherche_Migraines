@@ -229,11 +229,13 @@ class Orchestrator:
 
     def _build_context(self, run_id, options, neon_client=None, prompt_path=None):
         """Construit le contexte d'un cycle à partir des options du checkpoint."""
+        scope = str(options.get("scope") or config.DEFAULT_SCOPE)
         return AgentContext(
             store=self.store,
             client=self.client,
-            topic=str(options.get("topic") or config.DEFAULT_TOPIC),
-            queries=list(options.get("queries") or config.DEFAULT_QUERIES),
+            topic=str(options.get("topic") or config.scope_topic(scope)),
+            queries=list(options.get("queries") or config.queries_for_scope(scope)),
+            scope=scope,
             neon_queries=list(options.get("neon_queries") or []),
             max_papers=_option_int(options, "max_papers", config.DEFAULT_MAX_PAPERS),
             max_trials=_option_int(options, "max_trials", config.DEFAULT_MAX_TRIALS),
@@ -396,8 +398,9 @@ class Orchestrator:
 
     def run(
         self,
-        topic: str = config.DEFAULT_TOPIC,
+        topic: str | None = None,
         queries: list[str] | None = None,
+        scope: str = config.DEFAULT_SCOPE,
         max_papers: int = config.DEFAULT_MAX_PAPERS,
         max_trials: int = config.DEFAULT_MAX_TRIALS,
         docs_dir=None,
@@ -411,7 +414,14 @@ class Orchestrator:
         max_duration_seconds=None,
     ) -> dict:
         budget = _resolve_budget(max_duration_seconds)
-        base_queries = list(queries) if queries else list(config.DEFAULT_QUERIES)
+        scope = str(scope or config.DEFAULT_SCOPE)
+        if scope not in config.SEARCH_SCOPES:
+            raise ValueError(
+                f"périmètre de recherche inconnu : {scope} "
+                f"(attendu : {', '.join(config.SEARCH_SCOPES)})"
+            )
+        base_queries = list(queries) if queries else config.queries_for_scope(scope)
+        topic = str(topic or config.scope_topic(scope))
         run_id = self.store.start_run(topic)
         removed = self.store.prune_cycle_checkpoints(keep_run_id=run_id)
         if removed:
@@ -421,6 +431,7 @@ class Orchestrator:
         )
         options = {
             "topic": topic,
+            "scope": scope,
             "queries": list(queries),
             "neon_queries": list(neon_queries),
             "neon_query_ids": [int(q) for q in (neon_query_ids or [])],

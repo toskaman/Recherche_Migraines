@@ -39,6 +39,37 @@ DEFAULT_QUERIES = [
     "menopausal migraine",
 ]
 
+# Périmètres de recherche : « regles » (défaut, migraine liée au cycle) ou
+# « migraine » (tous les sujets migraine, sans filtre de cycle).
+DEFAULT_SCOPE = "regles"
+SEARCH_SCOPES = ("regles", "migraine")
+SCOPE_TOPICS = {
+    "regles": DEFAULT_TOPIC,
+    "migraine": "Migraine (tous sujets, pas seulement liée aux règles)",
+}
+SCOPE_QUERIES = {
+    "regles": DEFAULT_QUERIES,
+    "migraine": [
+        "migraine",
+        "migraine treatment",
+        "migraine prevention",
+        "migraine diagnosis",
+        "migraine guideline",
+        "migraine CGRP",
+        "migraine France",
+    ],
+}
+
+
+def scope_topic(scope: str) -> str:
+    """Sujet affiché du périmètre (repli sur le périmètre par défaut)."""
+    return SCOPE_TOPICS.get(str(scope or DEFAULT_SCOPE), DEFAULT_TOPIC)
+
+
+def queries_for_scope(scope: str) -> list[str]:
+    """Requêtes par défaut du périmètre (copie pour éviter toute mutation)."""
+    return list(SCOPE_QUERIES.get(str(scope or DEFAULT_SCOPE), DEFAULT_QUERIES))
+
 # Nombre de résultats demandés par requête.
 DEFAULT_MAX_PAPERS = 15
 DEFAULT_MAX_TRIALS = 50
