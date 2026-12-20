@@ -1,0 +1,550 @@
+[
+  {
+    "id": 1,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "pubmed",
+    "query": "migraine",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 0,
+    "retained_count": 15,
+    "new_count": 13,
+    "duplicate_count": 2,
+    "error": "",
+    "details": {
+      "doublons_corpus": 2,
+      "limite": 15,
+      "tri": "relevance"
+    }
+  },
+  {
+    "id": 2,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "pubmed",
+    "query": "migraine treatment",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 0,
+    "retained_count": 15,
+    "new_count": 11,
+    "duplicate_count": 4,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 3,
+      "limite": 15,
+      "tri": "relevance"
+    }
+  },
+  {
+    "id": 3,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "pubmed",
+    "query": "migraine prevention",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 0,
+    "retained_count": 15,
+    "new_count": 11,
+    "duplicate_count": 4,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 3,
+      "limite": 15,
+      "tri": "relevance"
+    }
+  },
+  {
+    "id": 4,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "pubmed",
+    "query": "migraine diagnosis",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 0,
+    "retained_count": 15,
+    "new_count": 12,
+    "duplicate_count": 3,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 2,
+      "limite": 15,
+      "tri": "relevance"
+    }
+  },
+  {
+    "id": 5,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "pubmed",
+    "query": "migraine guideline",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 1,
+    "retained_count": 14,
+    "new_count": 10,
+    "duplicate_count": 4,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 3,
+      "limite": 15,
+      "tri": "relevance"
+    }
+  },
+  {
+    "id": 6,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "pubmed",
+    "query": "migraine CGRP",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 0,
+    "retained_count": 15,
+    "new_count": 12,
+    "duplicate_count": 3,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 2,
+      "limite": 15,
+      "tri": "relevance"
+    }
+  },
+  {
+    "id": 7,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "pubmed",
+    "query": "migraine France",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 1,
+    "retained_count": 14,
+    "new_count": 12,
+    "duplicate_count": 2,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 1,
+      "limite": 15,
+      "tri": "relevance"
+    }
+  },
+  {
+    "id": 8,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "openalex",
+    "query": "migraine",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 9,
+    "retained_count": 6,
+    "new_count": 5,
+    "duplicate_count": 1,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "limite": 15,
+      "requetes_max": 2,
+      "tri": "cited_by_count:desc"
+    }
+  },
+  {
+    "id": 9,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "openalex",
+    "query": "migraine treatment",
+    "scope": "publication",
+    "results_count": 15,
+    "filtered_count": 9,
+    "retained_count": 6,
+    "new_count": 0,
+    "duplicate_count": 6,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 5,
+      "limite": 15,
+      "requetes_max": 2,
+      "tri": "cited_by_count:desc"
+    }
+  },
+  {
+    "id": 10,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "europepmc",
+    "query": "migraine",
+    "scope": "publication",
+    "results_count": 10,
+    "filtered_count": 0,
+    "retained_count": 10,
+    "new_count": 10,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "filtre": "SRC:PPR",
+      "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+      "limite": 10,
+      "resultType": "core"
+    }
+  },
+  {
+    "id": 11,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "europepmc",
+    "query": "migraine treatment",
+    "scope": "publication",
+    "results_count": 10,
+    "filtered_count": 0,
+    "retained_count": 10,
+    "new_count": 10,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "filtre": "SRC:PPR",
+      "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+      "limite": 10,
+      "resultType": "core"
+    }
+  },
+  {
+    "id": 12,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "europepmc",
+    "query": "migraine prevention",
+    "scope": "publication",
+    "results_count": 10,
+    "filtered_count": 0,
+    "retained_count": 10,
+    "new_count": 10,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "filtre": "SRC:PPR",
+      "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+      "limite": 10,
+      "resultType": "core"
+    }
+  },
+  {
+    "id": 13,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "europepmc",
+    "query": "migraine diagnosis",
+    "scope": "publication",
+    "results_count": 10,
+    "filtered_count": 0,
+    "retained_count": 10,
+    "new_count": 10,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "filtre": "SRC:PPR",
+      "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+      "limite": 10,
+      "resultType": "core"
+    }
+  },
+  {
+    "id": 14,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "europepmc",
+    "query": "migraine guideline",
+    "scope": "publication",
+    "results_count": 0,
+    "filtered_count": 0,
+    "retained_count": 0,
+    "new_count": 0,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "filtre": "SRC:PPR",
+      "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+      "limite": 10,
+      "resultType": "core"
+    }
+  },
+  {
+    "id": 15,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "europepmc",
+    "query": "migraine CGRP",
+    "scope": "publication",
+    "results_count": 0,
+    "filtered_count": 0,
+    "retained_count": 0,
+    "new_count": 0,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "filtre": "SRC:PPR",
+      "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+      "limite": 10,
+      "resultType": "core"
+    }
+  },
+  {
+    "id": 16,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "europepmc",
+    "query": "migraine France",
+    "scope": "publication",
+    "results_count": 0,
+    "filtered_count": 0,
+    "retained_count": 0,
+    "new_count": 0,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "filtre": "SRC:PPR",
+      "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+      "limite": 10,
+      "resultType": "core"
+    }
+  },
+  {
+    "id": 17,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov",
+    "query": "migraine",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 8,
+    "retained_count": 42,
+    "new_count": 40,
+    "duplicate_count": 2,
+    "error": "",
+    "details": {
+      "doublons_corpus": 2,
+      "limite": 50
+    }
+  },
+  {
+    "id": 18,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov",
+    "query": "migraine treatment",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 7,
+    "retained_count": 43,
+    "new_count": 6,
+    "duplicate_count": 37,
+    "error": "",
+    "details": {
+      "doublons_corpus": 2,
+      "doublons_cycle": 35,
+      "limite": 50
+    }
+  },
+  {
+    "id": 19,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov",
+    "query": "migraine prevention",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 3,
+    "retained_count": 47,
+    "new_count": 31,
+    "duplicate_count": 16,
+    "error": "",
+    "details": {
+      "doublons_corpus": 2,
+      "doublons_cycle": 14,
+      "limite": 50
+    }
+  },
+  {
+    "id": 20,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov",
+    "query": "migraine diagnosis",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 9,
+    "retained_count": 41,
+    "new_count": 1,
+    "duplicate_count": 40,
+    "error": "",
+    "details": {
+      "doublons_corpus": 2,
+      "doublons_cycle": 38,
+      "limite": 50
+    }
+  },
+  {
+    "id": 21,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov",
+    "query": "migraine guideline",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 12,
+    "retained_count": 38,
+    "new_count": 37,
+    "duplicate_count": 1,
+    "error": "",
+    "details": {
+      "doublons_cycle": 1,
+      "limite": 50
+    }
+  },
+  {
+    "id": 22,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov",
+    "query": "migraine CGRP",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 4,
+    "retained_count": 46,
+    "new_count": 29,
+    "duplicate_count": 17,
+    "error": "",
+    "details": {
+      "doublons_corpus": 2,
+      "doublons_cycle": 15,
+      "limite": 50
+    }
+  },
+  {
+    "id": 23,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov",
+    "query": "migraine France",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 13,
+    "retained_count": 37,
+    "new_count": 33,
+    "duplicate_count": 4,
+    "error": "",
+    "details": {
+      "doublons_corpus": 1,
+      "doublons_cycle": 3,
+      "limite": 50
+    }
+  },
+  {
+    "id": 24,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctis",
+    "query": "migraine",
+    "scope": "essai",
+    "results_count": 50,
+    "filtered_count": 1,
+    "retained_count": 49,
+    "new_count": 48,
+    "duplicate_count": 1,
+    "error": "",
+    "details": {
+      "doublons_cycle": 1,
+      "limite": 50,
+      "requetes_max": 2
+    }
+  },
+  {
+    "id": 25,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctis",
+    "query": "migraine treatment",
+    "scope": "essai",
+    "results_count": 1,
+    "filtered_count": 0,
+    "retained_count": 1,
+    "new_count": 0,
+    "duplicate_count": 1,
+    "error": "",
+    "details": {
+      "doublons_cycle": 1,
+      "limite": 50,
+      "requetes_max": 2
+    }
+  },
+  {
+    "id": 26,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ictrp",
+    "query": "migraine",
+    "scope": "essai",
+    "results_count": 10,
+    "filtered_count": 2,
+    "retained_count": 8,
+    "new_count": 8,
+    "duplicate_count": 0,
+    "error": "",
+    "details": {
+      "limite": 50,
+      "requetes_max": 2
+    }
+  },
+  {
+    "id": 27,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ictrp",
+    "query": "migraine treatment",
+    "scope": "essai",
+    "results_count": 10,
+    "filtered_count": 0,
+    "retained_count": 10,
+    "new_count": 7,
+    "duplicate_count": 3,
+    "error": "",
+    "details": {
+      "doublons_cycle": 3,
+      "limite": 50,
+      "requetes_max": 2
+    }
+  },
+  {
+    "id": 28,
+    "run_id": 33,
+    "searched_at": "2026-12-20T15:43:52+00:00",
+    "source": "ctgov_france",
+    "query": "migraine",
+    "scope": "essai_france",
+    "results_count": 17,
+    "filtered_count": 0,
+    "retained_count": 17,
+    "new_count": 0,
+    "duplicate_count": 17,
+    "error": "",
+    "details": {
+      "condition": "migraine",
+      "doublons_corpus": 17,
+      "filtre": "essais actifs avec au moins un site en France",
+      "limite": 100,
+      "localisation": "France",
+      "statuts": "RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION"
+    }
+  }
+]

@@ -4,15 +4,15 @@
     "appel": "Fondation de l'Avenir — Recherche médicale appliquée 2027",
     "jalon": "Lettre d'intention",
     "date": "2027-01-05",
-    "heure": "17:00",
+    "heure": "17:30",
     "source": "https://www.fondationdelavenir.org/appel-projet/appel-a-projets-recherche-medicale-appliquee-2",
     "statut": "à faire",
     "responsable": "À attribuer",
-    "note": "GO seulement si un établissement partenaire (CHU) est prêt avant le 4 janvier 2027 ; une association seule n'est pas éligible. Dates et heure à reconfirmer sur la page officielle.",
-    "jours_restants": 19,
+    "note": "GO seulement si un établissement partenaire (CHU) est prêt avant le 4 janvier 2027 ; une association seule n'est pas éligible. Plateforme : 17 h 30 ; PDF jusqu'à 17 h. Dates et heure à reconfirmer sur la page officielle.",
+    "jours_restants": 16,
     "clos": false,
     "etat": "ouvert",
-    "etat_libelle": "dans 19 j",
+    "etat_libelle": "dans 16 j",
     "rappels": [
       {
         "label": "J−30",
@@ -46,11 +46,11 @@
     "source": "https://sante.gouv.fr/sites/sante-gouv/files/2026-09/sfhi2620338n.pdf",
     "statut": "à faire",
     "responsable": "À attribuer",
-    "note": "GO seulement si un établissement de santé coordonnateur co-porte le projet ; lettre d'intention en anglais pour le PHRC-N ; priorité 2027 « santé des femmes ». Dates et heure à reconfirmer sur la page officielle.",
-    "jours_restants": 26,
+    "note": "GO seulement si un établissement de santé coordonnateur co-porte le projet ; lettre d'intention en anglais pour le PHRC-N ; santé des femmes = l'une des 5 priorités 2027 (non exclusive). Dates et heure à reconfirmer sur la page officielle.",
+    "jours_restants": 23,
     "clos": false,
     "etat": "ouvert",
-    "etat_libelle": "dans 26 j",
+    "etat_libelle": "dans 23 j",
     "rappels": [
       {
         "label": "J−30",
@@ -85,10 +85,10 @@
     "statut": "à faire",
     "responsable": "À attribuer",
     "note": "Porteur associatif ou équipe à but non lucratif ; les vagues suivantes sont suivies comme échéances séparées dans ce fichier. Dates et modalités à reconfirmer sur la page officielle.",
-    "jours_restants": 29,
+    "jours_restants": 26,
     "clos": false,
     "etat": "ouvert",
-    "etat_libelle": "dans 29 j",
+    "etat_libelle": "dans 26 j",
     "rappels": [
       {
         "label": "J−30",
@@ -123,10 +123,10 @@
     "statut": "à faire",
     "responsable": "À attribuer",
     "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle.",
-    "jours_restants": 88,
+    "jours_restants": 85,
     "clos": false,
     "etat": "ouvert",
-    "etat_libelle": "dans 88 j",
+    "etat_libelle": "dans 85 j",
     "rappels": [
       {
         "label": "J−30",
@@ -159,10 +159,10 @@
     "statut": "à faire",
     "responsable": "À attribuer",
     "note": "Dossier complet, suite de la lettre d'intention du 5 janvier 2027 ; heure à reconfirmer sur la page officielle.",
-    "jours_restants": 104,
+    "jours_restants": 101,
     "clos": false,
     "etat": "ouvert",
-    "etat_libelle": "dans 104 j",
+    "etat_libelle": "dans 101 j",
     "rappels": [
       {
         "label": "J−30",
@@ -195,10 +195,10 @@
     "statut": "à faire",
     "responsable": "À attribuer",
     "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle.",
-    "jours_restants": 180,
+    "jours_restants": 177,
     "clos": false,
     "etat": "ouvert",
-    "etat_libelle": "dans 180 j",
+    "etat_libelle": "dans 177 j",
     "rappels": [
       {
         "label": "J−30",
@@ -231,10 +231,10 @@
     "statut": "à faire",
     "responsable": "À attribuer",
     "note": "Vague suivante de l'appel Douleur ; heure et modalités à reconfirmer sur la page officielle.",
-    "jours_restants": 302,
+    "jours_restants": 299,
     "clos": false,
     "etat": "ouvert",
-    "etat_libelle": "dans 302 j",
+    "etat_libelle": "dans 299 j",
     "rappels": [
       {
         "label": "J−30",

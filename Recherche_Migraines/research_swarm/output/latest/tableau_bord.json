@@ -1,0 +1,318 @@
+{
+  "genere_le": "2026-12-20T15:51:41+00:00",
+  "jours": 30,
+  "debut": "2026-11-20T15:51:41+00:00",
+  "fin": "2026-12-20T15:51:41+00:00",
+  "debut_precedent": "2026-10-21T15:51:41+00:00",
+  "metriques": {
+    "cycles": {
+      "courant": 31,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    },
+    "articles": {
+      "courant": 311,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    },
+    "essais": {
+      "courant": 286,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    },
+    "veille_fr": {
+      "courant": 135,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    },
+    "relecture": {
+      "courant": 444,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    },
+    "pistes": {
+      "courant": 9,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    },
+    "alertes": {
+      "courant": 125,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    },
+    "evenements_actions": {
+      "courant": 115,
+      "precedent": 0,
+      "variation_pct": "nouveau"
+    }
+  },
+  "serie_jours": [
+    {
+      "date": "2026-11-21",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-22",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-23",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-24",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-25",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-26",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-27",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-28",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-29",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-11-30",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-01",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-02",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-03",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-04",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-05",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-06",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-07",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-08",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-09",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-10",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-11",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-12",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-13",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-14",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-15",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-16",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-17",
+      "cycles": 31,
+      "articles": 182,
+      "essais": 45,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-18",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-19",
+      "cycles": 0,
+      "articles": 0,
+      "essais": 0,
+      "alertes": 0
+    },
+    {
+      "date": "2026-12-20",
+      "cycles": 0,
+      "articles": 129,
+      "essais": 241,
+      "alertes": 125
+    }
+  ],
+  "corpus": {
+    "papers": 311,
+    "trials": 286,
+    "pmc_papers": 70,
+    "france_trials": 52,
+    "recruiting_trials": 55,
+    "french_watch": 135,
+    "french_watch_duplicates": 26
+  },
+  "relecture": {
+    "total": 444,
+    "a_verifier": 444,
+    "retenu": 0,
+    "ecarte": 0,
+    "par_type": {
+      "benchmark": 14,
+      "essai": 243,
+      "publication": 135,
+      "veille_fr": 52
+    }
+  },
+  "pistes": {
+    "total": 9,
+    "nouvelles": 0,
+    "suivies": 9,
+    "disparues": 0,
+    "a_valider": 9,
+    "confirmees": 0,
+    "infirmees": 0
+  },
+  "alertes": {
+    "total": 125,
+    "nouvelles": 125,
+    "vues": 0,
+    "par_type": {
+      "essai_france": 51,
+      "publication_resultat": 47,
+      "retractation": 27
+    }
+  },
+  "fiches": {
+    "total": 597,
+    "verifiees": 303,
+    "a_verifier": 294,
+    "a_relire": 597,
+    "validees": 0,
+    "rejetees": 0
+  },
+  "identite": {
+    "liens": 597,
+    "grappes": 592,
+    "candidats": 8,
+    "a_valider": 8,
+    "fusionnees": 0,
+    "ecartees": 0
+  },
+  "texte": "### Tableau de bord — 30 derniers jours (comparé aux 30 jours précédents)\n\n| Indicateur | Période | Précédente | Variation |\n| --- | ---: | ---: | ---: |\n| Cycles enregistrés | 31 | 0 | nouveau |\n| Nouveaux articles | 311 | 0 | nouveau |\n| Nouveaux essais | 286 | 0 | nouveau |\n| Nouveaux éléments de veille française | 135 | 0 | nouveau |\n| Nouveaux éléments de relecture | 444 | 0 | nouveau |\n| Nouvelles pistes | 9 | 0 | nouveau |\n| Nouvelles alertes | 125 | 0 | nouveau |\n| Événements d'actions | 115 | 0 | nouveau |\n\nLecture : les compteurs portent sur l'activité enregistrée dans la base ; les variations négatives signalent une baisse d'activité, pas une perte de données."
+}

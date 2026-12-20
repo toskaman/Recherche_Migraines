@@ -1,25 +1,622 @@
 {
-  "genere_le": "2026-12-17T15:31:54+00:00",
+  "genere_le": "2026-12-20T15:56:59+00:00",
   "avertissement": "Document d'aide au tri. Les notes d'IA (Neon) et les chiffres datés restent à revérifier avant usage. Ce document n'est pas un avis médical.",
+  "avertissement_revue": "Exports bibliographiques pour un tri humain en aveugle, avec une seule fiche par grappe d'identité (doublons retirés). Aucune décision d'inclusion ou d'exclusion n'est automatisée : les classes automatiques, les statuts de relecture et les notes internes ne figurent pas dans les fichiers RIS, BibTeX et ASReview.",
   "fichiers": {
-    "brief_html": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\brief_decision.html",
-    "brief_pdf": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\brief_decision.pdf",
-    "articles_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.csv",
-    "articles_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.json",
-    "trials_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\essais.csv",
-    "trials_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\essais.json",
-    "deadlines_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\echeances.csv",
-    "deadlines_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\echeances.json",
-    "relecture_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\relecture.csv",
-    "relecture_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\relecture.json",
-    "pistes_csv": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\pistes.csv",
-    "pistes_json": "G:\\Recherche_Migraines\\research_swarm\\output\\latest\\pistes.json"
+    "brief_html": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\brief_decision.html",
+    "brief_pdf": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\brief_decision.pdf",
+    "articles_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.csv",
+    "articles_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.json",
+    "trials_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\essais.csv",
+    "trials_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\essais.json",
+    "articles_ris": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.ris",
+    "articles_bib": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\articles.bib",
+    "asreview_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\asreview.csv",
+    "deadlines_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\echeances.csv",
+    "deadlines_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\echeances.json",
+    "relecture_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\relecture.csv",
+    "relecture_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\relecture.json",
+    "pistes_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\pistes.csv",
+    "pistes_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\pistes.json",
+    "fiches_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\fiches.csv",
+    "fiches_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\fiches.json",
+    "alertes_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\alertes.csv",
+    "alertes_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\alertes.json",
+    "journal_recherche_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\journal_recherche.csv",
+    "journal_recherche_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\journal_recherche.json",
+    "texte_integral_csv": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\texte_integral.csv",
+    "texte_integral_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\texte_integral.json",
+    "prisma_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\prisma.json",
+    "tableau_bord_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\tableau_bord.json",
+    "tableau_bord_html": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\research_swarm\\output\\latest\\tableau_bord.html"
   },
   "compteurs": {
-    "articles": 182,
-    "essais": 45,
+    "articles": 311,
+    "essais": 286,
     "echeances": 7,
-    "relecture": 56,
-    "pistes": 9
+    "relecture": 444,
+    "pistes": 9,
+    "fiches": 597,
+    "alertes": 125,
+    "journal_recherche": 28,
+    "texte_integral": 0
+  },
+  "prisma": {
+    "version": "PRISMA 2020 — comptage local adapté",
+    "genere_le": "2026-12-20T15:51:41+00:00",
+    "perimetre": "publications scientifiques du corpus local (les essais et la veille française ne sont pas comptés dans ce flux)",
+    "principe": "Exports bibliographiques pour un tri humain en aveugle, avec une seule fiche par grappe d'identité (doublons retirés). Aucune décision d'inclusion ou d'exclusion n'est automatisée : les classes automatiques, les statuts de relecture et les notes internes ne figurent pas dans les fichiers RIS, BibTeX et ASReview.",
+    "flux": {
+      "identifies": 311,
+      "doublons_exclus": 4,
+      "exclus_par_automatisation": 0,
+      "screenes": 307,
+      "exclus_screening_humain": 0,
+      "retenus_humain": 0,
+      "en_attente_screening_humain": 307,
+      "conflits_humains": 0,
+      "rapports_recherches": 0,
+      "rapports_non_recuperes": 0,
+      "rapports_a_evaluer": 0,
+      "rapports_en_attente_recuperation": 0,
+      "rapports_evalues": 0,
+      "rapports_exclus_plein_texte": 0,
+      "etudes_incluses_humain": 0,
+      "conflits_plein_texte": 0,
+      "motifs_exclusion_plein_texte": {}
+    },
+    "prisma_2020": {
+      "identification": {
+        "records_identified_from_databases": 311,
+        "records_identified_from_registers": 0,
+        "duplicate_records_removed": 4,
+        "records_marked_ineligible_by_automation_tools": 0,
+        "records_removed_for_other_reasons": 0
+      },
+      "screening": {
+        "records_screened": 307,
+        "records_excluded_by_human": 0,
+        "records_pending_human_decision": 307,
+        "human_decision_conflicts": 0,
+        "records_retained_by_human": 0,
+        "reports_sought_for_retrieval": 0,
+        "reports_not_retrieved": 0,
+        "reports_assessed_for_eligibility": 0,
+        "reports_excluded": 0,
+        "reports_excluded_with_reasons": [],
+        "reports_retrieval_pending": 0,
+        "reports_assessment_pending": 0,
+        "reports_fulltext_conflicts": 0
+      },
+      "included": {
+        "records_retained_by_human": 0,
+        "studies_included_by_human_decision": 0,
+        "reports_of_included_studies": 0
+      },
+      "etapes_non_suivies": []
+    },
+    "decisions_humaines": {
+      "source": "review_items (kind=publication, statut humain uniquement)",
+      "statuts_par_fiche": {
+        "a_verifier": 135,
+        "retenu": 0,
+        "ecarte": 0
+      },
+      "publications_avec_fiche_relecture": 132,
+      "publications_sans_fiche_relecture": 175,
+      "fiches_hors_corpus": 0
+    },
+    "journal_recherche": {
+      "principe": "Le journal trace chaque requête API du scout (source, requête, date, résultats, filtrés, nouveaux, doublons, paramètres). Les doublons incluent les recoupements entre requêtes, les répétitions d'un même cycle et les notices déjà présentes dans le corpus. Ils ne sont pas identiques aux doublons exclus du flux PRISMA, qui regroupe les notices du corpus par identité.",
+      "entrees": 28,
+      "derniere_requete_le": "2026-12-20T15:43:52+00:00",
+      "periode": {
+        "debut": "2026-12-20T15:43:52+00:00",
+        "fin": "2026-12-20T15:43:52+00:00"
+      },
+      "cycles": [
+        33
+      ],
+      "totaux": {
+        "requetes": 28,
+        "resultats": 613,
+        "filtres": 79,
+        "retenus": 534,
+        "nouveaux": 366,
+        "doublons": 168,
+        "doublons_corpus": 38,
+        "doublons_cycle": 130,
+        "erreurs": 0
+      },
+      "par_source": {
+        "pubmed": {
+          "requetes": 7,
+          "resultats": 105,
+          "filtres": 2,
+          "retenus": 103,
+          "nouveaux": 81,
+          "doublons": 22,
+          "doublons_corpus": 8,
+          "doublons_cycle": 14,
+          "erreurs": 0,
+          "source": "pubmed",
+          "libelle": "PubMed"
+        },
+        "openalex": {
+          "requetes": 2,
+          "resultats": 30,
+          "filtres": 18,
+          "retenus": 12,
+          "nouveaux": 5,
+          "doublons": 7,
+          "doublons_corpus": 2,
+          "doublons_cycle": 5,
+          "erreurs": 0,
+          "source": "openalex",
+          "libelle": "OpenAlex"
+        },
+        "europepmc": {
+          "requetes": 7,
+          "resultats": 40,
+          "filtres": 0,
+          "retenus": 40,
+          "nouveaux": 40,
+          "doublons": 0,
+          "doublons_corpus": 0,
+          "doublons_cycle": 0,
+          "erreurs": 0,
+          "source": "europepmc",
+          "libelle": "Europe PMC (préprints)"
+        },
+        "ctgov": {
+          "requetes": 7,
+          "resultats": 350,
+          "filtres": 56,
+          "retenus": 294,
+          "nouveaux": 177,
+          "doublons": 117,
+          "doublons_corpus": 11,
+          "doublons_cycle": 106,
+          "erreurs": 0,
+          "source": "ctgov",
+          "libelle": "ClinicalTrials.gov"
+        },
+        "ctis": {
+          "requetes": 2,
+          "resultats": 51,
+          "filtres": 1,
+          "retenus": 50,
+          "nouveaux": 48,
+          "doublons": 2,
+          "doublons_corpus": 0,
+          "doublons_cycle": 2,
+          "erreurs": 0,
+          "source": "ctis",
+          "libelle": "CTIS"
+        },
+        "ictrp": {
+          "requetes": 2,
+          "resultats": 20,
+          "filtres": 2,
+          "retenus": 18,
+          "nouveaux": 15,
+          "doublons": 3,
+          "doublons_corpus": 0,
+          "doublons_cycle": 3,
+          "erreurs": 0,
+          "source": "ictrp",
+          "libelle": "ICTRP (OMS)"
+        },
+        "ctgov_france": {
+          "requetes": 1,
+          "resultats": 17,
+          "filtres": 0,
+          "retenus": 17,
+          "nouveaux": 0,
+          "doublons": 17,
+          "doublons_corpus": 17,
+          "doublons_cycle": 0,
+          "erreurs": 0,
+          "source": "ctgov_france",
+          "libelle": "ClinicalTrials.gov (essais France)"
+        }
+      },
+      "par_perimetre": {
+        "publication": {
+          "requetes": 16,
+          "resultats": 175,
+          "filtres": 20,
+          "retenus": 155,
+          "nouveaux": 126,
+          "doublons": 29,
+          "doublons_corpus": 10,
+          "doublons_cycle": 19,
+          "erreurs": 0,
+          "perimetre": "publication",
+          "libelle": "Publications"
+        },
+        "essai": {
+          "requetes": 11,
+          "resultats": 421,
+          "filtres": 59,
+          "retenus": 362,
+          "nouveaux": 240,
+          "doublons": 122,
+          "doublons_corpus": 11,
+          "doublons_cycle": 111,
+          "erreurs": 0,
+          "perimetre": "essai",
+          "libelle": "Essais cliniques"
+        },
+        "essai_france": {
+          "requetes": 1,
+          "resultats": 17,
+          "filtres": 0,
+          "retenus": 17,
+          "nouveaux": 0,
+          "doublons": 17,
+          "doublons_corpus": 17,
+          "doublons_cycle": 0,
+          "erreurs": 0,
+          "perimetre": "essai_france",
+          "libelle": "Essais France (veille)"
+        }
+      },
+      "publications": {
+        "requetes": 16,
+        "resultats": 175,
+        "filtres": 20,
+        "retenus": 155,
+        "nouveaux": 126,
+        "doublons": 29,
+        "doublons_corpus": 10,
+        "doublons_cycle": 19,
+        "erreurs": 0
+      },
+      "rapprochement": {
+        "perimetre_prisma": "publications",
+        "statut": "ecart",
+        "message": "Écart de rapprochement PRISMA : 307 identité(s) screenée(s) contre 126 nouveauté(s) unique(s) journalisée(s) pour les publications (écart +181). Le corpus peut être antérieur au journal, avoir été complété hors journal, ou une requête avoir échoué.",
+        "prisma_identifies": 311,
+        "prisma_screenes": 307,
+        "prisma_doublons_exclus": 4,
+        "journal_nouveaux": 126,
+        "journal_doublons": 29,
+        "ecart_screenes": 181
+      },
+      "dernieres_requetes": [
+        {
+          "id": 14,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "europepmc",
+          "perimetre": "publication",
+          "requete": "migraine guideline",
+          "resultats": 0,
+          "filtres": 0,
+          "retenus": 0,
+          "nouveaux": 0,
+          "doublons": 0,
+          "erreur": "",
+          "details": {
+            "filtre": "SRC:PPR",
+            "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+            "limite": 10,
+            "resultType": "core"
+          }
+        },
+        {
+          "id": 15,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "europepmc",
+          "perimetre": "publication",
+          "requete": "migraine CGRP",
+          "resultats": 0,
+          "filtres": 0,
+          "retenus": 0,
+          "nouveaux": 0,
+          "doublons": 0,
+          "erreur": "",
+          "details": {
+            "filtre": "SRC:PPR",
+            "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+            "limite": 10,
+            "resultType": "core"
+          }
+        },
+        {
+          "id": 16,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "europepmc",
+          "perimetre": "publication",
+          "requete": "migraine France",
+          "resultats": 0,
+          "filtres": 0,
+          "retenus": 0,
+          "nouveaux": 0,
+          "doublons": 0,
+          "erreur": "",
+          "details": {
+            "filtre": "SRC:PPR",
+            "gabarit_requete": "(\"{query}\") AND SRC:PPR",
+            "limite": 10,
+            "resultType": "core"
+          }
+        },
+        {
+          "id": 17,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov",
+          "perimetre": "essai",
+          "requete": "migraine",
+          "resultats": 50,
+          "filtres": 8,
+          "retenus": 42,
+          "nouveaux": 40,
+          "doublons": 2,
+          "erreur": "",
+          "details": {
+            "doublons_corpus": 2,
+            "limite": 50
+          }
+        },
+        {
+          "id": 18,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov",
+          "perimetre": "essai",
+          "requete": "migraine treatment",
+          "resultats": 50,
+          "filtres": 7,
+          "retenus": 43,
+          "nouveaux": 6,
+          "doublons": 37,
+          "erreur": "",
+          "details": {
+            "doublons_corpus": 2,
+            "doublons_cycle": 35,
+            "limite": 50
+          }
+        },
+        {
+          "id": 19,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov",
+          "perimetre": "essai",
+          "requete": "migraine prevention",
+          "resultats": 50,
+          "filtres": 3,
+          "retenus": 47,
+          "nouveaux": 31,
+          "doublons": 16,
+          "erreur": "",
+          "details": {
+            "doublons_corpus": 2,
+            "doublons_cycle": 14,
+            "limite": 50
+          }
+        },
+        {
+          "id": 20,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov",
+          "perimetre": "essai",
+          "requete": "migraine diagnosis",
+          "resultats": 50,
+          "filtres": 9,
+          "retenus": 41,
+          "nouveaux": 1,
+          "doublons": 40,
+          "erreur": "",
+          "details": {
+            "doublons_corpus": 2,
+            "doublons_cycle": 38,
+            "limite": 50
+          }
+        },
+        {
+          "id": 21,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov",
+          "perimetre": "essai",
+          "requete": "migraine guideline",
+          "resultats": 50,
+          "filtres": 12,
+          "retenus": 38,
+          "nouveaux": 37,
+          "doublons": 1,
+          "erreur": "",
+          "details": {
+            "doublons_cycle": 1,
+            "limite": 50
+          }
+        },
+        {
+          "id": 22,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov",
+          "perimetre": "essai",
+          "requete": "migraine CGRP",
+          "resultats": 50,
+          "filtres": 4,
+          "retenus": 46,
+          "nouveaux": 29,
+          "doublons": 17,
+          "erreur": "",
+          "details": {
+            "doublons_corpus": 2,
+            "doublons_cycle": 15,
+            "limite": 50
+          }
+        },
+        {
+          "id": 23,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov",
+          "perimetre": "essai",
+          "requete": "migraine France",
+          "resultats": 50,
+          "filtres": 13,
+          "retenus": 37,
+          "nouveaux": 33,
+          "doublons": 4,
+          "erreur": "",
+          "details": {
+            "doublons_corpus": 1,
+            "doublons_cycle": 3,
+            "limite": 50
+          }
+        },
+        {
+          "id": 24,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctis",
+          "perimetre": "essai",
+          "requete": "migraine",
+          "resultats": 50,
+          "filtres": 1,
+          "retenus": 49,
+          "nouveaux": 48,
+          "doublons": 1,
+          "erreur": "",
+          "details": {
+            "doublons_cycle": 1,
+            "limite": 50,
+            "requetes_max": 2
+          }
+        },
+        {
+          "id": 25,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctis",
+          "perimetre": "essai",
+          "requete": "migraine treatment",
+          "resultats": 1,
+          "filtres": 0,
+          "retenus": 1,
+          "nouveaux": 0,
+          "doublons": 1,
+          "erreur": "",
+          "details": {
+            "doublons_cycle": 1,
+            "limite": 50,
+            "requetes_max": 2
+          }
+        },
+        {
+          "id": 26,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ictrp",
+          "perimetre": "essai",
+          "requete": "migraine",
+          "resultats": 10,
+          "filtres": 2,
+          "retenus": 8,
+          "nouveaux": 8,
+          "doublons": 0,
+          "erreur": "",
+          "details": {
+            "limite": 50,
+            "requetes_max": 2
+          }
+        },
+        {
+          "id": 27,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ictrp",
+          "perimetre": "essai",
+          "requete": "migraine treatment",
+          "resultats": 10,
+          "filtres": 0,
+          "retenus": 10,
+          "nouveaux": 7,
+          "doublons": 3,
+          "erreur": "",
+          "details": {
+            "doublons_cycle": 3,
+            "limite": 50,
+            "requetes_max": 2
+          }
+        },
+        {
+          "id": 28,
+          "run_id": 33,
+          "searched_at": "2026-12-20T15:43:52+00:00",
+          "source": "ctgov_france",
+          "perimetre": "essai_france",
+          "requete": "migraine",
+          "resultats": 17,
+          "filtres": 0,
+          "retenus": 17,
+          "nouveaux": 0,
+          "doublons": 17,
+          "erreur": "",
+          "details": {
+            "condition": "migraine",
+            "doublons_corpus": 17,
+            "filtre": "essais actifs avec au moins un site en France",
+            "limite": 100,
+            "localisation": "France",
+            "statuts": "RECRUITING,ACTIVE_NOT_RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION"
+          }
+        }
+      ],
+      "avertissements": [
+        "Écart de rapprochement PRISMA : 307 identité(s) screenée(s) contre 126 nouveauté(s) unique(s) journalisée(s) pour les publications (écart +181). Le corpus peut être antérieur au journal, avoir été complété hors journal, ou une requête avoir échoué.",
+        "Les doublons du journal comptent les recoupements entre requêtes, les répétitions d'un même cycle et les notices déjà présentes ; ils peuvent dépasser les doublons exclus du flux PRISMA, qui regroupe les notices du corpus par identité."
+      ]
+    },
+    "texte_integral": {
+      "statuts": {
+        "a_recuperer": 0,
+        "non_recupere": 0,
+        "a_evaluer": 0,
+        "inclus": 0,
+        "exclu": 0,
+        "conflit": 0
+      },
+      "rapports_recherches": 0,
+      "en_attente_recuperation": 0,
+      "non_recuperes": 0,
+      "a_evaluer": 0,
+      "inclus": 0,
+      "exclus": 0,
+      "conflits": 0,
+      "rapports_evalues": 0,
+      "motifs_exclusion": [],
+      "motifs_par_code": {},
+      "recuperation": {
+        "textes_stockes": 0,
+        "sources": {},
+        "licences": {},
+        "derniere_recuperation": "",
+        "derniere_decision": ""
+      },
+      "enregistrements": 0,
+      "enregistrements_hors_parcours": 0,
+      "hors_corpus": 0,
+      "avertissements": []
+    },
+    "avertissements": [
+      "Aucune inclusion ou exclusion automatique : seuls les statuts humains `retenu` et `ecarte` au screening, puis `inclus` et `exclu` au texte intégral, sont comptés.",
+      "Un conflit (même grappe avec des décisions humaines opposées) reste en attente ; aucune décision n'est tranchée automatiquement.",
+      "Les étapes de récupération et d'évaluation du texte intégral sont comptées ; l'inclusion finale et l'exclusion avec motif sont des décisions humaines explicites, jamais automatisées.",
+      "La récupération automatique ne lit que des textes ouverts avec licence explicite (Europe PMC PMC OA) et ne modifie jamais un statut humain `inclus` ou `exclu`.",
+      "Écart de rapprochement PRISMA : 307 identité(s) screenée(s) contre 126 nouveauté(s) unique(s) journalisée(s) pour les publications (écart +181). Le corpus peut être antérieur au journal, avoir été complété hors journal, ou une requête avoir échoué.",
+      "Les doublons du journal comptent les recoupements entre requêtes, les répétitions d'un même cycle et les notices déjà présentes ; ils peuvent dépasser les doublons exclus du flux PRISMA, qui regroupe les notices du corpus par identité."
+    ]
   }
 }

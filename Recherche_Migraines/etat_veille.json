@@ -1,53 +1,212 @@
 {
-  "genere_le": "2026-12-17T15:31:55+00:00",
-  "cycle": 32,
+  "genere_le": "2026-12-20T15:57:16+00:00",
+  "cycle": 33,
   "statut": "alerte",
   "alertes": [
-    "Cycle partiel : verify, test, neon.",
-    "Analyse Neon indisponible : Réponse Gemini Neon inexploitable : sections manquantes (1, 2, 3, 4, 5, 6) ; 53 caractères reçus ; extrait : « Je ne sui.",
-    "Marge du prompt faible : 3568 caractères (seuil 5000).",
-    "Sources joignables mais contenu ancien : SFEMC, SFETD, HAS.",
-    "Silence prolongé (seuil 3 cycles) : SFETD (13 cycles), HAS (13 cycles)."
+    "Cycle partiel : verify.",
+    "Quota ou accès limité par source : crossref (429 : 22, 403 : 0), has (429 : 0, 403 : 1).",
+    "Sources en erreur : EndoFrance.",
+    "Sources sans élément : ANSM.",
+    "Sources joignables mais contenu ancien : SFEMC.",
+    "Sources joignables mais contenu sans date : MIG-ESND (Health Data Hub).",
+    "Silence prolongé (seuil 3 cycles) : SFETD (14 cycles), HAS (14 cycles)."
   ],
   "indicateurs": {
-    "duree_cycle_s": 909.0,
-    "duree_neon_s": 321.5,
-    "neon_statut": "erreur",
-    "prompt_chars": 38432,
-    "marge_prompt_chars": 3568,
-    "sources_vides": [],
-    "sources_erreur": [],
-    "sources_contenu_ancien": [
-      "SFEMC",
+    "duree_cycle_s": 804.0,
+    "duree_neon_s": 0.0,
+    "neon_statut": "ignore",
+    "prompt_chars": 0,
+    "marge_prompt_chars": 0,
+    "sources_vides": [
       "SFETD",
-      "HAS"
+      "HAS",
+      "ANSM"
     ],
-    "sources_sans_date": [],
+    "sources_erreur": [
+      "EndoFrance"
+    ],
+    "registres_essais_erreur": [],
+    "compteurs_erreurs_sources": {
+      "afc": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "ansm": {
+        "requetes": 4,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "crossref": {
+        "requetes": 272,
+        "erreurs": 0,
+        "429": 22,
+        "403": 0,
+        "autres": 0
+      },
+      "ctgov": {
+        "requetes": 8,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "ctis": {
+        "requetes": 2,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "edol_cephamig": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "ema.europa.eu": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "endofrance": {
+        "requetes": 1,
+        "erreurs": 1,
+        "429": 0,
+        "403": 0,
+        "autres": 1
+      },
+      "europepmc": {
+        "requetes": 35,
+        "erreurs": 7,
+        "429": 0,
+        "403": 0,
+        "autres": 14
+      },
+      "google_news": {
+        "requetes": 4,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "hal": {
+        "requetes": 2,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "has": {
+        "requetes": 4,
+        "erreurs": 1,
+        "429": 0,
+        "403": 1,
+        "autres": 0
+      },
+      "ictrp": {
+        "requetes": 4,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "lavoix": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "mig_esnd": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "open_medic": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "openalex": {
+        "requetes": 7,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "pubmed": {
+        "requetes": 14,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "sfemc": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      },
+      "sfetd": {
+        "requetes": 2,
+        "erreurs": 1,
+        "429": 0,
+        "403": 0,
+        "autres": 1
+      },
+      "theses_fr": {
+        "requetes": 1,
+        "erreurs": 0,
+        "429": 0,
+        "403": 0,
+        "autres": 0
+      }
+    },
+    "sources_contenu_ancien": [
+      "SFEMC"
+    ],
+    "sources_sans_date": [
+      "MIG-ESND (Health Data Hub)"
+    ],
     "sources_dernier_element_recent": {
-      "Open Medic (Assurance Maladie)": "2026-12-17",
-      "eDOL-CephaMig (Fondation Analgesia / SFEMC)": "2026-12-17",
+      "Open Medic (Assurance Maladie)": "2026-07-11",
+      "eDOL-CephaMig (Fondation Analgesia / SFEMC)": "2026-09-01",
       "MIG-ESND (Health Data Hub)": "2026-12-17",
       "ANSM": "2026-12-17",
-      "La Voix des Migraineux": "2026-11-23",
+      "La Voix des Migraineux": "2026-11-11",
       "EndoFrance": "2026-12-05",
       "AFC (Association Française des Céphalées)": "2026-11-05",
       "HAL": "2026-01-01",
-      "Thèses et mémoires (HAL/TEL)": "2026-01-01"
+      "Thèses et mémoires (HAL/TEL)": "2026-01-01",
+      "theses.fr (ABES)": "2026-10-01"
     },
     "silences_prolonges": [
       {
         "source": "SFETD",
-        "cycles": 13
+        "cycles": 14
       },
       {
         "source": "HAS",
-        "cycles": 13
+        "cycles": 14
       }
     ],
     "cycle_interrompu": false,
     "prochaine_etape": "",
     "age_rapport_heures": 0.0,
-    "rapport": "G:\\Recherche_Migraines\\RAPPORT_ESSAIM.md"
+    "rapport": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\RAPPORT_ESSAIM.md"
   },
   "seuils": {
     "duree_cycle_s": 1800,
@@ -56,6 +215,7 @@
     "age_rapport_heures": 8.0,
     "silence_sources_cycles": 3,
     "fraicheur_sources_jours": 365,
+    "erreurs_quota_par_source": 1,
     "budget_cycle_s": 2400
   }
 }

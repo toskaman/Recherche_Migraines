@@ -2704,3 +2704,44 @@
 [2026-12-20 00:00:53] Fin de l'agent 'critic' en 0.0s — ok=True — {"agent": "critic"}
 [2026-12-20 00:00:53] ALERTE VEILLE : Rapport introuvable : C:\Users\TheBox\AppData\Local\Temp\tmpokzccuc6\rapport_perso\RAPPORT_ESSAIM.md.
 [2026-12-20 00:00:53] Cycle repris terminé (run 1, statut ok, 0.0s)
+[2026-12-20 15:43:52] Sauvegarde automatique créée : sauvegarde_20261220-154352.zip (première sauvegarde automatique)
+[2026-12-20 15:43:52] Début de l'agent 'scout'
+[2026-12-20 15:44:08] Fin de l'agent 'scout' en 15.9s — ok=True — {"recus": 517, "filtrés_hors_sujet": 79, "nouveaux_articles": 129, "nouveaux_essais": 241, "essais_france_tous_sujets": 17, "veille_fr_recus": 57, "veille_fr_nouveaux": 15, "veille_fr_doublons": 3, "veille_fr_total": 135, "veille_fr_sources_ok": 12, "veille_fr_sources_erreur": 1, "veille_fr_par_sour
+[2026-12-20 15:44:08] Début de l'agent 'reader'
+[2026-12-20 15:44:09] Fin de l'agent 'reader' en 1.1s — ok=True — {"articles_analyses": 311, "articles_mis_a_jour": 129, "essais_analyses": 286, "essais_mis_a_jour": 116}
+[2026-12-20 15:44:09] Début de l'agent 'discover'
+[2026-12-20 15:44:09] Fin de l'agent 'discover' en 0.0s — ok=True — {"decouvertes": 9, "articles": 311, "essais": 286, "essais_france": 52, "essais_recrutement": 55, "etudes_animales": 7, "essais_france_tous_sujets": 17, "veille_fr_elements": 109, "veille_fr_sources": 13}
+[2026-12-20 15:44:09] Début de l'agent 'verify'
+[2026-12-20 15:51:10] Fin de l'agent 'verify' en 421.2s — ok=False — {"affirmations": {"erreur": 7, "confirme": 1, "introuvable": 1}, "liens": {"ok": 162, "protege": 44, "erreur reseau": 11, "casse": 1}, "total_liens": 218, "liens_casses": ["https://www.chu-lille.fr/services/centre-devaluation-et-de-traitement-de-la-douleur-chronique"], "benchmark": {"confirme": 14}}
+[2026-12-20 15:51:10] Début de l'agent 'test'
+[2026-12-20 15:51:36] Début de l'agent 'scout'
+[2026-12-20 15:51:36] Fin de l'agent 'scout' en 4.0s — ok=True — {"agent": "scout"}
+[2026-12-20 15:51:36] Début de l'agent 'reader'
+[2026-12-20 15:51:36] Fin de l'agent 'reader' en 4.0s — ok=True — {"agent": "reader"}
+[2026-12-20 15:51:36] Début de l'agent 'discover'
+[2026-12-20 15:51:36] Fin de l'agent 'discover' en 4.0s — ok=True — {"agent": "discover"}
+[2026-12-20 15:51:36] Budget de cycle épuisé (10 s) avant l'agent 'verify' ; cycle mis en pause pour reprise.
+[2026-12-20 15:51:36] ALERTE VEILLE : Cycle borné : budget avant l'étape verify ; reprise automatique dans watch ou avec run --reprendre. ; Rapport non produit pour ce cycle (dernier rapport : 72.3 h).
+[2026-12-20 15:51:36] Cycle terminé (run 1, statut partial, 12.0s)
+[2026-12-20 15:51:36] Reprise du cycle 1 : 3 étape(s) déjà faite(s), sans budget
+[2026-12-20 15:51:36] Début de l'agent 'verify'
+[2026-12-20 15:51:36] Fin de l'agent 'verify' en 0.0s — ok=True — {"agent": "verify"}
+[2026-12-20 15:51:36] Début de l'agent 'test'
+[2026-12-20 15:51:36] Fin de l'agent 'test' en 0.0s — ok=True — {"agent": "test"}
+[2026-12-20 15:51:36] Début de l'agent 'neon'
+[2026-12-20 15:51:37] Fin de l'agent 'neon' en 0.0s — ok=True — {"agent": "neon"}
+[2026-12-20 15:51:37] Début de l'agent 'synthesize'
+[2026-12-20 15:51:37] Fin de l'agent 'synthesize' en 0.0s — ok=True — {"agent": "synthesize"}
+[2026-12-20 15:51:37] Début de l'agent 'critic'
+[2026-12-20 15:51:37] Fin de l'agent 'critic' en 0.0s — ok=True — {"agent": "critic"}
+[2026-12-20 15:51:37] ALERTE VEILLE : Rapport introuvable : C:\Users\TheBox\AppData\Local\Temp\tmpweeizc1r\rapport_perso\RAPPORT_ESSAIM.md.
+[2026-12-20 15:51:37] Cycle repris terminé (run 1, statut ok, 0.0s)
+[2026-12-20 15:51:41] Fin de l'agent 'test' en 31.0s — ok=True — {"tests": "ok", "code": 0, "message": "266 tests — OK", "problemes_donnees": 0}
+[2026-12-20 15:51:41] Début de l'agent 'neon'
+[2026-12-20 15:51:41] Fin de l'agent 'neon' en 0.0s — ok=True — {"statut": "ignore", "raison": "option --no-neon", "requetes_proposees": 0}
+[2026-12-20 15:51:41] Début de l'agent 'synthesize'
+[2026-12-20 15:57:16] Fin de l'agent 'synthesize' en 335.0s — ok=True — {"rapport": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_Migraines\\RAPPORT_ESSAIM.md", "octets": 104386, "resume_json": "C:\\Users\\TheBox\\.freebuff\\worktrees\\65010c7a\\5a3ca888f4c34e680d53e406fb0ff21cacd3d387dc855451\\Recherche_
+[2026-12-20 15:57:16] Début de l'agent 'critic'
+[2026-12-20 15:57:16] Fin de l'agent 'critic' en 0.0s — ok=True — {"problemes": 0, "octets_rapport": 104386}
+[2026-12-20 15:57:16] ALERTE VEILLE : Cycle partiel : verify. ; Quota ou accès limité par source : crossref (429 : 22, 403 : 0), has (429 : 0, 403 : 1). ; Sources en erreur : EndoFrance. ; Sources sans élément : ANSM. ; Sources joignables mais contenu ancien : SFEMC. ; Sources joignables mais contenu sans date : MIG-ESND (Health Data Hub). ; Silence prolongé (seuil 3 cycles) : SFETD (14 cycles), HAS (14 cycles).
+[2026-12-20 15:57:16] Cycle terminé (run 33, statut partial, 804.3s)

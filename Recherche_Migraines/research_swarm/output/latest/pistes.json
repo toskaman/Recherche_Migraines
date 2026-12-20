@@ -1,39 +1,16 @@
 [
   {
-    "id": 1,
-    "piste_key": "france_trials",
-    "title": "Essais du corpus avec un site en France : 1 sur 45",
-    "detail": "Parmi les essais du corpus (migraine liée aux règles) : 1 essai(s) sur 45 incluent un site en France (2 %). À suivre : NCT03152305.",
-    "score": 8.8,
-    "statut": "nouvelle",
-    "decision": "a_valider",
-    "note": "",
-    "seen_count": 1,
-    "first_seen_run": 32,
-    "last_seen_run": 32,
-    "evidence": [
-      {
-        "type": "essai",
-        "ref": "NCT03152305",
-        "id": 33,
-        "title": "Intracranial Pressure During Migraine"
-      }
-    ],
-    "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
-  },
-  {
     "id": 2,
     "piste_key": "france_watch",
     "title": "Essais migraine actifs avec site en France (tous sujets) : 17",
     "detail": "17 essai(s) actif(s) sur la migraine avec au moins un site en France (tous sujets, registre ClinicalTrials.gov). Piste : partenariat avec les équipes françaises de ces essais. Exemples : NCT07067112, NCT07177885, NCT07691164, NCT07877493, NCT06426316, NCT06623188.",
     "score": 8.5,
-    "statut": "nouvelle",
+    "statut": "suivie",
     "decision": "a_valider",
     "note": "",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_run": 32,
-    "last_seen_run": 32,
+    "last_seen_run": 33,
     "evidence": [
       {
         "type": "reference",
@@ -44,24 +21,34 @@
         "ref": "NCT07177885"
       },
       {
-        "type": "reference",
-        "ref": "NCT07691164"
+        "type": "essai",
+        "ref": "NCT07691164",
+        "id": 179,
+        "title": "Evolution of the Cognitive Profile and Quality of Life of Adult Patients Suffering From Severe Migraines Under Preventive Treatment"
       },
       {
-        "type": "reference",
-        "ref": "NCT07877493"
+        "type": "essai",
+        "ref": "NCT07877493",
+        "id": 205,
+        "title": "Psychological Support for Chronic Migraine Patients Treated With Anti-CGRP (Anti-Calcitonin Gene-Related Peptide ) Monoclonal Antibodies"
       },
       {
-        "type": "reference",
-        "ref": "NCT06426316"
+        "type": "essai",
+        "ref": "NCT06426316",
+        "id": 206,
+        "title": "The Role of Cytokines and Regulatory T Lymphocytes in Migraine Pathophysiology."
       },
       {
-        "type": "reference",
-        "ref": "NCT06623188"
+        "type": "essai",
+        "ref": "NCT06623188",
+        "id": 111,
+        "title": "Treatment of Episodic Migraine With AURICular Neuromodulation"
       },
       {
-        "type": "reference",
-        "ref": "NCT07018700"
+        "type": "essai",
+        "ref": "NCT07018700",
+        "id": 216,
+        "title": "A Clinical Trial to Evaluate Efficacy and Safety of Xeomin® Injections for Preventing Episodic Migraine"
       },
       {
         "type": "reference",
@@ -77,97 +64,20 @@
       }
     ],
     "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
-  },
-  {
-    "id": 3,
-    "piste_key": "care_pathway_gap",
-    "title": "Parcours et diagnostic : 19 article(s) récent(s), 0 essai(s)",
-    "detail": "19 article(s) depuis 2022 traitent du diagnostic ou du parcours de soins ; 0 essai(s) du corpus portent sur ce thème.",
-    "score": 8.5,
-    "statut": "nouvelle",
-    "decision": "a_valider",
-    "note": "",
-    "seen_count": 1,
-    "first_seen_run": 32,
-    "last_seen_run": 32,
-    "evidence": [
-      {
-        "type": "article",
-        "ref": "42492556",
-        "id": 141,
-        "title": "Tolerability, safety, and efficacy of atogepant versus topiramate in adults with migraine (TEMPLE): a randomised, head-to-head, phase 3b trial."
-      },
-      {
-        "type": "article",
-        "ref": "42210070",
-        "id": 96,
-        "title": "Clinical and social burden of migraine in Japanese males: a cross-sectional comparison with females without menstrual migraine."
-      },
-      {
-        "type": "article",
-        "ref": "42483148",
-        "id": 95,
-        "title": "Prevalence of Risk of Iron Deficiency."
-      },
-      {
-        "type": "article",
-        "ref": "41324222",
-        "id": 80,
-        "title": "Vestibular migraine. Clinical and diagnostic challenges, and emerging therapeutic approaches."
-      },
-      {
-        "type": "article",
-        "ref": "41934093",
-        "id": 51,
-        "title": "Migraine across the menopausal transition and beyond: A narrative review."
-      },
-      {
-        "type": "article",
-        "ref": "39838307",
-        "id": 154,
-        "title": "The epidemiology and unmet need of migraine in five european countries: results from the national health and wellness survey."
-      },
-      {
-        "type": "article",
-        "ref": "41225335",
-        "id": 108,
-        "title": "Short-term prevention of perimenstrual migraine with rimegepant."
-      },
-      {
-        "type": "article",
-        "ref": "40586413",
-        "id": 94,
-        "title": "Underdiagnosis and impact of menstrual migraine in real-world clinical practice: A real-world survey."
-      },
-      {
-        "type": "article",
-        "ref": "40085393",
-        "id": 74,
-        "title": "Menopause, Perimenopause, and Migraine: Understanding the Intersections and Implications for Treatment."
-      },
-      {
-        "type": "article",
-        "ref": "39979846",
-        "id": 59,
-        "title": "Migraine and stroke: correlation, coexistence, dependence - a modern perspective."
-      }
-    ],
-    "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
+    "updated_at": "2026-12-20T15:51:41+00:00"
   },
   {
     "id": 4,
     "piste_key": "french_watch",
-    "title": "Veille sources françaises : 94 élément(s) unique(s)",
-    "detail": "94 élément(s) unique(s) issu(s) de 12 source(s) française(s) (Open Medic, eDOL-CephaMig, MIG-ESND, SFEMC/SFETD, HAS/ANSM, La Voix des Migraineux, EndoFrance, AFC, HAL et thèses). Répartition : AFC (Association Française des Céphalées) (9), ANSM (2), eDOL-CephaMig (Fondation Analgesia / SFEMC) (1),…",
+    "title": "Veille sources françaises : 109 élément(s) unique(s)",
+    "detail": "109 élément(s) unique(s) issu(s) de 13 source(s) française(s) (Open Medic, eDOL-CephaMig, MIG-ESND, SFEMC/SFETD, HAS/ANSM, La Voix des Migraineux, EndoFrance, AFC, HAL et thèses). Répartition : AFC (Association Française des Céphalées) (9), ANSM (2), eDOL-CephaMig (Fondation Analgesia / SFEMC) (1),…",
     "score": 8.0,
-    "statut": "nouvelle",
+    "statut": "suivie",
     "decision": "a_valider",
     "note": "",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_run": 32,
-    "last_seen_run": 32,
+    "last_seen_run": 33,
     "evidence": [
       {
         "type": "veille_fr",
@@ -231,50 +141,199 @@
       }
     ],
     "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
+    "updated_at": "2026-12-20T15:51:41+00:00"
+  },
+  {
+    "id": 1,
+    "piste_key": "france_trials",
+    "title": "Essais du corpus avec un site en France : 52 sur 286",
+    "detail": "Parmi les essais du corpus (migraine liée aux règles) : 52 essai(s) sur 286 incluent un site en France (18 %). À suivre : 2024-511101-28-00, NCT07598045, NCT07877493, NCT07691164, 2024-515715-22-00, 2024-515682-34-00.",
+    "score": 7.4,
+    "statut": "suivie",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 2,
+    "first_seen_run": 32,
+    "last_seen_run": 33,
+    "evidence": [
+      {
+        "type": "essai",
+        "ref": "2024-511101-28-00",
+        "id": 240,
+        "title": "A multicentre, randomised, double-blind, placebo-controlled, dose escalation and dose finding phase II study to evaluate the safety and efficacy of IPN10200 in…"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07598045",
+        "id": 218,
+        "title": "Effect of Anti-IL-6 Treatments on Migraine in Patients Treated With Anti-IL-6 Therapy for a Rheumatic Disease"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07877493",
+        "id": 205,
+        "title": "Psychological Support for Chronic Migraine Patients Treated With Anti-CGRP (Anti-Calcitonin Gene-Related Peptide ) Monoclonal Antibodies"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07691164",
+        "id": 179,
+        "title": "Evolution of the Cognitive Profile and Quality of Life of Adult Patients Suffering From Severe Migraines Under Preventive Treatment"
+      },
+      {
+        "type": "essai",
+        "ref": "2024-515715-22-00",
+        "id": 237,
+        "title": "A Phase 3, randomized, double-blind, placebo-controlled, multicenter, clinical trial with extension period to evaluate the efficacy and safety of Xeomin® injec…"
+      },
+      {
+        "type": "essai",
+        "ref": "2024-515682-34-00",
+        "id": 236,
+        "title": "A Phase 3, randomized, double-blind, placebo-controlled, multicenter, clinical trial with extension period to evaluate the efficacy and safety of Xeomin® injec…"
+      },
+      {
+        "type": "essai",
+        "ref": "2024-516044-25-00",
+        "id": 225,
+        "title": "ASIC Channels and Migraine Disease - Proof-of-Concept Study on the Efficacy of Amiloride in Migraine Aura Prophylaxis"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07018700",
+        "id": 216,
+        "title": "A Clinical Trial to Evaluate Efficacy and Safety of Xeomin® Injections for Preventing Episodic Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT06426316",
+        "id": 206,
+        "title": "The Role of Cytokines and Regulatory T Lymphocytes in Migraine Pathophysiology."
+      },
+      {
+        "type": "essai",
+        "ref": "NCT06623188",
+        "id": 111,
+        "title": "Treatment of Episodic Migraine With AURICular Neuromodulation"
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-20T15:51:41+00:00"
   },
   {
     "id": 5,
     "piste_key": "non_drug_gap",
-    "title": "Approches non médicamenteuses dans les essais : 2 sur 45",
-    "detail": "2 essai(s) sur 45 portent sur une approche non médicamenteuse (4 %). Exemples : NCT07023926, NCT02592681.",
-    "score": 7.6,
-    "statut": "nouvelle",
+    "title": "Approches non médicamenteuses dans les essais : 22 sur 286",
+    "detail": "22 essai(s) sur 286 portent sur une approche non médicamenteuse (8 %). Exemples : ChiCTR2600138121, NCT07691164, NCT07292090, NCT07348783, NCT07599228, NCT07425041.",
+    "score": 7.4,
+    "statut": "suivie",
     "decision": "a_valider",
     "note": "",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_run": 32,
-    "last_seen_run": 32,
+    "last_seen_run": 33,
     "evidence": [
+      {
+        "type": "essai",
+        "ref": "ChiCTR2600138121",
+        "id": 275,
+        "title": "Brain Imaging Features of Pain Pathways in Patients with Migraine without Aura and the Mechanisms of Aerobic Exercise Intervention"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07691164",
+        "id": 179,
+        "title": "Evolution of the Cognitive Profile and Quality of Life of Adult Patients Suffering From Severe Migraines Under Preventive Treatment"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07292090",
+        "id": 127,
+        "title": "Yogabased Movements for Primary Headaches (Migraine and/or Cluster Headache) - YOURHEAD - a Pilot Study"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07348783",
+        "id": 125,
+        "title": "Yogabased Movements for Primary Headaches (Migraine and/or Cluster Headache) - YOURHEAD"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07599228",
+        "id": 60,
+        "title": "Using Virtual Reality to Teach Mindfulness to People With Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07425041",
+        "id": 52,
+        "title": "Effectiveness of Manual Lymphatic Drainage in the Physiotherapeutic Treatment of Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07850622",
+        "id": 153,
+        "title": "High-Intensity Interval Training and Progressive Muscle Relaxation as a Movement-Based Group Intervention for the Non-Pharmacological Prevention of Adolescent…"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07403175",
+        "id": 96,
+        "title": "Synergistic Impact of Postural Correction Interventions and Sustained Natural Apophyseal Glides in Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT06967909",
+        "id": 83,
+        "title": "Tai Chi and Acupuncture on Migraine Attack Prevention and Brain White Matter Changes"
+      },
       {
         "type": "essai",
         "ref": "NCT07023926",
         "id": 29,
         "title": "The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually Related Migraine"
-      },
-      {
-        "type": "essai",
-        "ref": "NCT02592681",
-        "id": 11,
-        "title": "Comparison of the Prophylactic Effect Between Acupuncture and Acupressure on Menstrual Migraine"
       }
     ],
     "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
+    "updated_at": "2026-12-20T15:51:41+00:00"
   },
   {
     "id": 6,
     "piste_key": "recruiting_watch",
-    "title": "Essais en cours de recrutement ou actifs : 6",
-    "detail": "NCT07916571 (NOT_YET_RECRUITING) Migraine Menopause Study ; NCT07634146 (NOT_YET_RECRUITING) Evaluation of the Migraceutics® Phase-Specific Dietary Supplement Reg… ; NCT07023926 (RECRUITING) The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually… ; NCT06641466 (RECRUITING) A Study to…",
+    "title": "Essais en cours de recrutement ou actifs : 55",
+    "detail": "NCT08000278 (NOT_YET_RECRUITING) Selective Activation of the Amylin Receptors in Migraine ; NCT07772427 (NOT_YET_RECRUITING) Neuromodulation During the Prodrome to Prevent Disabling Migraine Att… ; NCT07963605 (NOT_YET_RECRUITING) A Long-term Trial of Bocunebart in Adults With Chronic Migraine Wher…",
     "score": 7.0,
-    "statut": "nouvelle",
+    "statut": "suivie",
     "decision": "a_valider",
     "note": "",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_run": 32,
-    "last_seen_run": 32,
+    "last_seen_run": 33,
     "evidence": [
+      {
+        "type": "essai",
+        "ref": "NCT08000278",
+        "id": 176,
+        "title": "Selective Activation of the Amylin Receptors in Migraine"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07772427",
+        "id": 139,
+        "title": "Neuromodulation During the Prodrome to Prevent Disabling Migraine Attacks in Youth"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07963605",
+        "id": 99,
+        "title": "A Long-term Trial of Bocunebart in Adults With Chronic Migraine Where All Participants Receive Bocunebart"
+      },
+      {
+        "type": "essai",
+        "ref": "NCT07497854",
+        "id": 97,
+        "title": "A Study to Learn About the Study Medicine NURTEC® ODT 75 mg After it is Released Into the Markets in Korea"
+      },
       {
         "type": "essai",
         "ref": "NCT07916571",
@@ -283,51 +342,87 @@
       },
       {
         "type": "essai",
-        "ref": "NCT07634146",
-        "id": 22,
-        "title": "Evaluation of the Migraceutics® Phase-Specific Dietary Supplement Regimen on Quality of Life, Work Productivity, and Biomarkers in Adult Migraineurs: The Migra…"
+        "ref": "ITMCTR2026002873",
+        "id": 286,
+        "title": "Observation on the Clinical Efficacy of Huoxue Tongluo Tincture via Dynamic Temperature-Controlled Transdermal Delivery for the Treatment of Migraine"
       },
       {
         "type": "essai",
-        "ref": "NCT07023926",
-        "id": 29,
-        "title": "The Efficacy and Safety of Acupuncture for Prophylaxis of Menstrually Related Migraine"
+        "ref": "ITMCTR2026002998",
+        "id": 283,
+        "title": "Exploratory Study on the Traditional Chinese Medicine Syndrome Characteristics of Comorbid Chronic Migraine and Depression Disorder and the Intervention of Jie…"
       },
       {
         "type": "essai",
-        "ref": "NCT06641466",
-        "id": 8,
-        "title": "A Study to Learn About the Study Medicine Called Rimegepant in Women When Used for Intermittent Prevention of Menstrual Migraine"
+        "ref": "NCT07984886",
+        "id": 280,
+        "title": "Efficacy and Safety-Tolerability of EP102 in Treatment of Migraine"
       },
       {
         "type": "essai",
-        "ref": "NCT06659120",
-        "id": 27,
-        "title": "Fremanezumab for the Prevention of Menstrually-related Migraine Attacks"
+        "ref": "RBR-8yntk7b",
+        "id": 277,
+        "title": "The study of the efficacy of low-intensity electric current applied to the scalp of people with migraines."
       },
       {
         "type": "essai",
-        "ref": "NCT06417775",
-        "id": 24,
-        "title": "Study of Oral Ubrogepant to Assess Adverse Events and Change in Disease Activity in Adult Participants With Menstrual Migraine"
+        "ref": "NCT07877493",
+        "id": 205,
+        "title": "Psychological Support for Chronic Migraine Patients Treated With Anti-CGRP (Anti-Calcitonin Gene-Related Peptide ) Monoclonal Antibodies"
       }
     ],
     "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
+    "updated_at": "2026-12-20T15:51:41+00:00"
   },
   {
     "id": 7,
     "piste_key": "animal_studies",
-    "title": "Études animales dans le corpus : 1",
-    "detail": "1 article(s) portent sur des modèles animaux (rongeurs, cycle œstral, retrait hormonal). Piste : collaborations précliniques sur les mécanismes (estradiol, CGRP, progestérone). Exemples : 37237336.",
+    "title": "Études animales dans le corpus : 7",
+    "detail": "7 article(s) portent sur des modèles animaux (rongeurs, cycle œstral, retrait hormonal). Piste : collaborations précliniques sur les mécanismes (estradiol, CGRP, progestérone). Exemples : PPR1307521, PPR1377632, PPR1390625, PPR1396740, 40931761, 36454715.",
     "score": 6.5,
-    "statut": "nouvelle",
+    "statut": "suivie",
     "decision": "a_valider",
     "note": "",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_run": 32,
-    "last_seen_run": 32,
+    "last_seen_run": 33,
     "evidence": [
+      {
+        "type": "article",
+        "ref": "PPR1307521",
+        "id": 291,
+        "title": "Targeting TRPC5 ameliorates acute migraine symptoms and chronic central sensitization by blocking the PI3K-Akt/P2X7R/IL-1β cascade"
+      },
+      {
+        "type": "article",
+        "ref": "PPR1377632",
+        "id": 276,
+        "title": "Histamine H 3 receptor expression in trigeminal ganglion and migraine-related regions in rat brain"
+      },
+      {
+        "type": "article",
+        "ref": "PPR1390625",
+        "id": 275,
+        "title": "Ninjurin-1 is differentially regulated in the dura mater and trigeminal ganglion and blockade of its N-terminal adhesion motif attenuates nitroglycerin-induced…"
+      },
+      {
+        "type": "article",
+        "ref": "PPR1396740",
+        "id": 274,
+        "title": "TRPV1-expressing neurons are dispensable for photophobia: evidence from a novel mouse Light Sensitivity Assay (LSA)"
+      },
+      {
+        "type": "article",
+        "ref": "40931761",
+        "id": 248,
+        "title": "PACAP versus CGRP in migraine: From mouse models to clinical translation."
+      },
+      {
+        "type": "article",
+        "ref": "36454715",
+        "id": 243,
+        "title": "CGRP physiology, pharmacology, and therapeutic targets: migraine and beyond."
+      },
       {
         "type": "article",
         "ref": "37237336",
@@ -336,45 +431,122 @@
       }
     ],
     "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
+    "updated_at": "2026-12-20T15:51:41+00:00"
   },
   {
     "id": 8,
     "piste_key": "top_cited_paper",
-    "title": "Article le plus cité : The International Classification of Headache Disorders, 3rd edition (beta version)",
-    "detail": "Cephalalgia (2013) — 8212 citations — https://doi.org/10.1177/0333102413485658",
+    "title": "Article le plus cité : Global burden of 369 diseases and injuries in 204 countries and territories, 1990–20…",
+    "detail": "The Lancet (2020) — 23329 citations — https://doi.org/10.1016/s0140-6736(20)30925-9",
     "score": 6.0,
-    "statut": "nouvelle",
+    "statut": "suivie",
     "decision": "a_valider",
     "note": "",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_run": 32,
-    "last_seen_run": 32,
+    "last_seen_run": 33,
     "evidence": [
       {
         "type": "article",
-        "ref": "W2769724041",
-        "id": 1,
-        "title": "The International Classification of Headache Disorders, 3rd edition (beta version)"
+        "ref": "W3092849554",
+        "id": 267,
+        "title": "Global burden of 369 diseases and injuries in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019"
       }
     ],
     "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
+    "updated_at": "2026-12-20T15:51:41+00:00"
+  },
+  {
+    "id": 3,
+    "piste_key": "care_pathway_gap",
+    "title": "Parcours et diagnostic : 37 article(s) récent(s), 4 essai(s)",
+    "detail": "37 article(s) depuis 2022 traitent du diagnostic ou du parcours de soins ; 4 essai(s) du corpus portent sur ce thème.",
+    "score": 5.0,
+    "statut": "suivie",
+    "decision": "a_valider",
+    "note": "",
+    "seen_count": 2,
+    "first_seen_run": 32,
+    "last_seen_run": 33,
+    "evidence": [
+      {
+        "type": "article",
+        "ref": "PPR916223",
+        "id": 283,
+        "title": "Enhancing Acute Migraine Treatment: Exploring Solid Lipid Nanoparticles and Nanostructured Lipid Carriers for the Nose-to-Brain Route"
+      },
+      {
+        "type": "article",
+        "ref": "PPR1144831",
+        "id": 303,
+        "title": "ABO blood group distribution in migraine patients; the relationship of phenotypes with migraine subtypes, clinical features, and white matter lesions: A Retros…"
+      },
+      {
+        "type": "article",
+        "ref": "PPR1247420",
+        "id": 293,
+        "title": "Persistence of pharmacological migraine prevention based on statutory health insurance claims data from Germany: A retrospective cohort study"
+      },
+      {
+        "type": "article",
+        "ref": "PPR1363643",
+        "id": 279,
+        "title": "Higher platelet counts are associated with migraine risk across three cohorts among more than 21,000 cases"
+      },
+      {
+        "type": "article",
+        "ref": "41321235",
+        "id": 232,
+        "title": "2025 guideline update to acute treatment of migraine for adults in the emergency department: The American Headache Society evidence assessment of parenteral ph…"
+      },
+      {
+        "type": "article",
+        "ref": "42492556",
+        "id": 141,
+        "title": "Tolerability, safety, and efficacy of atogepant versus topiramate in adults with migraine (TEMPLE): a randomised, head-to-head, phase 3b trial."
+      },
+      {
+        "type": "article",
+        "ref": "42210070",
+        "id": 96,
+        "title": "Clinical and social burden of migraine in Japanese males: a cross-sectional comparison with females without menstrual migraine."
+      },
+      {
+        "type": "article",
+        "ref": "42483148",
+        "id": 95,
+        "title": "Prevalence of Risk of Iron Deficiency."
+      },
+      {
+        "type": "article",
+        "ref": "41324222",
+        "id": 80,
+        "title": "Vestibular migraine. Clinical and diagnostic challenges, and emerging therapeutic approaches."
+      },
+      {
+        "type": "article",
+        "ref": "41934093",
+        "id": 51,
+        "title": "Migraine across the menopausal transition and beyond: A narrative review."
+      }
+    ],
+    "created_at": "2026-12-17T15:31:45+00:00",
+    "updated_at": "2026-12-20T15:51:41+00:00"
   },
   {
     "id": 9,
     "piste_key": "publication_trend",
     "title": "Tendance des publications (8 dernières années du corpus)",
-    "detail": "2019 : 4 ; 2020 : 8 ; 2021 : 12 ; 2022 : 8 ; 2023 : 17 ; 2024 : 11 ; 2025 : 13 ; 2026 : 18",
+    "detail": "2019 : 13 ; 2020 : 18 ; 2021 : 20 ; 2022 : 16 ; 2023 : 31 ; 2024 : 23 ; 2025 : 31 ; 2026 : 36",
     "score": 4.0,
-    "statut": "nouvelle",
+    "statut": "suivie",
     "decision": "a_valider",
     "note": "",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_run": 32,
-    "last_seen_run": 32,
+    "last_seen_run": 33,
     "evidence": [],
     "created_at": "2026-12-17T15:31:45+00:00",
-    "updated_at": "2026-12-17T15:31:45+00:00"
+    "updated_at": "2026-12-20T15:51:41+00:00"
   }
 ]
