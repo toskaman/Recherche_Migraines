@@ -2,9 +2,71 @@
 
 # Recherche_Migraines
 
-**Documents de travail — migraine (France), axe principal : migraine liée aux règles**
+**Recherche sur la migraine en France, avec un axe principal sur la migraine liée aux règles — une base de preuves sourcée et reproductible, construite ouvertement avant tout lancement d'étude.**
 
 Dernière mise à jour : 20 décembre 2026
+
+> **En une phrase.** En 2025, 946 027 personnes en France ont reçu au moins un triptan remboursé. Or les études par agenda montrent que l'auto-déclaration et la classification ICHD-3 concordent mal. Ce dépôt documente cet écart, le fardeau de la migraine, le parcours de soins et les essais en cours — avec des sources datées et des chiffres vérifiables.
+
+## Ce qui ressort
+
+| Constat | Ce que disent les données | Source |
+| --- | --- | --- |
+| **L'auto-déclaration n'est pas l'ICHD-3** | Sur 607 participants, 83 % s'auto-déclaraient migraineux contre 66 % classés migraineux en ICHD-3 par agenda ; sensibilité 85 %, spécificité 21 %, VPP 68 %, VPN 42 % ; forme menstruelle pure 0,3 % contre 7 %. | Verhagen 2022, [PMC9535967](https://pmc.ncbi.nlm.nih.gov/articles/PMC9535967), confirmé le 19/12/2026 |
+| **Un poids national mesurable** | 2025 : 946 027 bénéficiaires de triptans, 4 814 748 boîtes, 66,27 M€ de base de remboursement (BSE). Les femmes de 20–59 ans représentent 590 038 bénéficiaires (62,4 %), 2 791 548 boîtes (58,0 %) et 35,08 M€ de BSE (52,9 %). | [Open Medic](https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/) ; notre recalcul dans [la note Open Medic](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) |
+| **Le problème principal n'est pas la prévalence, mais la reconnaissance** | FRAMIG 3, 10 532 adultes : 11,2 % de migraine stricte + 10,1 % de migraine probable ; 60 % des migraineux ignoraient l'être. DREES : 46,8 % de céphalalgiques, 13,3 % de migraine possible, 5,4 % de migraine stricte ; 77,3 % de femmes parmi les cas stricts. | [FRAMIG 3](https://pubmed.ncbi.nlm.nih.gov/16305603) et [DREES ER542](https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/er542.pdf), confirmés le 19/12/2026 |
+| **Un impact élevé, surtout chez les femmes** | La Voix des Migraineux 2022 : 683 participants, 92,4 % de femmes, 96 % d'impact important à sévère au HIT-6, 70,7 % de MIDAS sévère. L'enquête 2025 compte 1 095 répondants, 95 % de femmes. | [PMC11995651](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995651), confirmé le 19/12/2026 |
+| **Ce que font réellement les médecins généralistes** | My-LIFE, 201 MG dans 5 pays européens (dont 41 en France) : 85 % demandent au moins une fois un agenda des crises, 62 % un simple carnet ; seuls 48 % utilisent des échelles validées, et ID-Migraine est utilisée par 63 % d'entre eux. | [PMC7780632](https://pmc.ncbi.nlm.nih.gov/articles/PMC7780632), confirmé le 19/12/2026 |
+| **Trois essais à suivre — la France n'y figure pas** | **LUNA** (NCT06806293, 468 participants, terminé en novembre 2026) : communiqué du promoteur, −1,20 contre −0,40 jour de migraine, p<0,0001, 76,0 % contre 32,0 % de répondeurs. **MOSAIC** (NCT06417775, États-Unis/Porto Rico) : communiqué, 69,1 % contre 41,2 % de répondeurs. **Rimégépant** (NCT06641466 / CTIS 2024-517121-10-00, 15 pays) : statuts divergents dans les registres. | ClinicalTrials.gov, CTIS et communiqués, vérifiés le 20/12/2026. **Les résultats de communiqués ne sont pas évalués par les pairs.** |
+
+## Chiffres vérifiés et sources primaires
+
+**Règle de vérification :** un chiffre n'est « vérifié » qu'après une revue manuelle sur la source primaire, avec la date et l'URL du contrôle. Les 14 chiffres clés ci-dessous ont été revus et confirmés le **19 décembre 2026** ; la prochaine revue est prévue le **15 janvier 2027**. Dossiers complets (notes, sources) : [`benchmark_reviews.json`](Recherche_Migraines/research_swarm/benchmark_reviews.json).
+
+| Chiffre vérifié | Contenu confirmé | Source primaire |
+| --- | --- | --- |
+| ComPaRe (AP-HP) | > 60 000 participants ; 7 296 dans *Douleurs chroniques* (sept. 2025) | [compare.aphp.fr](https://compare.aphp.fr/questce-que-compare) |
+| FRAMIG 3 | 10 532 adultes ; 11,2 % de migraine stricte + 10,1 % probable ; 60 % ne se savaient pas migraineux | [PubMed 16305603](https://pubmed.ncbi.nlm.nih.gov/16305603) |
+| E3N / E4N | 98 995 femmes ; étude ménopause, 56 202 femmes ménopausées ; migraineuses 9 543 → 11 030 ; HR hypertension 1,29 (IC 95 % 1,24–1,35) | [e3n-generations.fr](https://www.e3n-generations.fr/faq) |
+| Constances | 220 000 volontaires, 54 % de femmes ; accès CASD depuis octobre 2025 | [constances.fr](https://www.constances.fr/espace-scientifique/acces-a-constances/) |
+| NutriNet-Santé | > 182 000 participants ; échantillon analytique 2018 : 31 770 inclus sur 119 451 sollicités (8 042 hommes, 23 728 femmes) ; migraine 9,2 % des hommes / 25,7 % des femmes | [etude-nutrinet-sante.fr](https://etude-nutrinet-sante.fr/siteinfo/article/2) |
+| SNDS / Open Medic | Fichiers 2014–2025 ; 949 639 patients traités en 2025 (Redon et al., *Rev Neurol* 2026) contre 946 027 dans notre recalcul direct `NB_2025_atc4` (−0,38 %) ; 4,1 → 4,8 millions de boîtes ; 138,1 M€ → 66,3 M€ de BSE | [data.gouv.fr](https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/) ; [note de recalcul](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) |
+| Baromètre Santé publique France | 34 940 répondants ; aucun module migraine dans le questionnaire 2024 | [santepubliquefrance.fr](https://www.santepubliquefrance.fr/barometre-de-sante-publique-france-2024) |
+| DREES (enquête décennale Santé) | 46,8 % de céphalalgiques ; migraine possible 13,3 %, stricte 5,4 % (77,3 % de femmes) | [DREES ER542](https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/er542.pdf) |
+| eDOL-CephaMig | > 2 700 patients eDOL en 2025 ; cohorte nichée CephaMig annoncée pour 2027 (l'*Essentiel* 2025 annonçait 2026 — divergence documentée) | [fondation-analgesia.org](https://www.fondation-analgesia.org/projets-recherche-douleur-france/suivi-douleur-chronique-edol) |
+| MIG-ESND (Health Data Hub) | Cohorte rétrospective SNDS des patients migraineux traités par triptan, 2016–2021 | [health-data-hub.fr](https://health-data-hub.fr/projets/etude-mig-esnd-parcours-de-soin-des-patients-migraineux-en-france-0) |
+| La Voix des Migraineux | 1 095 répondants en 2025 (95 % de femmes) ; 683 en 2022 (92,4 % de femmes) ; 96 % d'impact important à sévère au HIT-6 ; 70,7 % de MIDAS sévère | [PMC11995651](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995651) |
+| My-LIFE | 201 MG dans 5 pays (dont 41 en France) ; 85 % demandent un agenda au moins une fois ; 62 % un carnet simple ; 36 % en 1re consultation ; 69 % au suivi ; ID-Migraine 63 % parmi les utilisateurs d'échelles validées | [PMC7780632](https://pmc.ncbi.nlm.nih.gov/articles/PMC7780632) |
+| Verhagen 2022 | 83 % en auto-déclaration contre 66 % en ICHD-3 par agenda ; Se 85 %, Sp 21 %, VPP 68 %, VPN 42 % ; forme menstruelle pure 0,3 % contre 7 % ; κ = 0,28 entre agenda ICHD-3 et modèle statistique | [PMC9535967](https://pmc.ncbi.nlm.nih.gov/articles/PMC9535967) |
+| Échelles de dépistage | Sensibilité / spécificité : ID-Migraine 0,81 / 0,75 ; MS-Q 0,82 / 0,97 ; MMAT 0,94 / 0,74 (gynécologie ; non validée en français) | [PubMed 12913201](https://pubmed.ncbi.nlm.nih.gov/12913201/) ; [BENCHMARK_OUTILS_BASES.md](Recherche_Migraines/research_swarm/BENCHMARK_OUTILS_BASES.md) |
+
+**Limites, dites simplement.** Ce sont des documents de travail : le projet n'est pas lancé et le protocole n'est ni validé ni soumis. Les chiffres sont datés et doivent être recontrôlés avant réutilisation. Le contrôle automatique du 20 décembre 2026 confirme 1 affirmation chiffrée sur 9 ; 7 n'ont pas pu être contrôlées (erreurs réseau ou HTTP 503) et 1 n'a pas été retrouvée par le contrôle automatique (étude de provocation CGRP, [PMC13846326](https://pmc.ncbi.nlm.nih.gov/articles/PMC13846326)). Sur 218 liens de documents : 162 OK, 44 protégés par des pages anti-robot, 1 cassé (annuaire du centre douleur du CHU Lille) et 11 autres erreurs. Détails : [`RAPPORT_ESSAIM.md` §6](Recherche_Migraines/RAPPORT_ESSAIM.md).
+
+## Preuves et reproductibilité
+
+- **Corpus (copie de travail, 20 décembre 2026) :** 311 publications, 286 essais cliniques, 70 publications avec texte intégral PMC, 52 essais liés à la France, 55 essais en recrutement, 135 entrées de veille française (26 doublons signalés).
+- **Contrôles automatiques :** **266 tests passent**, 0 problème de données.
+- **Méthode verrouillée :** le protocole de revue systématique vivante est en v1.1 et son verrou est inchangé (SHA-256 du protocole : `df571152d2948b6e9c5b630c8ad9e0e880595c8a9d4a8ad123e8a01275200f9b`).
+- **Chiffres recalculables :** les indicateurs Open Medic sont calculés directement à partir des fichiers CSV agrégés publics, avec définitions, totaux exacts et contrôles de cohérence interne dans la [note Open Medic](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) et [l'audit scientifique](Recherche_Migraines/AUDIT_SCIENTIFIQUE_2026-12-19.md) (§4).
+- **Chaîne de preuve :** [benchmark_reviews.json](Recherche_Migraines/research_swarm/benchmark_reviews.json) (14 chiffres, statut, date, URL, prochaine revue) et [benchmark_checks.json](Recherche_Migraines/research_swarm/benchmark_checks.json) (contrôles bruts), avec [claims.json](Recherche_Migraines/research_swarm/claims.json) pour les affirmations suivies.
+
+**Lire les preuves :**
+
+- [Audit scientifique du 19 décembre 2026 (mis à jour le 20 décembre 2026)](Recherche_Migraines/AUDIT_SCIENTIFIQUE_2026-12-19.md) — corrections, données confirmées, recalcul Open Medic, limites.
+- [Rapport de recherche tous sujets du 20 décembre 2026](Recherche_Migraines/RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md) — état des lieux, parcours, essais, cohortes, financements, veille.
+- [Note Open Medic 2014–2025](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) — méthode, tableaux, quatre figures.
+- [Deep research 2027](Recherche_Migraines/RAPPORT_DEEP_RESEARCH_2027.md) — financements, cohortes, éligibilités.
+- [Recherche approfondie](Recherche_Migraines/RECHERCHE_APPROFONDIE_MIGRAINE.md) — état de l'art et essais.
+- [Protocole de revue systématique vivante](Recherche_Migraines/PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.md) et [fichier de verrouillage](Recherche_Migraines/PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.lock.json).
+- [Rapport d'essaim](Recherche_Migraines/RAPPORT_ESSAIM.md) et [outil de veille](Recherche_Migraines/research_swarm/README.md).
+
+## Figures
+
+| Évolution 2014–2025 (femmes de 20–59 ans) | Structure 2025 par âge et sexe |
+| --- | --- |
+| ![Figure 1 — bénéficiaires de triptans et boîtes/BSE, 2014–2025](Recherche_Migraines/figures/fig1_evolution_2014_2025.png) | ![Figure 2 — bénéficiaires et BSE en 2025 par âge et sexe](Recherche_Migraines/figures/fig2_structure_age_sexe_2025.png) |
+
+*Source : Open Medic (Assurance Maladie), données publiques agrégées, aucune donnée individuelle. Aussi disponibles : [régions 2025](Recherche_Migraines/figures/fig3_regions_2025.png) et [prescripteurs 2025](Recherche_Migraines/figures/fig4_prescripteurs_2025.png).*
 
 ## Objet
 
@@ -40,7 +102,7 @@ Recherche_Migraines/
 └── research_swarm/   # outil Python de veille, tests et base bibliographique
 ```
 
-- **Repères** : `FILE_LECTURE_PRIORISEE.md` et `.csv` (file de lecture), `PAQUET_PREPARATION_2027.md` (index des actions et livrables), `MEMOIRE_RECHERCHE_LIENS.md` (sources déjà vérifiées).
+- **Repères** : `AUDIT_SCIENTIFIQUE_2026-12-19.md` (audit scientifique), `NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md` (recalcul Open Medic), `FILE_LECTURE_PRIORISEE.md` et `.csv` (file de lecture), `PAQUET_PREPARATION_2027.md` (index des actions et livrables), `MEMOIRE_RECHERCHE_LIENS.md` (sources déjà vérifiées).
 - **Contenu** : recherche sur la migraine (état de l'art, deep research, recherche complémentaire, campagne de recherches internet, recherche élargie à tous les sujets), note de concept et protocole du Projet 1, annexes (agenda et plan d'analyse, classification ICHD-3, gestion des données, AIPD, information), revue systématique vivante, veille, pilotage (dont le calendrier intégré et le registre des risques du Projet 1), qualification réglementaire et financement.
 - **Outil de veille** : voir `Recherche_Migraines/research_swarm/README.md`. Par défaut, il cherche la migraine liée aux règles, périmètre de la revue systématique vivante ; l'option `--perimetre migraine` cherche tous les sujets migraine, pas seulement le cycle. Les résultats de la recherche élargie du 20 décembre 2026 sont dans `RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md`.
 

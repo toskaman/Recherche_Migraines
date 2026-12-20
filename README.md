@@ -2,9 +2,71 @@
 
 # Recherche_Migraines
 
-**Working documents — migraine (France), main focus: menstrual migraine**
+**Migraine research in France, with a focus on menstrual migraine — a source-checked, reproducible evidence base built in the open before any study starts.**
 
 Last updated: 20 December 2026
+
+> **In one line.** In 2025, 946,027 people in France received at least one reimbursed triptan. Yet diary-based studies show that self-report and the ICHD-3 classification often disagree. This repository documents that gap, the burden of migraine, the care pathway and the treatment pipeline — with dated sources and checkable numbers.
+
+## What stands out
+
+| Finding | What the evidence says | Source |
+| --- | --- | --- |
+| **Self-report is not the same as ICHD-3** | In a 607-participant comparison, 83% self-reported migraine versus 66% classified by ICHD-3 from a diary; sensitivity 85%, specificity 21%, PPV 68%, NPV 42%; pure menstrual form 0.3% versus 7%. | Verhagen 2022, [PMC9535967](https://pmc.ncbi.nlm.nih.gov/articles/PMC9535967), confirmed 19 Dec 2026 |
+| **A measurable national treatment footprint** | 2025: 946,027 triptan beneficiaries, 4,814,748 boxes, €66.27M reimbursement base (BSE). Women aged 20–59 account for 590,038 beneficiaries (62.4%), 2,791,548 boxes (58.0%) and €35.08M BSE (52.9%). | [Open Medic](https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/); our recalculation in [the Open Medic note](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) |
+| **Prevalence is not the main problem — recognition is** | FRAMIG 3, 10,532 adults: 11.2% strict migraine + 10.1% probable migraine; 60% of migraine sufferers did not know they had migraine. DREES: 46.8% had headache, 13.3% possible migraine, 5.4% strict; 77.3% of strict cases were women. | [FRAMIG 3](https://pubmed.ncbi.nlm.nih.gov/16305603) and [DREES ER542](https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/er542.pdf), both confirmed 19 Dec 2026 |
+| **High impact, mostly in women** | La Voix des Migraineux 2022: 683 participants, 92.4% women, 96% substantial-to-severe HIT-6, 70.7% severe MIDAS. The 2025 survey had 1,095 respondents, 95% women. | [PMC11995651](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995651), confirmed 19 Dec 2026 |
+| **What general practitioners actually do** | My-LIFE, 201 GPs in 5 European countries (41 in France): 85% ask for a headache diary at least once, 62% a simple notebook; only 48% use validated scales, and ID-Migraine is used by 63% of those. | [PMC7780632](https://pmc.ncbi.nlm.nih.gov/articles/PMC7780632), confirmed 19 Dec 2026 |
+| **Three trials to watch — France is not listed** | **LUNA** (NCT06806293, 468 participants, completed November 2026): sponsor release, −1.20 versus −0.40 migraine days, p<0.0001, 76.0% versus 32.0% responders. **MOSAIC** (NCT06417775, US/Puerto Rico): sponsor release, 69.1% versus 41.2% responders. **Rimegepant** (NCT06641466 / CTIS 2024-517121-10-00, 15 countries): registry statuses differ. | ClinicalTrials.gov, CTIS and sponsor releases, checked 20 Dec 2026. **Press-release results are not peer-reviewed.** |
+
+## Verified figures and primary sources
+
+**Verification rule:** a figure counts as verified only after a manual check against the primary source, with the check date and URL recorded. The 14 benchmark figures below were reviewed and confirmed on **19 December 2026**; the next review is due on **15 January 2027**. Full records, with notes and sources: [`benchmark_reviews.json`](Recherche_Migraines/research_swarm/benchmark_reviews.json).
+
+| Verified figure | Confirmed content | Primary source |
+| --- | --- | --- |
+| ComPaRe (AP-HP) | > 60,000 participants; 7,296 in *Douleurs chroniques* (Sept 2025) | [compare.aphp.fr](https://compare.aphp.fr/questce-que-compare) |
+| FRAMIG 3 | 10,532 adults; 11.2% strict + 10.1% probable migraine; 60% unaware | [PubMed 16305603](https://pubmed.ncbi.nlm.nih.gov/16305603) |
+| E3N / E4N | 98,995 women; menopause study, 56,202 postmenopausal women; migraine 9,543 → 11,030; hypertension HR 1.29 (95% CI 1.24–1.35) | [e3n-generations.fr](https://www.e3n-generations.fr/faq) |
+| Constances | 220,000 volunteers, 54% women; CASD access since October 2025 | [constances.fr](https://www.constances.fr/espace-scientifique/acces-a-constances/) |
+| NutriNet-Santé | > 182,000 participants; 2018 analytic sample: 31,770 of 119,451 invited (8,042 men, 23,728 women); migraine 9.2% in men / 25.7% in women | [etude-nutrinet-sante.fr](https://etude-nutrinet-sante.fr/siteinfo/article/2) |
+| SNDS / Open Medic | 2014–2025 files; 949,639 treated patients in 2025 (Redon et al., *Rev Neurol* 2026) versus 946,027 in our direct `NB_2025_atc4` recalculation (−0.38%); 4.1 → 4.8 million boxes; €138.1M → €66.3M BSE | [data.gouv.fr](https://www.data.gouv.fr/api/1/datasets/open-medic-base-complete-sur-les-depenses-de-medicaments-interregimes/); [recalculation note](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) |
+| Santé publique France Barometer | 34,940 respondents; no migraine module in the 2024 questionnaire | [santepubliquefrance.fr](https://www.santepubliquefrance.fr/barometre-de-sante-publique-france-2024) |
+| DREES (decennial Health survey) | 46.8% headache; possible migraine 13.3%, strict 5.4% (77.3% women) | [DREES ER542](https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/er542.pdf) |
+| eDOL-CephaMig | > 2,700 eDOL patients in 2025; nested CephaMig cohort announced for 2027 (the 2025 *Essentiel* announced 2026 — divergence documented) | [fondation-analgesia.org](https://www.fondation-analgesia.org/projets-recherche-douleur-france/suivi-douleur-chronique-edol) |
+| MIG-ESND (Health Data Hub) | Retrospective SNDS cohort of triptan-treated migraine patients, 2016–2021 | [health-data-hub.fr](https://health-data-hub.fr/projets/etude-mig-esnd-parcours-de-soin-des-patients-migraineux-en-france-0) |
+| La Voix des Migraineux | 1,095 respondents in 2025 (95% women); 683 in 2022 (92.4% women); 96% substantial-to-severe HIT-6; 70.7% severe MIDAS | [PMC11995651](https://pmc.ncbi.nlm.nih.gov/articles/PMC11995651) |
+| My-LIFE | 201 GPs in 5 countries (41 in France); 85% ask for a diary at least once; 62% simple notebook; 36% first visit; 69% follow-up; ID-Migraine 63% among validated-scale users | [PMC7780632](https://pmc.ncbi.nlm.nih.gov/articles/PMC7780632) |
+| Verhagen 2022 | 83% self-report vs 66% ICHD-3 diary; Se 85%, Sp 21%, PPV 68%, NPV 42%; pure menstrual form 0.3% vs 7%; κ = 0.28 between ICHD-3 diary and statistical model | [PMC9535967](https://pmc.ncbi.nlm.nih.gov/articles/PMC9535967) |
+| Screening scales | Sensitivity / specificity: ID-Migraine 0.81 / 0.75; MS-Q 0.82 / 0.97; MMAT 0.94 / 0.74 (gynaecology; not validated in French) | [PubMed 12913201](https://pubmed.ncbi.nlm.nih.gov/12913201/); [BENCHMARK_OUTILS_BASES.md](Recherche_Migraines/research_swarm/BENCHMARK_OUTILS_BASES.md) |
+
+**Limits, stated plainly.** These are working documents: the project is not launched, and the protocol is not validated or submitted. Figures are dated snapshots and must be rechecked before reuse. The automated check of 20 December 2026 confirmed 1 of 9 tracked claims; 7 could not be checked because of network errors or HTTP 503, and 1 was not found by the automated check (a CGRP provocation study, [PMC13846326](https://pmc.ncbi.nlm.nih.gov/articles/PMC13846326)). It also checked 218 document links: 162 OK, 44 protected by anti-bot pages, 1 broken (the CHU Lille pain centre directory) and 11 other errors. Details: [`RAPPORT_ESSAIM.md` §6](Recherche_Migraines/RAPPORT_ESSAIM.md).
+
+## Evidence and reproducibility
+
+- **Corpus (working copy, 20 December 2026):** 311 publications, 286 clinical trials, 70 publications with PMC full text, 52 trials related to France, 55 recruiting trials, and 135 French watch entries (26 duplicates flagged).
+- **Automated checks:** **266 tests pass**, 0 data problems.
+- **Locked method:** the living systematic review protocol is v1.1 and its lock file is unchanged (SHA-256 of the protocol: `df571152d2948b6e9c5b630c8ad9e0e880595c8a9d4a8ad123e8a01275200f9b`).
+- **Recalculable figures:** Open Medic indicators are computed directly from the public aggregated CSV files, with definitions, exact totals and internal-consistency checks in the [Open Medic note](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) and the [scientific audit](Recherche_Migraines/AUDIT_SCIENTIFIQUE_2026-12-19.md) (§4).
+- **Evidence chain:** [benchmark_reviews.json](Recherche_Migraines/research_swarm/benchmark_reviews.json) (14 figures, status, date, URL, next review) and [benchmark_checks.json](Recherche_Migraines/research_swarm/benchmark_checks.json) (raw checks), with [claims.json](Recherche_Migraines/research_swarm/claims.json) for tracked claims.
+
+**Read the evidence:**
+
+- [Scientific audit, 19 December 2026 (updated 20 December 2026)](Recherche_Migraines/AUDIT_SCIENTIFIQUE_2026-12-19.md) — corrections, confirmed data, Open Medic recalculation, limits.
+- [All-topic research report, 20 December 2026](Recherche_Migraines/RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md) — state of play, care pathway, trials, cohorts, funding, watch.
+- [Open Medic note, 2014–2025](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) — method, tables, four figures.
+- [Deep research 2027](Recherche_Migraines/RAPPORT_DEEP_RESEARCH_2027.md) — funding, cohorts, eligibility.
+- [Focused review](Recherche_Migraines/RECHERCHE_APPROFONDIE_MIGRAINE.md) — state of the art and trials.
+- [Living systematic review protocol](Recherche_Migraines/PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.md) and [lock file](Recherche_Migraines/PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.lock.json).
+- [Watch report](Recherche_Migraines/RAPPORT_ESSAIM.md) and [watch tool](Recherche_Migraines/research_swarm/README.md).
+
+## Figures
+
+| 2014–2025 trend (women aged 20–59) | 2025 structure by age and sex |
+| --- | --- |
+| ![Figure 1 — triptan beneficiaries and boxes/BSE, 2014–2025](Recherche_Migraines/figures/fig1_evolution_2014_2025.png) | ![Figure 2 — 2025 beneficiaries and BSE by age and sex](Recherche_Migraines/figures/fig2_structure_age_sexe_2025.png) |
+
+*Source: Open Medic (Assurance Maladie), aggregated public data, no individual data. Also available: [2025 regions](Recherche_Migraines/figures/fig3_regions_2025.png) and [2025 prescribers](Recherche_Migraines/figures/fig4_prescripteurs_2025.png).*
 
 ## Purpose
 
@@ -40,7 +102,7 @@ Recherche_Migraines/
 └── research_swarm/   # Python watch tool, tests and bibliographic database
 ```
 
-- **Key files**: `FILE_LECTURE_PRIORISEE.md` and `.csv` (reading queue), `PAQUET_PREPARATION_2027.md` (index of actions and deliverables), `MEMOIRE_RECHERCHE_LIENS.md` (sources already checked).
+- **Key files**: `AUDIT_SCIENTIFIQUE_2026-12-19.md` (scientific audit), `NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md` (Open Medic recalculation), `FILE_LECTURE_PRIORISEE.md` and `.csv` (reading queue), `PAQUET_PREPARATION_2027.md` (index of actions and deliverables), `MEMOIRE_RECHERCHE_LIENS.md` (sources already checked).
 - **Content**: migraine research (state of the art, deep research, complementary research, internet search campaign, broad all-topic search), Project 1 concept note and protocol, annexes (diary and analysis plan, ICHD-3 classification, data management, data protection impact assessment, information sheet), living systematic review, watch, project management (including the integrated schedule and the risk register of Project 1), regulatory qualification and funding.
 - **Watch tool**: see `Recherche_Migraines/research_swarm/README.md`. By default it searches menstrual migraine, the scope of the living systematic review; the `--perimetre migraine` option searches all migraine topics, not only cycle-related ones. The results of the 20 December 2026 broad search are in `RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md`.
 
