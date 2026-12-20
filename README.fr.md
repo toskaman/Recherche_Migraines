@@ -60,6 +60,7 @@ Dernière mise à jour : 20 décembre 2026
 
 **Lire les preuves :**
 
+- [Note d'une page pour les chercheurs (PDF)](Recherche_Migraines/notes/NOTE_CHERCHEURS_1_PAGE.pdf) — cinq chiffres vérifiés, ce qu'ils prouvent, l'étude pilote prévue et les limites.
 - [Audit scientifique du 19 décembre 2026 (mis à jour le 20 décembre 2026)](Recherche_Migraines/AUDIT_SCIENTIFIQUE_2026-12-19.md) — corrections, données confirmées, recalcul Open Medic, limites.
 - [Rapport de recherche tous sujets du 20 décembre 2026](Recherche_Migraines/RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md) — état des lieux, parcours, essais, cohortes, financements, veille.
 - [Note Open Medic 2014–2025](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) — méthode, tableaux, quatre figures.
@@ -111,6 +112,7 @@ Recherche_Migraines/
 ├── REGISTRE_RISQUES_PROJET_1_2026-12-20.md
 ├── ... (45 fichiers au total à la racine de Recherche_Migraines/, dont les 15 ci-dessus)
 ├── figures/          # 4 figures PNG
+├── notes/            # 1 PDF : note d'une page pour les chercheurs
 └── research_swarm/   # outil Python de veille, tests et base bibliographique
 ```
 

@@ -60,6 +60,7 @@ Last updated: 20 December 2026
 
 **Read the evidence:**
 
+- [One-page note for researchers (PDF)](Recherche_Migraines/notes/NOTE_CHERCHEURS_1_PAGE.pdf) — five verified figures, what they prove, the planned pilot study and limits.
 - [Scientific audit, 19 December 2026 (updated 20 December 2026)](Recherche_Migraines/AUDIT_SCIENTIFIQUE_2026-12-19.md) — corrections, confirmed data, Open Medic recalculation, limits.
 - [All-topic research report, 20 December 2026](Recherche_Migraines/RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md) — state of play, care pathway, trials, cohorts, funding, watch.
 - [Open Medic note, 2014–2025](Recherche_Migraines/NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md) — method, tables, four figures.
@@ -111,6 +112,7 @@ Recherche_Migraines/
 ├── REGISTRE_RISQUES_PROJET_1_2026-12-20.md
 ├── ... (45 files in total at the root of Recherche_Migraines/, including the 15 above)
 ├── figures/          # 4 PNG figures
+├── notes/            # 1 PDF: one-page note for researchers
 └── research_swarm/   # Python watch tool, tests and bibliographic database
 ```
 
