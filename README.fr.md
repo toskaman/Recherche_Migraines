@@ -118,21 +118,17 @@ Recherche_Migraines/
 ├── RECHERCHES_INTERNET_RAPPORT.md
 ├── RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md
 ├── NOTE_CONCEPT_ETUDE_FAISABILITE_3_CYCLES.md
-├── PROJET_PROTOCOLE_ETUDE_FAISABILITE_3_CYCLES_v1.0.md
 ├── PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.md
 ├── PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.lock.json
-├── PAQUET_PREPARATION_2027.md
-├── DOSSIER_QUALIFICATION_COMPARE_DRCI_DPO_2026-12-20.md
-├── CALENDRIER_INTEGRE_PROJET_1_2026-12-20.md
-├── REGISTRE_RISQUES_PROJET_1_2026-12-20.md
-├── ... (45 fichiers au total à la racine de Recherche_Migraines/, dont les 15 ci-dessus)
+├── ... (33 fichiers au total à la racine de Recherche_Migraines/, dont les 10 ci-dessus)
 ├── figures/          # 4 figures PNG
 ├── notes/            # 1 PDF : note d'une page pour les chercheurs
 └── research_swarm/   # outil Python de veille, tests et base bibliographique
 ```
 
-- **Repères** : `AUDIT_SCIENTIFIQUE_2026-12-19.md` (audit scientifique), `NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md` (recalcul Open Medic), `FILE_LECTURE_PRIORISEE.md` et `.csv` (file de lecture), `PAQUET_PREPARATION_2027.md` (index des actions et livrables), `MEMOIRE_RECHERCHE_LIENS.md` (sources déjà vérifiées).
-- **Contenu** : recherche sur la migraine (état de l'art, deep research, recherche complémentaire, campagne de recherches internet, recherche élargie à tous les sujets), note de concept et protocole du Projet 1, annexes (agenda et plan d'analyse, classification ICHD-3, gestion des données, AIPD, information), revue systématique vivante, veille, pilotage (dont le calendrier intégré et le registre des risques du Projet 1), qualification réglementaire et financement.
+- **Repères** : `AUDIT_SCIENTIFIQUE_2026-12-19.md` (audit scientifique), `NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md` (recalcul Open Medic), `FILE_LECTURE_PRIORISEE.md` et `.csv` (file de lecture).
+- **Documents internes** : les documents de séance, projets de décisions et de courriers, documents de pilotage, projet de protocole, dossier de qualification et seuils internes sont conservés hors de ce dépôt public.
+- **Contenu** : recherche sur la migraine (état de l'art, deep research, recherche complémentaire, campagne de recherches internet, recherche élargie à tous les sujets), note de concept du Projet 1, annexes méthodologiques (agenda et plan d'analyse, classification ICHD-3, gestion des données, AIPD, information), revue systématique vivante, veille et financement.
 - **Outil de veille** : voir `Recherche_Migraines/research_swarm/README.md`. Par défaut, il cherche la migraine liée aux règles, périmètre de la revue systématique vivante ; l'option `--perimetre migraine` cherche tous les sujets migraine, pas seulement le cycle. Les résultats de la recherche élargie du 20 décembre 2026 sont dans `RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md`.
 
 ## Licence et réutilisation

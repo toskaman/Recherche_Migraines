@@ -118,21 +118,17 @@ Recherche_Migraines/
 ├── RECHERCHES_INTERNET_RAPPORT.md
 ├── RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md
 ├── NOTE_CONCEPT_ETUDE_FAISABILITE_3_CYCLES.md
-├── PROJET_PROTOCOLE_ETUDE_FAISABILITE_3_CYCLES_v1.0.md
 ├── PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.md
 ├── PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.lock.json
-├── PAQUET_PREPARATION_2027.md
-├── DOSSIER_QUALIFICATION_COMPARE_DRCI_DPO_2026-12-20.md
-├── CALENDRIER_INTEGRE_PROJET_1_2026-12-20.md
-├── REGISTRE_RISQUES_PROJET_1_2026-12-20.md
-├── ... (45 files in total at the root of Recherche_Migraines/, including the 15 above)
+├── ... (33 files in total at the root of Recherche_Migraines/, including the 10 above)
 ├── figures/          # 4 PNG figures
 ├── notes/            # 1 PDF: one-page note for researchers
 └── research_swarm/   # Python watch tool, tests and bibliographic database
 ```
 
-- **Key files**: `AUDIT_SCIENTIFIQUE_2026-12-19.md` (scientific audit), `NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md` (Open Medic recalculation), `FILE_LECTURE_PRIORISEE.md` and `.csv` (reading queue), `PAQUET_PREPARATION_2027.md` (index of actions and deliverables), `MEMOIRE_RECHERCHE_LIENS.md` (sources already checked).
-- **Content**: migraine research (state of the art, deep research, complementary research, internet search campaign, broad all-topic search), Project 1 concept note and protocol, annexes (diary and analysis plan, ICHD-3 classification, data management, data protection impact assessment, information sheet), living systematic review, watch, project management (including the integrated schedule and the risk register of Project 1), regulatory qualification and funding.
+- **Key files**: `AUDIT_SCIENTIFIQUE_2026-12-19.md` (scientific audit), `NOTE_DESCRIPTIVE_OPEN_MEDIC_Q1A_2014_2025.md` (Open Medic recalculation), `FILE_LECTURE_PRIORISEE.md` and `.csv` (reading queue).
+- **Internal documents**: meeting papers, draft decisions and letters, project management documents, the protocol draft, the qualification dossier and internal thresholds are kept outside this public repository.
+- **Content**: migraine research (state of the art, deep research, complementary research, internet search campaign, broad all-topic search), Project 1 concept note, methodological annexes (diary and analysis plan, ICHD-3 classification, data management, data protection impact assessment, information sheet), living systematic review, watch, and funding.
 - **Watch tool**: see `Recherche_Migraines/research_swarm/README.md`. By default it searches menstrual migraine, the scope of the living systematic review; the `--perimetre migraine` option searches all migraine topics, not only cycle-related ones. The results of the 20 December 2026 broad search are in `RECHERCHE_MIGRAINE_TOUS_SUJETS_2026-12-20.md`.
 
 ## Licence and reuse
