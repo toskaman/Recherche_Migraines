@@ -80,12 +80,12 @@
 
 **Commande :** `python swarm.py run --perimetre migraine --no-neon --refresh` (cycle 33, 20/12/2026 de 15 h 43 à 15 h 57 UTC, 804 s, statut `partial`). Gemini Neon est désactivé (`--no-neon`) et aucune requête Neon n'est réinjectée en périmètre `migraine`.
 
-**Collecte :** 7 requêtes générales ; 517 résultats reçus, 79 écartés par le filtre migraine/céphalée, **129 nouvelles publications** et **241 nouveaux essais** ajoutés à la base locale (`data/swarm.sqlite`), ainsi que **15 nouveaux éléments de veille française** (15 thèses theses.fr) et **3 ressources Open Medic déjà connues**, marquées doublons. La base passe de 182 à 311 publications et de 45 à 286 essais.
+**Collecte :** 7 requêtes générales ; 517 résultats reçus, 79 écartés par le filtre migraine/céphalée, **129 nouvelles publications** et **241 nouveaux essais** ajoutés à la base locale (`data/swarm.sqlite`), ainsi que **15 nouveaux éléments de veille française** (15 thèses theses.fr) et **3 ressources Open Medic déjà connues**, marquées doublons. La base passe de 182 à 311 publications et de 45 à 286 essais. Les exports complets sont dans `research_swarm/output/latest/` et le rapport de l'essaim dans `RAPPORT_ESSAIM.md`.
 
 - **Publications** : PubMed 84, Europe PMC 40 (préprints), OpenAlex 5.
 - **Essais** : ClinicalTrials.gov 177, CTIS 49, OMS ICTRP 15 ; 51 des 241 nouveaux essais déclarent un site en France et 73 sont actifs, autorisés ou en recrutement.
-- **Veille française** : 12 sources joignables sur 13, 57 éléments reçus, 15 nouveaux, 3 doublons ; EndoFrance en erreur réseau (délai dépassé), ANSM sans élément ; 109 éléments uniques au total.
-- **Vérifications** : agent `verify` en échec partiel (1 lien cassé sur 218, 11 erreurs réseau ; 7 affirmations en erreur, 1 confirmée, 1 introuvable ; 14 chiffres du benchmark confirmés) ; agent `test` : 266 tests OK ; agent `critic` : 0 problème. Le statut `partial` du cycle vient de `verify`.
+- **Veille française** : 12 sources joignables sur 13, 57 éléments reçus, 15 nouveaux, 3 doublons ; EndoFrance en erreur réseau (délai dépassé) ; 3 sources sans élément (ANSM, SFETD, HAS), dont deux en silence prolongé ; 109 éléments uniques au total.
+- **Vérifications** : agent `verify` en échec partiel (1 lien cassé sur 218, 11 erreurs réseau ; 7 affirmations en erreur, 1 confirmée, 1 introuvable ; 14 chiffres du benchmark confirmés) ; agent `test` : 266 tests OK ; agent `critic` : 0 problème. Le statut `partial` du cycle vient de `verify`. Alertes locales de santé : quota ou accès limité pour Crossref (22 réponses 429) et pour le site de la HAS (1 réponse 403).
 - **Limite** : titres, revues, statuts, DOI et identifiants viennent des API ; aucun texte intégral n'a été lu et aucune conclusion clinique n'est tirée. Les 25 références déjà citées dans les sections 2 à 5 (20 publications PubMed, 2 références OpenAlex, 3 préprints) et les 5 essais déjà cités en section 5 ne sont pas répétés ci-dessous ; les tableaux listent les 104 nouvelles publications et les 236 nouveaux essais restants. Aucune inclusion ou exclusion n'est décidée automatiquement.
 
 ### 7.1 Nouvelles publications PubMed (64)
@@ -156,6 +156,8 @@
 | Migraine: definitions, mechanisms, and treatment. | Southern medical journal, 1996 | 10.1097/00007611-199608000-00002 | [8701373](https://pubmed.ncbi.nlm.nih.gov/8701373/) |
 | Migraine and pregnancy. | Advances in neurology, 1994 | — | [8291477](https://pubmed.ncbi.nlm.nih.gov/8291477/) |
 | Migraine headache variants. | The Clinical journal of pain, 1989 | 10.1097/00002508-198903000-00004 | [2520376](https://pubmed.ncbi.nlm.nih.gov/2520376/) |
+
+*Titres repris tels quels des API (coquilles incluses) ; des libellés identiques peuvent désigner des notices distinctes (co-publication AAN/AHS dans Headache et Neurology, PMID 42673606 et 42673560 ; « Vestibular migraine. » 2009 et 2022).*
 
 ### 7.2 Nouveaux préprints Europe PMC (37)
 
@@ -493,5 +495,6 @@
 - **Cycle `partial`** : l'agent `verify` a échoué (1 lien cassé, 7 affirmations chiffrées en erreur) ; le cycle n'est donc pas une validation scientifique.
 - **Bruit et ancienneté** : les requêtes générales et les registres d'essais renvoient beaucoup d'items anciens, terminés ou hors du champ clinique utile ; le filtre retient tout résultat qui mentionne migraine ou céphalée.
 - **Préprints** : les 37 préprints Europe PMC ne sont pas évalués par les pairs.
+- **Sources** : EndoFrance en délai dépassé ; alertes de quota Crossref (22 réponses 429) et HAS (1 réponse 403) ; 11 erreurs réseau et 1 lien cassé lors des vérifications.
 - **Données de santé** : aucune donnée de santé, aucun nom de patient, aucun contact ; aucune action n'est lancée.
 
