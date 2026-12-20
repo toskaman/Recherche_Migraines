@@ -24,13 +24,15 @@ Recherche_Migraines/
 ├── PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.lock.json
 ├── PAQUET_PREPARATION_2027.md
 ├── DOSSIER_QUALIFICATION_COMPARE_DRCI_DPO_2026-12-20.md
-├── ... (42 documents à la racine de Recherche_Migraines/)
+├── CALENDRIER_INTEGRE_PROJET_1_2026-12-20.md
+├── REGISTRE_RISQUES_PROJET_1_2026-12-20.md
+├── ... (44 documents à la racine de Recherche_Migraines/)
 ├── figures/          # 4 figures PNG
 └── research_swarm/   # outil Python de veille, tests et base bibliographique
 ```
 
 - **Repères** : `FILE_LECTURE_PRIORISEE.md` et `.csv` (file de lecture), `PAQUET_PREPARATION_2027.md` (index des actions et livrables), `MEMOIRE_RECHERCHE_LIENS.md` (sources déjà vérifiées).
-- **Contenu** : recherche et littérature, note de concept et protocole du Projet 1, annexes (agenda et plan d'analyse, classification ICHD-3, gestion des données, AIPD, information), revue systématique vivante, veille, pilotage, qualification réglementaire et financement.
+- **Contenu** : recherche et littérature, note de concept et protocole du Projet 1, annexes (agenda et plan d'analyse, classification ICHD-3, gestion des données, AIPD, information), revue systématique vivante, veille, pilotage (dont le calendrier intégré et le registre des risques du Projet 1), qualification réglementaire et financement.
 - **Outil de veille** : voir `Recherche_Migraines/research_swarm/README.md`.
 
 ## Licence et réutilisation
