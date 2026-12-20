@@ -1,23 +1,31 @@
+<p align="right"><a href="README.fr.md"><kbd>🇫🇷 Français</kbd></a></p>
+
 # Recherche_Migraines
 
-**Documents de travail — migraine liée aux règles (France)**
+**Working documents — migraine (France), main focus: menstrual migraine**
 
-Dernière mise à jour : 20 décembre 2026
+Last updated: 20 December 2026
 
-## Objet
+## Purpose
 
-Ce dépôt rassemble la documentation de travail d'un projet de recherche français sur la migraine liée aux règles. Il prépare une étude observationnelle pilote de faisabilité sur 3 cycles (Projet 1) : mesurer la concordance entre l'auto-déclaration et la classification ICHD-3 obtenue par un agenda électronique quotidien, décrire le parcours de soins et évaluer la faisabilité de cet agenda. Le dépôt contient aussi une revue systématique vivante, une veille documentaire et des documents de pilotage, de qualification réglementaire et de financement.
+This repository collects the working documentation of a French research project on migraine, with a main focus on menstrual migraine. It prepares a pilot observational feasibility study over 3 cycles (Project 1): to measure agreement between self-report and the ICHD-3 classification obtained from a daily electronic diary, to describe the care pathway and to assess the feasibility of this diary. The repository also contains a living systematic review, a literature watch and project management, regulatory qualification and funding documents.
 
-## Statut
+## Status
 
-**Projet non lancé** au 20 décembre 2026. Les documents sont des versions de travail, non validées et non soumises. Aucun promoteur, partenaire, financement ou avis réglementaire n'est acquis. Aucun contact, recrutement, dépôt de dossier, test sur données réelles ou collecte n'a été réalisé. Ce dépôt ne constitue ni un protocole validé, ni un avis médical, ni une autorisation réglementaire.
+**Project not launched** as of 20 December 2026. The documents are working versions, not validated and not submitted. No sponsor, partner, funding or regulatory opinion has been secured. No contact, recruitment, application filing, testing on real data or collection has been carried out. This repository is neither a validated protocol, nor medical advice, nor regulatory authorisation.
 
-## Structure des fichiers
+## File structure
 
 ```text
 README.md
+README.fr.md
 Recherche_Migraines/
 ├── DOSSIER_PROJET_MIGRAINE.md
+├── KIT_DEMARRAGE_MIGRAINE.md
+├── RECHERCHE_APPROFONDIE_MIGRAINE.md
+├── RAPPORT_DEEP_RESEARCH_2027.md
+├── RECHERCHE_COMPLEMENTAIRE_2026-12-20.md
+├── RECHERCHES_INTERNET_RAPPORT.md
 ├── NOTE_CONCEPT_ETUDE_FAISABILITE_3_CYCLES.md
 ├── PROJET_PROTOCOLE_ETUDE_FAISABILITE_3_CYCLES_v1.0.md
 ├── PROTOCOLE_REVUE_SYSTEMATIQUE_VIVANTE.md
@@ -26,19 +34,19 @@ Recherche_Migraines/
 ├── DOSSIER_QUALIFICATION_COMPARE_DRCI_DPO_2026-12-20.md
 ├── CALENDRIER_INTEGRE_PROJET_1_2026-12-20.md
 ├── REGISTRE_RISQUES_PROJET_1_2026-12-20.md
-├── ... (44 fichiers au total à la racine de Recherche_Migraines/, dont les 9 ci-dessus)
-├── figures/          # 4 figures PNG
-└── research_swarm/   # outil Python de veille, tests et base bibliographique
+├── ... (44 files in total at the root of Recherche_Migraines/, including the 14 above)
+├── figures/          # 4 PNG figures
+└── research_swarm/   # Python watch tool, tests and bibliographic database
 ```
 
-- **Repères** : `FILE_LECTURE_PRIORISEE.md` et `.csv` (file de lecture), `PAQUET_PREPARATION_2027.md` (index des actions et livrables), `MEMOIRE_RECHERCHE_LIENS.md` (sources déjà vérifiées).
-- **Contenu** : recherche et littérature, note de concept et protocole du Projet 1, annexes (agenda et plan d'analyse, classification ICHD-3, gestion des données, AIPD, information), revue systématique vivante, veille, pilotage (dont le calendrier intégré et le registre des risques du Projet 1), qualification réglementaire et financement.
-- **Outil de veille** : voir `Recherche_Migraines/research_swarm/README.md`.
+- **Key files**: `FILE_LECTURE_PRIORISEE.md` and `.csv` (reading queue), `PAQUET_PREPARATION_2027.md` (index of actions and deliverables), `MEMOIRE_RECHERCHE_LIENS.md` (sources already checked).
+- **Content**: migraine research (state of the art, deep research, complementary research, internet search campaign), Project 1 concept note and protocol, annexes (diary and analysis plan, ICHD-3 classification, data management, data protection impact assessment, information sheet), living systematic review, watch, project management (including the integrated schedule and the risk register of Project 1), regulatory qualification and funding.
+- **Watch tool**: see `Recherche_Migraines/research_swarm/README.md`. By default it searches menstrual migraine; the `--perimetre migraine` option searches all migraine topics, not only cycle-related ones.
 
-## Licence et réutilisation
+## Licence and reuse
 
-Aucune licence open source n'est accordée à ce stade ; tous droits réservés. Sauf mention contraire, les documents sont des documents de travail internes du titulaire du dépôt (`toskaman`). Toute reproduction, adaptation, réutilisation ou rediffusion, totale ou partielle, requiert un accord écrit préalable. Les citations, publications et données de tiers mentionnées gardent leurs propres droits et licences. Pour une demande, ouvrir une issue dans le dépôt.
+No open-source licence is granted at this stage; all rights reserved. Unless otherwise stated, the documents are internal working documents of the repository owner (`toskaman`). Any reproduction, adaptation, reuse or redistribution, in whole or in part, requires prior written agreement. Citations, publications and third-party data mentioned keep their own rights and licences. For a request, open an issue in the repository.
 
-## Données de santé
+## Health data
 
-Ce dépôt ne contient **aucune donnée de santé individuelle** : ni dossier patient, ni réponse d'enquête, ni donnée identifiante ou pseudonymisée, ni jeu de données clinique. Les chiffres et figures proviennent de publications scientifiques ou de statistiques publiques agrégées (par exemple Open Medic). La base `research_swarm/data/swarm.sqlite` est une base de veille bibliographique, pas une base de participantes. Aucune participante n'a été recrutée et aucune donnée d'étude n'a été collectée. Ne déposez aucune donnée de santé dans les issues, pull requests ou commentaires.
+This repository contains **no individual health data**: no patient record, no survey response, no identifying or pseudonymised data, no clinical dataset. Figures and charts come from scientific publications or aggregated public statistics (for example Open Medic). The `research_swarm/data/swarm.sqlite` database is a bibliographic watch database, not a participant database. No participant has been recruited and no study data has been collected. Do not post any health data in issues, pull requests or comments.
